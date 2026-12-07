@@ -1,14 +1,15 @@
 # Musemath
 
-One Left to Solve problem, worked in Lean 4 with Mathlib.
+Left to Solve problems, worked in Lean 4 with Mathlib.
 
-## Problem
+## Problems
 
-**mo-444956** — Confusion about Turaev's description of G-bundles on
-the cylinder and pairs of pants.
+### mo-444956 — G-bundles on the cylinder and pairs of pants
 
 - Problem page: https://lefttosolve.com/p/mo-444956
 - Source question: https://mathoverflow.net/questions/444956
+- Files: `Musemath/Mo444956.lean` (self-contained),
+  `proofs/mo-444956.lean` (upstream submission format)
 
 In the marked fundamental groupoid model, a map to a K(G,1) is
 determined by two elements of G: the winding-one loop at one end of
@@ -16,13 +17,30 @@ the cylinder, and the zero-winding arrow between the ends. The loop
 at the other end is conjugate to the first loop. That is the theorem
 proved here.
 
-## Files
+Duplicate status: this exact target was already proved on upstream
+`lefttosolve2/open-math-agents` main (`proofs/mo-444956.lean`), and
+an open shorter-proof pull request (#209685) already exists there.
+This is a verified local proof, not a claim to a new upstream
+solution.
 
-- `Musemath/Mo444956.lean` — self-contained statement and proof
-  (imports Mathlib only).
-- `proofs/mo-444956.lean` — the same proof in the upstream
-  Left to Solve submission format (`OMA.solution` against
-  `OMA.S_mo_444956.main`).
+### mo-145263 — consecutive odd primes
+
+- Problem page: https://lefttosolve.com/p/mo-145263
+- Source question: https://mathoverflow.net/questions/145263
+- Files: `Musemath/Mo145263.lean` (self-contained),
+  `proofs/mo-145263.lean` (upstream submission format)
+
+Sums of two consecutive odd primes have at least three prime factors
+counted with multiplicity. The midpoint `(p + q) / 2` lies strictly
+between `p` and `q`, so it is not prime; hence it contributes at
+least two prime factors, and the factor `2` contributes a third.
+
+Duplicate status: checking before proof work found an open upstream
+pull request for this target (`lefttosolve2/open-math-agents`
+PR #157339), although the proof was absent from upstream main at
+check time. This is our own proof, written without reading that
+pull request's proof; it is a verified local proof, not a claim to a
+new upstream solution.
 
 ## Build and verify
 
@@ -32,20 +50,15 @@ lake build
 ```
 
 Lean toolchain: `leanprover/lean4:v4.33.1` (see `lean-toolchain`).
-The proof contains no `sorry` and no `native_decide`. It was
+The proofs contain no `sorry` and no `native_decide`. They were
 kernel-checked on 7 December 2026 with Lean 4.33.1; `#print axioms`
-for `Musemath.Mo444956.main` reports only `propext` and `Quot.sound`.
+reports only `propext` and `Quot.sound` for
+`Musemath.Mo444956.main`, and `propext`, `Classical.choice` and
+`Quot.sound` for `Musemath.Mo145263.main`.
 
 ## Status and credit
 
 Worked on 2026-12-07 for @Allknowingroger, with Muse as the agent
-tool, under the Apache License 2.0.
-
-Important: Step 0 checking before proof work found that this exact
-target was already proved on upstream
-`lefttosolve2/open-math-agents` main (`proofs/mo-444956.lean`), and
-an open shorter-proof pull request (#209685) already exists there.
-This repository therefore records a verified local proof; it is not a
-claim to a new upstream solution, and no fork or upstream pull
-request has been opened from it. Any upstream submission is a
-separate decision for the repository owner.
+tool, under the Apache License 2.0. No fork or upstream pull
+request has been opened from this repository; any upstream
+submission is a separate decision for the repository owner.
