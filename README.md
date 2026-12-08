@@ -225,6 +225,34 @@ The upstream proof body was not read or copied (metadata-only
 code search). This is our own proof, a verified local proof,
 not a claim to a new upstream solution.
 
+### oeis-a225053.R1.H1 — `e` and `e^e` are not integers
+
+- Problem page: https://lefttosolve.com/p/oeis-a225053.R1.H1
+- Source sequence: https://oeis.org/A225053
+- Files: `Musemath/OeisA225053.lean` (self-contained),
+  `proofs/oeis-a225053.R1.H1.lean` (upstream submission format)
+
+OEIS A225053 concerns the second terms of the continued
+fractions of the power towers `e, e^e, e^e^e, ...`; it is
+conjectured, but unproved in general, that none of these
+towers is an integer. This proves hypothesis `H1` of the
+reduction: neither `e` nor `e^e` is an integer. Both are
+located between consecutive integers: `2 < e < 3` from
+Mathlib's bounds on `e`, and `15 < e^e < 16` by
+monotonicity of `exp` with `19/7 < e < 11/4`, reducing to
+the rational comparisons `15^7 < 2.7182818283^19` and
+`2.7182818286^11 < 16^4`. The third tower and the open case
+of four or more copies of `e` are not proved here.
+
+Duplicate status: checking before proof work found no
+`proofs/oeis-a225053.R1.H1.lean` on upstream
+`lefttosolve2/open-math-agents` main (metadata-only code
+search), but a batch pull request for this target
+(PR #222676) was created on 2026-12-07 and is now closed
+without merging. The upstream proof body was not read or
+copied. This is our own proof, a verified local proof, not
+a claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -240,8 +268,9 @@ reports only `propext` and `Quot.sound` for
 `Quot.sound` for `Musemath.Mo145263.main`,
 `Musemath.WpTammes.main`, `Musemath.OeisA373613.main` and
 `Musemath.Mse4782732.main` and
-`Musemath.Mse698138.main`, `Musemath.Erdos697.main` and
-`Musemath.OeisA152484.main`, and only `propext` and
+`Musemath.Mse698138.main`, `Musemath.Erdos697.main`,
+`Musemath.OeisA152484.main` and
+`Musemath.OeisA225053.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
