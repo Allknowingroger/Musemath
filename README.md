@@ -373,6 +373,38 @@ proof. No upstream proof or pull request body was read or copied.
 This is our own proof, a verified local proof, not a claim to a
 new upstream solution.
 
+### oeis-a077391.R1.H1 — the first two A077391 terms are nonzero
+
+- Problem page: https://lefttosolve.com/p/oeis-a077391.R1.H1
+- Source sequence: https://oeis.org/A077391
+- Files: `Musemath/OeisA077391.lean` (self-contained),
+  `proofs/oeis-a077391.R1.H1.lean` (upstream submission format)
+
+OEIS A077391 lists, for each `n`, the smallest `n`-digit prime
+that stays prime when the outer digits are repeatedly deleted
+(until a one- or two-digit prime is reached), or `0` if there
+is no such prime; it is conjectured that no term is `0`. This
+proves hypothesis `H1` of the reduction: `a 1 ≠ 0 ∧ a 2 ≠ 0`.
+The other hypotheses of the reduction, covering larger `n`,
+are not proved here. For `n = 1` and `n = 2` the digit length
+is at most `2`, so the computable `goodF n n p` takes its
+stopping branch and is just `decide p.Prime`; the fuel in
+`goodF n n` is never limiting, so there is no
+fuel-truncation effect on these values. The search for `a 1`
+scans `1, …, 9` and first accepts `2`; the search for `a 2`
+scans `10, …, 99` and first accepts `11`. Both values are
+closed by kernel `decide`.
+
+Duplicate status: checking before proof work found the problem
+brief reporting this target already solved by @faddat via
+`lefttosolve2/open-math-agents` PR #212336 (closed, merged
+2026-12-06), and `proofs/oeis-a077391.R1.H1.lean` is present on
+upstream main (metadata-only code search). A further pull
+request for this target, PR #108342, is open (title/state
+only). No upstream proof or pull request body was read or
+copied. This is our own proof, a verified local proof, not a
+claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -394,7 +426,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA225053.main_h2` and
 `Musemath.Mo221066.main`,
 `Musemath.Mo382508.main`,
-`Musemath.OeisA234808.main`, and only `propext` and
+`Musemath.OeisA234808.main`,
+`Musemath.OeisA077391.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
