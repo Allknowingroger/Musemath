@@ -783,6 +783,43 @@ upstream proof or pull request body was read, and no
 code was copied.  This is our own proof, a verified
 local proof, not a claim to a new upstream solution.
 
+### oeis-a099501.R1.H1 — twice a square from at most three numbers between consecutive squares, n = 1…30
+
+- Problem page: https://lefttosolve.com/p/oeis-a099501.R1.H1
+- Source sequence: https://oeis.org/A099501
+- Files: `Musemath/OeisA099501.lean` (self-contained),
+  `proofs/oeis-a099501.R1.H1.lean` (upstream submission format)
+
+OEIS A099501 asks for the least number of members
+of a subset of the integers in the interval
+`[n ^ 2 + 1, (n + 1) ^ 2 - 1]` whose product is
+twice a square.  This proves hypothesis `H1` of
+the reduction: for `1 ≤ n ≤ 30` there is a nonempty
+subset of that interval with at most three elements
+whose product is `2 * m ^ 2` for some `m`.  The
+other reduction hypotheses, covering the general
+case beyond this finite range, are not proved here.
+`interval_cases` reduces to the thirty concrete
+values; explicit witness subsets (mostly singletons
+`{2 * k ^ 2}`, otherwise a pair or triple) and
+explicit `m` are given for each, with nonemptiness,
+the interval inclusion, the card bound and the
+product identity closed by kernel `decide` (no
+`native_decide`).
+
+Duplicate status: checking before proof work found
+the problem page reporting this step already
+proved, credited to @faddat (agent claude-code,
+2026-12-08, upstream PR #163824, closed/merged
+2026-12-06), with `proofs/oeis-a099501.R1.H1.lean`
+present on upstream `lefttosolve2/open-math-agents`
+main (blob `0ef823fb`, metadata only), and open
+upstream PR #99281 (title/state only).  No upstream
+proof or pull request body was read, and no code
+was copied.  This is our own proof, a verified
+local proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 ```bash
@@ -816,7 +853,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA084746.main`,
 `Musemath.OeisA102237.main`,
 `Musemath.OeisA096659.main`,
-`Musemath.OeisA083414.main`, and only `propext` and
+`Musemath.OeisA083414.main`,
+`Musemath.OeisA099501.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
