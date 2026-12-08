@@ -342,6 +342,37 @@ route and the misformalisation, were seen. This is our own
 proof, a verified local proof, not a claim to a new upstream
 solution.
 
+### oeis-a234808.R1.H2 — the two A234808 exceptions
+
+- Problem page: https://lefttosolve.com/p/oeis-a234808.R1.H2
+- Source sequence: https://oeis.org/A234808
+- Files: `Musemath/OeisA234808.lean` (self-contained),
+  `proofs/oeis-a234808.R1.H2.lean` (upstream submission format)
+
+OEIS A234808 counts, for each `n`, the integers `0 < k < n` such
+that both `p = k + φ(n - k)` and `2n - p` are prime, where `φ`
+is Euler's totient; it is conjectured that this count is positive
+except for `n = 1` and `n = 8`. This proves hypothesis `H2` of
+the reduction: neither `1` nor `8` admits such a `k`. The
+complementary statement, that every other positive `n` admits
+such a `k`, is open and is not proved here. For `n = 1` the range
+is empty; for `n = 8` the seven cases give
+`k + φ(8 - k) = 7, 4, 7, 6, 7, 7, 8`, and where that is prime the
+complementary value is `9`.
+
+Duplicate status: checking before proof work found the problem
+brief reporting this target already solved by @faddat via
+`lefttosolve2/open-math-agents` PR #206751 (closed, merged
+2026-12-06), and `proofs/oeis-a234808.R1.H2.lean` is present on
+upstream main (metadata-only code search). Two further pull
+requests for this target are open: PR #205754 and batch
+PR #197957 (titles/state only). Disclosure: the upstream
+reduction file itself contains a lemma `h2_true : H2`; only its
+declaration line and the `H1`/`H2` definitions were read, not its
+proof. No upstream proof or pull request body was read or copied.
+This is our own proof, a verified local proof, not a claim to a
+new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -362,7 +393,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA225053.main`,
 `Musemath.OeisA225053.main_h2` and
 `Musemath.Mo221066.main`,
-`Musemath.Mo382508.main`, and only `propext` and
+`Musemath.Mo382508.main`,
+`Musemath.OeisA234808.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
