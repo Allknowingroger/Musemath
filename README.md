@@ -66,6 +66,29 @@ solved by others. This is our own proof, written without reading any
 upstream proof; it is a verified local proof, not a claim to a new
 upstream solution.
 
+### oeis-a373613.R1.H2.R1.H1 — divisor-gap criterion for practical numbers
+
+- Problem page: https://lefttosolve.com/p/oeis-a373613.R1.H2.R1.H1
+- Source sequence: https://oeis.org/A373613
+- Files: `Musemath/OeisA373613.lean` (self-contained),
+  `proofs/oeis-a373613.R1.H2.R1.H1.lean`
+  (upstream submission format)
+
+A positive integer `p` is practical if every `m < p` is a sum of
+distinct divisors of `p`. This proves the divisor-gap criterion: if
+every divisor `d` of `p` satisfies `d ≤ 1 + (sum of the divisors of
+p smaller than d)`, then `p` is practical. The ordered divisors form
+a complete sequence — removing the largest element and inducting
+shows every `m` up to the divisor sum is a subset sum, and the
+divisor sum is at least `p`.
+
+Duplicate status: checking before proof work found an open upstream
+pull request for this target (`lefttosolve2/open-math-agents`
+PR #173182), although the proof was absent from upstream main at
+check time. This is our own proof, written without reading that pull
+request's proof; it is a verified local proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -75,11 +98,11 @@ lake build
 
 Lean toolchain: `leanprover/lean4:v4.33.1` (see `lean-toolchain`).
 The proofs contain no `sorry` and no `native_decide`. They were
-kernel-checked on 7 December 2026 with Lean 4.33.1; `#print axioms`
+kernel-checked on 7–8 December 2026 with Lean 4.33.1; `#print axioms`
 reports only `propext` and `Quot.sound` for
 `Musemath.Mo444956.main`, and `propext`, `Classical.choice` and
-`Quot.sound` for `Musemath.Mo145263.main` and
-`Musemath.WpTammes.main`.
+`Quot.sound` for `Musemath.Mo145263.main`,
+`Musemath.WpTammes.main` and `Musemath.OeisA373613.main`.
 
 ## Status and credit
 
