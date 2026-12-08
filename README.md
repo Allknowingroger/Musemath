@@ -169,6 +169,35 @@ and harmonic-sum outline is standard and overlaps with it. This is
 a verified local proof, not a claim to a new upstream solution.
 
 
+### oeis-a152484.R1.H1 — the eight A152484 exceptions
+
+- Problem page: https://lefttosolve.com/p/oeis-a152484.R1.H1
+- Source sequence: https://oeis.org/A152484
+- Files: `Musemath/OeisA152484.lean` (self-contained),
+  `proofs/oeis-a152484.R1.H1.lean` (upstream submission format)
+
+OEIS A152484 lists the odd numbers that are not the sum of an even
+semiprime and an odd semiprime: `1, 3, 5, 7, 9, 11, 17, 33`
+(conjectured complete). This proves hypothesis `H1` of the
+reduction: each of those eight numbers is indeed odd and not such
+a sum. The complementary statement, that every other odd number
+is such a sum, is open and is not proved here. An even semiprime
+is `2q` with `q` prime; an odd semiprime is a product of two odd
+primes, hence at least `9` and never one of
+`11, 13, 19, 23, 27, 29`. For a listed `n ≤ 33` this forces
+`q ≤ 12`, and the prime values of `q` leave only impossible
+values for the odd summand.
+
+Duplicate status: checking before proof work found that this
+target's upstream pull request (`lefttosolve2/open-math-agents`
+PR #222617) is closed and merged, and
+`proofs/oeis-a152484.R1.H1.lean` is already present on upstream
+main. Disclosure: the absence check on that path returned the
+upstream proof body, so it was seen; this proof is written by a
+different route (classifying even and odd semiprimes, rather than
+splitting on the even summand) and no code was copied. This is a
+verified local proof, not a claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -184,7 +213,8 @@ reports only `propext` and `Quot.sound` for
 `Quot.sound` for `Musemath.Mo145263.main`,
 `Musemath.WpTammes.main`, `Musemath.OeisA373613.main` and
 `Musemath.Mse4782732.main` and
-`Musemath.Mse698138.main` and `Musemath.Erdos697.main`.
+`Musemath.Mse698138.main`, `Musemath.Erdos697.main` and
+`Musemath.OeisA152484.main`.
 
 ## Status and credit
 
