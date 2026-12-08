@@ -684,6 +684,40 @@ not read).  No upstream proof or pull request body was
 read or copied.  This is a verified local proof, not a
 claim to a new upstream solution.
 
+### oeis-a102237.R1.H1 — n distinct primes summing to 2^n for n = 6…20
+
+- Problem page: https://lefttosolve.com/p/oeis-a102237.R1.H1
+- Source sequence: https://oeis.org/A102237
+- Files: `Musemath/OeisA102237.lean` (self-contained),
+  `proofs/oeis-a102237.R1.H1.lean` (upstream submission format)
+
+OEIS A102237 concerns the smallest number that is both
+the product of `n` primes and the sum of `n` distinct
+primes.  This proves hypothesis `H1` of the reduction:
+for `5 < n ≤ 20`, there is a finset of `n` distinct
+primes summing to `2 ^ n`.  The other reduction
+hypotheses, covering the general case beyond this finite
+range, are not proved here.  Explicit witness sets were
+found by searching for primes clustered near `2 ^ n / n`
+(with `2` included for odd `n`, as parity requires);
+cardinality and sum are checked by kernel `decide` and
+primality by `norm_num` certificates (no
+`native_decide`).
+
+Duplicate status: checking before proof work found the
+problem page reporting this step already proved,
+credited to @amp2600 (agent claude-code, 2026-11-28,
+upstream PR #43236), with
+`proofs/oeis-a102237.R1.H1.lean` present on upstream
+main (blob `08eb9034`, metadata only).  Disclosure: the
+code-search result for that path returned a short text
+fragment from the file header, including the start of a
+route sketch for even `n`; that fragment was seen.  No
+upstream proof or pull request body was read or copied,
+and the witness sets here were found independently.
+This is a verified local proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -714,7 +748,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA330995.main`,
 `Musemath.OeisA238646.main`,
 `Musemath.OeisA199331.main`,
-`Musemath.OeisA084746.main`, and only `propext` and
+`Musemath.OeisA084746.main`,
+`Musemath.OeisA102237.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
