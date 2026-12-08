@@ -4,3 +4,4 @@ import Musemath.WpTammes
 import Musemath.OeisA373613
 import Musemath.Mse4782732
 import Musemath.Mse698138
+import Musemath.Erdos697

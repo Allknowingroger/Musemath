@@ -133,6 +133,42 @@ returned a short proof sketch in its body, which was seen; no proof
 code was read or copied); it is a verified local proof, not a claim
 to a new upstream solution.
 
+### Erdos697.erdos_697.variants.delta_lt — a density bound
+
+- Problem page: https://lefttosolve.com/p/Erdos697.erdos_697.variants.delta_lt
+- Reference: https://www.erdosproblems.com/697
+- Files: `Musemath/Erdos697.lean` (self-contained),
+  `proofs/Erdos697.erdos_697.variants.delta_lt.lean`
+  (upstream submission format, repaired-δ version)
+
+For `m > 0`, the density `δ(m, α)` of the integers divisible by some
+`d ≡ 1 (mod m)` with `1 < d < exp(m^α)` is less than `(m^α + 1)/m`.
+The divisor set is periodic, so its density exists; a union bound
+over the finitely many allowed divisors, reindexed by `d = km + 1`,
+bounds the density by `(1/m)(1 + log K)` with `K < exp(m^α)`.
+
+Status note: in the pinned upstream formalisation, `δ` is defined
+from a `density_exists` theorem proved by `sorry`, so the exact
+upstream declaration's type depends on `sorryAx` and cannot pass an
+axiom audit as pinned. This proof repairs the definition: density
+existence is proved here from periodicity and `δ` is chosen from
+that proved theorem. It proves the same mathematical statement, not
+the pinned upstream declaration itself.
+
+Duplicate status: checking before proof work found open upstream
+pull requests for this target (`lefttosolve2/open-math-agents`
+PRs #185593, #186397, #72968, #14467; titles/state only, proof code
+not read), although the proof was absent from upstream main at check
+time, and a proof of `Erdos697.density_exists` is already on upstream
+main. Disclosure: a metadata search inadvertently returned the body
+of upstream issue #32765, which contains a complete proof of the
+bound against the unrepaired `δ`; that proof was seen. This proof
+was written around proving density existence via periodicity, which
+that proof does not do, and no code was copied, but the union-bound
+and harmonic-sum outline is standard and overlaps with it. This is
+a verified local proof, not a claim to a new upstream solution.
+
+
 ## Build and verify
 
 ```bash
@@ -148,7 +184,7 @@ reports only `propext` and `Quot.sound` for
 `Quot.sound` for `Musemath.Mo145263.main`,
 `Musemath.WpTammes.main`, `Musemath.OeisA373613.main` and
 `Musemath.Mse4782732.main` and
-`Musemath.Mse698138.main`.
+`Musemath.Mse698138.main` and `Musemath.Erdos697.main`.
 
 ## Status and credit
 
