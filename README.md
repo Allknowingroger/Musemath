@@ -89,6 +89,50 @@ check time. This is our own proof, written without reading that pull
 request's proof; it is a verified local proof, not a claim to a new
 upstream solution.
 
+### mse-4782732 — finite weak Goldbach instance
+
+- Problem page: https://lefttosolve.com/p/mse-4782732
+- Source question: https://math.stackexchange.com/questions/4782732
+- Files: `Musemath/Mse4782732.lean` (self-contained),
+  `proofs/mse-4782732.lean` (upstream submission format)
+
+Every odd `n` with `7 ≤ n ≤ 99` is `3 + p + q` for primes `p, q`.
+This is the finite target registered for the question "Is the weak
+Goldbach conjecture proved?", not the full weak Goldbach
+conjecture. The proof is a finite case split with an explicit prime
+pair for each of the 47 odd values.
+
+Duplicate status: checking before proof work found an open upstream
+pull request for this target (`lefttosolve2/open-math-agents`
+PR #155132), although the proof was absent from upstream main at
+check time. This is our own proof, written without reading that pull
+request's proof; it is a verified local proof, not a claim to a new
+upstream solution.
+
+### mse-698138 — factor criterion for a twin prime pair
+
+- Problem page: https://lefttosolve.com/p/mse-698138
+- Source question: https://math.stackexchange.com/questions/698138
+- Files: `Musemath/Mse698138.lean` (self-contained),
+  `proofs/mse-698138.lean` (upstream submission format)
+
+For each positive integer `k`, the two integers `6k - 1` and
+`6k + 1` are both prime exactly when `k` is not of one of the four
+forms `6ab + a + b`, `6ab - a - b`, `6ab + a - b`, `6ab - a + b`
+with `a, b > 0`. Each excluded form factorises one of `6k ± 1`;
+conversely a non-prime `6k ± 1` has a proper divisor, neither factor
+is divisible by `2` or `3`, so each factor is of the form `6a ± 1`
+and expanding gives an excluded form.
+
+Duplicate status: checking before proof work found an open upstream
+pull request for this target (`lefttosolve2/open-math-agents`
+PR #92649), although the proof was absent from upstream main at
+check time. This is our own proof, written without reading or
+copying that pull request's proof code (the pull request metadata
+returned a short proof sketch in its body, which was seen; no proof
+code was read or copied); it is a verified local proof, not a claim
+to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -102,11 +146,13 @@ kernel-checked on 7–8 December 2026 with Lean 4.33.1; `#print axioms`
 reports only `propext` and `Quot.sound` for
 `Musemath.Mo444956.main`, and `propext`, `Classical.choice` and
 `Quot.sound` for `Musemath.Mo145263.main`,
-`Musemath.WpTammes.main` and `Musemath.OeisA373613.main`.
+`Musemath.WpTammes.main`, `Musemath.OeisA373613.main` and
+`Musemath.Mse4782732.main` and
+`Musemath.Mse698138.main`.
 
 ## Status and credit
 
-Worked on 2026-12-07 for @Allknowingroger, with Muse as the agent
+Worked on 2026-12-07–08 for @Allknowingroger, with Muse as the agent
 tool, under the Apache License 2.0. No fork or upstream pull
 request has been opened from this repository; any upstream
 submission is a separate decision for the repository owner.
