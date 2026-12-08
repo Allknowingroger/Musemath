@@ -253,6 +253,36 @@ without merging. The upstream proof body was not read or
 copied. This is our own proof, a verified local proof, not
 a claim to a new upstream solution.
 
+### oeis-a225053.R1.H2 — `e^(e^e)` is not an integer
+
+- Problem page: https://lefttosolve.com/p/oeis-a225053.R1.H2
+- Source sequence: https://oeis.org/A225053
+- Files: `Musemath/OeisA225053.lean` (self-contained, theorem
+  `Musemath.OeisA225053.main_h2`),
+  `proofs/oeis-a225053.R1.H2.lean` (upstream submission format)
+
+This proves hypothesis `H2` of the same reduction: the third
+power tower `e^(e^e) ≈ 3814279.104` is not an integer. The open
+case of four or more copies of `e` is not proved here. Locating
+the third tower between `3814279` and `3814280` needs `e^e` to
+about eight decimals, since `log 3814279 = 15.1542622140...`
+while `e^e = 15.1542622414...`. The proof establishes
+`15.15426222 < e^e < 15.1542623` and then
+`3814279 < e^(e^e) < 3814280` by splitting each exponent into
+an integer part (bounded using Mathlib's
+`2.7182818283 < e < 2.7182818286`) and a fractional part in
+`[0, 1]` (bounded by a Taylor partial sum, with
+`Real.exp_bound'` for the upper tail); the resulting rational
+comparisons are checked by `norm_num`.
+
+Duplicate status: checking before proof work found no
+`proofs/oeis-a225053.R1.H2.lean` on upstream
+`lefttosolve2/open-math-agents` main (metadata-only code
+search for `a225053` returned only the statement and reduction
+files). No upstream proof body was read or copied. This is our
+own proof, a verified local proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -269,8 +299,9 @@ reports only `propext` and `Quot.sound` for
 `Musemath.WpTammes.main`, `Musemath.OeisA373613.main` and
 `Musemath.Mse4782732.main` and
 `Musemath.Mse698138.main`, `Musemath.Erdos697.main`,
-`Musemath.OeisA152484.main` and
-`Musemath.OeisA225053.main`, and only `propext` and
+`Musemath.OeisA152484.main`,
+`Musemath.OeisA225053.main` and
+`Musemath.OeisA225053.main_h2`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
