@@ -546,6 +546,43 @@ upstream proof code was read or copied; the proof here is
 the base-clause computation itself. This is a verified
 local proof, not a claim to a new upstream solution.
 
+### oeis-a330995.R1.H1 — denominator of P(n)/Q(n) up to n = 30
+
+- Problem page: https://lefttosolve.com/p/oeis-a330995.R1.H1
+- Source sequence: https://oeis.org/A330995
+- Files: `Musemath/OeisA330995.lean` (self-contained),
+  `proofs/oeis-a330995.R1.H1.lean` (upstream submission format)
+
+OEIS A330995 has `a(n)` the denominator of `P(n)/Q(n)`,
+where `P(n)` counts the partitions of `n` and `Q(n)` the
+partitions of `n` into distinct parts.  This proves
+hypothesis `H1` of the reduction: for `n ≤ 30`, `a n = 1`
+exactly for `n = 0, 1, 2, 7`.  The other hypothesis,
+`H2` (every `n > 30` has `a n ≠ 1`, the open core), is
+not proved here.  Partitions are enumerated by a
+fuel-recursive descending-list enumeration (from our
+earlier oeis-a236102.R1.H3 proof) and strict partitions
+by the analogous strictly descending enumeration;
+counting functions mirroring the recursions are proved
+equal to the enumeration lengths, `a n = 1` is rewritten
+as `Q n ∣ P n`, and each `n ≤ 30` is closed by kernel
+`decide` on the counts (no `native_decide`).
+
+Duplicate status: checking before proof work found the
+problem brief reporting this target already solved by
+@Qwer2077 via `lefttosolve2/open-math-agents` PR #198727
+(closed, merged 2026-12-05), and
+`proofs/oeis-a330995.R1.H1.lean` is on upstream main
+(metadata-only code search).  An exact-ID pull request
+search also returned open batch PR #196098 (title/state
+only).  Disclosure: fetching the reduction file
+returned its `H1`/`H2` definitions and lines of the
+reduction's own `main` proof, which were seen; no proof
+of `H1` itself was in it, and no upstream proof or pull
+request body for `H1` was read or copied.  This is a
+verified local proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 ```bash
@@ -572,7 +609,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA262526.main`,
 `Musemath.OeisA066722.main`,
 `Musemath.OeisA236102.main`,
-`Musemath.OeisA133411.main`, and only `propext` and
+`Musemath.OeisA133411.main`,
+`Musemath.OeisA330995.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
