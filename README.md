@@ -405,6 +405,41 @@ only). No upstream proof or pull request body was read or
 copied. This is our own proof, a verified local proof, not a
 claim to a new upstream solution.
 
+### oeis-a262526.R1.H1 — the small A262526 terms up to 12
+
+- Problem page: https://lefttosolve.com/p/oeis-a262526.R1.H1
+- Source sequence: https://oeis.org/A262526
+- Files: `Musemath/OeisA262526.lean` (self-contained),
+  `proofs/oeis-a262526.R1.H1.lean` (upstream submission format)
+
+OEIS A262526 lists the positions of the latest occurrences of
+the increasing minima of `r`, where `r k` counts the triples
+`u ≤ v ≤ w` of base-10 palindromes (including `0`) with
+`u + v + w = k`; it is conjectured that every `k` greater
+than a listed term `a` has `r k > r a`. This proves
+hypothesis `H1` of the reduction: for listed `a ≤ 4` (that
+is, `a ∈ {1, 2, 3, 4}`) and `a < k ≤ 12`, `r a < r k`. The
+other hypotheses — `H2` (listed `a ≤ 4` against all
+`k > 12`) and `H3` (listed `a > 4` against all `k > a`) —
+are not proved here. The values
+`r 1, …, r 12 = 1, 2, 3, 4, 5, 7, 8, 10, 12, 13, 15, 16`
+are strictly increasing and are closed by kernel `decide`
+on the `Finset.filter` card defining `r` (with
+`maxRecDepth` raised for the `n = 12` filter); every case
+then follows by `omega`.
+
+Duplicate status: checking before proof work found the
+problem brief reporting this target already solved by
+@kent234535 via `lefttosolve2/open-math-agents` PR #213640
+(closed, merged 2026-12-07), and
+`proofs/oeis-a262526.R1.H1.lean` is present on upstream main
+(existence checked by a HEAD request only). Two further
+pull requests for this target, PR #215116 and PR #215064,
+are open (titles/state only). No upstream proof or pull
+request body was read or copied. This is our own proof, a
+verified local proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 ```bash
@@ -427,7 +462,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.Mo221066.main`,
 `Musemath.Mo382508.main`,
 `Musemath.OeisA234808.main`,
-`Musemath.OeisA077391.main`, and only `propext` and
+`Musemath.OeisA077391.main`,
+`Musemath.OeisA262526.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
