@@ -475,6 +475,43 @@ upstream proof or pull request body was read or copied.
 This is our own proof, a verified local proof, not a claim
 to a new upstream solution.
 
+### oeis-a236102.R1.H3 — the first thirteen partition numbers
+
+- Problem page: https://lefttosolve.com/p/oeis-a236102.R1.H3
+- Source sequence: https://oeis.org/A236102
+- Files: `Musemath/OeisA236102.lean` (self-contained),
+  `proofs/oeis-a236102.R1.H3.lean` (upstream submission format)
+
+OEIS A236102 lists numbers whose divisors are all
+partition numbers. This proves hypothesis `H3` of the
+reduction: the first partition numbers are
+`p(0), …, p(12) = 1, 1, 2, 3, 5, 7, 11, 15, 22, 30, 42,
+56, 77`, where `p(m) = Fintype.card (Nat.Partition m)`.
+The other hypotheses (`H1`, the open core, and `H2`,
+strict monotonicity of `p` from `m = 1`) are not proved
+here. Since the card does not reduce by `decide`
+(Mathlib's `Fintype` instance comes from a surjection
+from compositions), partitions are enumerated directly
+by a fuel-recursive list of descending lists, proved
+sound, complete and duplicate-free; `Nat.Partition m` is
+equivalent to the subtype of its members, and each
+length is computed by kernel `decide` (no
+`native_decide`).
+
+Duplicate status: checking before proof work found the
+problem brief reporting this target already solved by
+@Raimo33 via `lefttosolve2/open-math-agents` PR #19196
+(closed, merged 2026-11-28), and
+`proofs/oeis-a236102.R1.H3.lean` is on upstream main
+(metadata-only code search; only its header fragment was
+returned and seen). Fetching the reduction file returned
+its full text, including the `H1`/`H2`/`H3` definitions
+and the reduction's own `main` proof, which were seen; no
+proof of `H3` itself was in it, and no upstream proof or
+pull request body for `H3` was read or copied. This is
+our own proof, a verified local proof, not a claim to a
+new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -499,7 +536,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA234808.main`,
 `Musemath.OeisA077391.main`,
 `Musemath.OeisA262526.main`,
-`Musemath.OeisA066722.main`, and only `propext` and
+`Musemath.OeisA066722.main`,
+`Musemath.OeisA236102.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
