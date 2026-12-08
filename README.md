@@ -198,6 +198,33 @@ different route (classifying even and odd semiprimes, rather than
 splitting on the even summand) and no code was copied. This is a
 verified local proof, not a claim to a new upstream solution.
 
+### oeis-a045999.R1.H3 — even lengths in a binary run-length iteration
+
+- Problem page: https://lefttosolve.com/p/oeis-a045999.R1.H3
+- Source sequence: https://oeis.org/A045999
+- Files: `Musemath/OeisA045999.lean` (self-contained),
+  `proofs/oeis-a045999.R1.H3.lean` (upstream submission format)
+
+OEIS A045999 concerns the length profile of a binary
+run-length ("look-and-say") iteration: `word 0 = [true]`, and
+`word (t+1) = describe (word t)`, where `describe` replaces each
+maximal run of equal symbols by a pair recording the symbol and
+the parity of the run length. This proves hypothesis `H3` of
+the reduction: every length from index `1` onwards is even and
+nonzero. `scanRuns` emits exactly one pair per run, so
+`describe w` has even nonzero length for nonempty `w`, and
+every `word t` is nonempty by induction. The other hypotheses
+(monotonicity, the block/duration characterisation) are not
+proved here.
+
+Duplicate status: checking before proof work found the problem
+brief reporting this target already solved by @damred via
+`lefttosolve2/open-math-agents` PR #223050, and
+`proofs/oeis-a045999.R1.H3.lean` is present on upstream main.
+The upstream proof body was not read or copied (metadata-only
+code search). This is our own proof, a verified local proof,
+not a claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -214,7 +241,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.WpTammes.main`, `Musemath.OeisA373613.main` and
 `Musemath.Mse4782732.main` and
 `Musemath.Mse698138.main`, `Musemath.Erdos697.main` and
-`Musemath.OeisA152484.main`.
+`Musemath.OeisA152484.main`, and only `propext` and
+`Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
 
