@@ -283,6 +283,34 @@ files). No upstream proof body was read or copied. This is our
 own proof, a verified local proof, not a claim to a new
 upstream solution.
 
+### mo-221066 — edit distance vs. canonical adjacency matrix distance
+
+- Problem page: https://lefttosolve.com/p/mo-221066
+- Source question: https://mathoverflow.net/questions/221066
+- Files: `Musemath/Mo221066.lean` (self-contained),
+  `proofs/mo-221066.lean` (upstream submission format)
+
+For every canonical labelling, the expected gap between the
+canonical adjacency matrix distance and the
+isomorphism-invariant edit distance is nonnegative and equals
+twice the expected improvement in edge overlap achieved by
+optimal relabelling, by the pointwise identity
+`matrixDistance - editDistance
+  = 2 * (bestOverlap - overlap (C G) (C H))`.
+For `n ≥ 4` there is no distribution-independent value, even
+for independent draws from a common law: a point mass at the
+empty graph gives gap `0`, while a two-point law on a
+suitable pair among five template graphs (single edge,
+triangle, star, matching, pendant triangle) gives positive
+gap for every canonical labelling.
+
+Duplicate status: checking before proof work found
+`proofs/mo-221066.lean` already on upstream
+`lefttosolve2/open-math-agents` main (existence checked by a
+HEAD request only). The upstream proof body was not read or
+copied. This is our own proof, a verified local proof, not a
+claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -300,8 +328,9 @@ reports only `propext` and `Quot.sound` for
 `Musemath.Mse4782732.main` and
 `Musemath.Mse698138.main`, `Musemath.Erdos697.main`,
 `Musemath.OeisA152484.main`,
-`Musemath.OeisA225053.main` and
-`Musemath.OeisA225053.main_h2`, and only `propext` and
+`Musemath.OeisA225053.main`,
+`Musemath.OeisA225053.main_h2` and
+`Musemath.Mo221066.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
