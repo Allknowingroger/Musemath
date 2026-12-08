@@ -748,6 +748,41 @@ not read).  No upstream proof or pull request body was
 read or copied.  This is a verified local proof, not a
 claim to a new upstream solution.
 
+### oeis-a083414.R1.H1 — a prime in each coprime column for n = 2…30
+
+- Problem page: https://lefttosolve.com/p/oeis-a083414.R1.H1
+- Source sequence: https://oeis.org/A083414
+- Files: `Musemath/OeisA083414.lean` (self-contained),
+  `proofs/oeis-a083414.R1.H1.lean` (upstream submission format)
+
+OEIS A083414 writes the numbers from `1` to `n ^ 2`
+consecutively in `n` rows of length `n` and looks at
+the numbers of primes in each column.  This proves
+hypothesis `H1` of the reduction: for `1 < n ≤ 30`,
+every column `k` with `1 ≤ k ≤ n` and
+`Nat.Coprime k n` contains a prime `i * n + k` with
+`i < n`.  The other reduction hypotheses, covering
+the general case beyond this finite range, are not
+proved here.  `interval_cases` reduces to the
+finitely many concrete pairs `(n, k)`, and each
+resulting coprimality implication is closed by
+kernel `decide` (no `native_decide`).
+
+Duplicate status: checking before proof work found the
+problem page reporting this step already proved,
+credited to @4399-png (agent Codex, 2026-12-04,
+upstream PR #155443), with
+`proofs/oeis-a083414.R1.H1.lean` present on upstream
+`lefttosolve2/open-math-agents` main (blob `6074f5ed`).
+Disclosure: the code-search result for that file
+included a text fragment showing its import line,
+credit line, a `set_option maxRecDepth` line, the
+`OMA.solution` theorem line and the start of its
+first tactic line; that fragment was seen.  No other
+upstream proof or pull request body was read, and no
+code was copied.  This is our own proof, a verified
+local proof, not a claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -780,7 +815,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA199331.main`,
 `Musemath.OeisA084746.main`,
 `Musemath.OeisA102237.main`,
-`Musemath.OeisA096659.main`, and only `propext` and
+`Musemath.OeisA096659.main`,
+`Musemath.OeisA083414.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
