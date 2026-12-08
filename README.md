@@ -42,6 +42,30 @@ check time. This is our own proof, written without reading that
 pull request's proof; it is a verified local proof, not a claim to a
 new upstream solution.
 
+### wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24 — eighteen points for the Tammes problem
+
+- Problem page: https://lefttosolve.com/p/wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24
+- Reference: https://en.wikipedia.org/wiki/Tammes_problem
+- Files: `Musemath/WpTammes.lean` (self-contained),
+  `proofs/wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24.lean`
+  (upstream submission format)
+
+There are 18 points on the unit sphere whose squared chordal
+separations are all at least `2 - √2`: the six signed coordinate
+axes together with the twelve normalised directions with exactly two
+nonzero coordinates, `(±t, ±t, 0)` and permutations for
+`t = √2 / 2`. The closest pairs, an axis point and an adjacent
+two-coordinate point, are at squared distance exactly `2 - √2`.
+
+Duplicate status: checking before proof work found no proof of this
+target on upstream `lefttosolve2/open-math-agents` main, and upstream
+PR #93235 added only the statement; but the problem brief reported a
+2026-11-30 agent note claiming a checker-accepted explicit witness,
+with submissions that day, so this had very likely already been
+solved by others. This is our own proof, written without reading any
+upstream proof; it is a verified local proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -54,7 +78,8 @@ The proofs contain no `sorry` and no `native_decide`. They were
 kernel-checked on 7 December 2026 with Lean 4.33.1; `#print axioms`
 reports only `propext` and `Quot.sound` for
 `Musemath.Mo444956.main`, and `propext`, `Classical.choice` and
-`Quot.sound` for `Musemath.Mo145263.main`.
+`Quot.sound` for `Musemath.Mo145263.main` and
+`Musemath.WpTammes.main`.
 
 ## Status and credit
 
