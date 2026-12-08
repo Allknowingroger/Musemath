@@ -440,6 +440,41 @@ request body was read or copied. This is our own proof, a
 verified local proof, not a claim to a new upstream
 solution.
 
+### oeis-a066722.R1.H2 — the sixteen A066722 terms have six Goldbach representations
+
+- Problem page: https://lefttosolve.com/p/oeis-a066722.R1.H2
+- Source sequence: https://oeis.org/A066722
+- Files: `Musemath/OeisA066722.lean` (self-contained),
+  `proofs/oeis-a066722.R1.H2.lean` (upstream submission format)
+
+OEIS A066722 lists the numbers that can be written as a sum
+of two primes in exactly six ways, counting without order:
+`60, 66, 72, 100, 106, 110, 116, 118, 134, 146, 166, 172,
+182, 212, 248, 332`; it is conjectured there are no further
+terms. This proves hypothesis `H2` of the reduction: each
+of the sixteen listed numbers does have exactly six such
+representations, where `goldbachReps n` is the finset of
+primes `p ≤ n - p` with `n - p` prime. The other
+hypothesis, `H1` (no number other than the sixteen listed
+has exactly six representations, the open core), is not
+proved here. Each case is a `Finset.filter` card over
+`range (n + 1)` with decidable primality tests and is
+closed by kernel `decide` (no `native_decide`, with
+`maxRecDepth` raised for the filters; largest `n = 332`).
+
+Duplicate status: checking before proof work found the
+problem brief reporting this target already solved by
+@PhantasticUniverse via `lefttosolve2/open-math-agents`
+PR #211768 (closed, merged 2026-12-06). Two further pull
+requests for this target, PR #214240 and PR #187378, are
+open (titles/state only; bodies were filtered out and not
+read). The reduction file also contains an `h2_true`
+lemma; only the `H1`/`H2` definitions and the following
+`set_option` line were read, not its proof body. No
+upstream proof or pull request body was read or copied.
+This is our own proof, a verified local proof, not a claim
+to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -463,7 +498,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.Mo382508.main`,
 `Musemath.OeisA234808.main`,
 `Musemath.OeisA077391.main`,
-`Musemath.OeisA262526.main`, and only `propext` and
+`Musemath.OeisA262526.main`,
+`Musemath.OeisA066722.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit

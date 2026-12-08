@@ -13,3 +13,4 @@ import Musemath.Mo382508
 import Musemath.OeisA234808
 import Musemath.OeisA077391
 import Musemath.OeisA262526
+import Musemath.OeisA066722
