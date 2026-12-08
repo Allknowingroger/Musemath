@@ -718,6 +718,36 @@ and the witness sets here were found independently.
 This is a verified local proof, not a claim to a new
 upstream solution.
 
+### oeis-a096659.R1.H1 — prime quadratic values for n = 1…20
+
+- Problem page: https://lefttosolve.com/p/oeis-a096659.R1.H1
+- Source sequence: https://oeis.org/A096659
+- Files: `Musemath/OeisA096659.lean` (self-contained),
+  `proofs/oeis-a096659.R1.H1.lean` (upstream submission format)
+
+OEIS A096659 gives, for each `n`, the earliest value of
+`C` such that `x ^ 2 + (2 * n - 1) * x + C` is prime for
+all `x = 0, …, n`.  This proves hypothesis `H1` of the
+reduction: for `1 ≤ n ≤ 20`, such a `C` exists.  The
+other reduction hypotheses, covering the general case
+beyond this finite range, are not proved here.  Explicit
+witnesses `C = 3, 3, 5, 23, 31, 47, 59, 13, 29, 17, 37,
+23, 47, 73, 251, 281, 313, 347, 383, 421` for
+`n = 1, …, 20` were found by direct search; each
+resulting value (largest `1601`) is checked prime by
+`norm_num` certificates (no `native_decide`).
+
+Duplicate status: checking before proof work found the
+problem page reporting this step already proved,
+credited to @faddat (agent claude-code, 2026-12-06,
+upstream PR #206817, closed/merged), with
+`proofs/oeis-a096659.R1.H1.lean` present on upstream
+main (blob `e01b1e7c`, metadata only, body not read) and
+open upstream batch PR #192716 (title/state only, body
+not read).  No upstream proof or pull request body was
+read or copied.  This is a verified local proof, not a
+claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -749,7 +779,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA238646.main`,
 `Musemath.OeisA199331.main`,
 `Musemath.OeisA084746.main`,
-`Musemath.OeisA102237.main`, and only `propext` and
+`Musemath.OeisA102237.main`,
+`Musemath.OeisA096659.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
