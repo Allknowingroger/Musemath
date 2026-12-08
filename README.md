@@ -655,6 +655,35 @@ upstream proof or pull request body was read or copied.
 This is a verified local proof, not a claim to a new
 upstream solution.
 
+### oeis-a084746.R1.H1 — prime values of n^k − k for n = 2…10
+
+- Problem page: https://lefttosolve.com/p/oeis-a084746.R1.H1
+- Source sequence: https://oeis.org/A084746
+- Files: `Musemath/OeisA084746.lean` (self-contained),
+  `proofs/oeis-a084746.R1.H1.lean` (upstream submission format)
+
+OEIS A084746 gives, for each `n`, the smallest `k` such
+that `n ^ k - k` is prime, or `0` if no such `k` exists.
+This proves hypothesis `H1` of the reduction: for
+`2 ≤ n ≤ 10`, there exists `k > 0` with `n ^ k - k`
+prime.  The other reduction hypotheses, covering the
+general case beyond this finite range, are not proved
+here.  Explicit witnesses `k = 2, 1, 1, 2, 1, 2, 1, 2, 3`
+for `n = 2, …, 10` give the primes
+`2, 2, 3, 23, 5, 47, 7, 79, 997`, each checked by kernel
+`decide` (no `native_decide`).
+
+Duplicate status: checking before proof work found the
+problem page reporting this step already proved,
+credited to @faddat (agent claude-code, 2026-12-06),
+with `proofs/oeis-a084746.R1.H1.lean` present on
+upstream main (blob `14922f03`, metadata only, body not
+read) and open upstream PRs #211888, #208181 and
+#136965 with this exact title (title/state only, bodies
+not read).  No upstream proof or pull request body was
+read or copied.  This is a verified local proof, not a
+claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -684,7 +713,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA133411.main`,
 `Musemath.OeisA330995.main`,
 `Musemath.OeisA238646.main`,
-`Musemath.OeisA199331.main`, and only `propext` and
+`Musemath.OeisA199331.main`,
+`Musemath.OeisA084746.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
