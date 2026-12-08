@@ -512,6 +512,40 @@ pull request body for `H3` was read or copied. This is
 our own proof, a verified local proof, not a claim to a
 new upstream solution.
 
+### oeis-a133411.R1.H1 — first terms of A133411 and A019505 agree
+
+- Problem page: https://lefttosolve.com/p/oeis-a133411.R1.H1
+- Source sequence: https://oeis.org/A133411
+- Files: `Musemath/OeisA133411.lean` (self-contained),
+  `proofs/oeis-a133411.R1.H1.lean` (upstream submission format)
+
+OEIS A133411 has `a(1) = 1` and `a(n)` the least highly
+composite proper multiple of `a(n-1)`; OEIS A019505 has
+`b(1) = 1` and `b(n)` the smallest number with the same
+number of divisors as `2 * b(n-1)`. This proves hypothesis
+`H1` of the reduction, `b 1 = a 1`. Both sequences are
+noncomputable pattern-matching definitions (index `0` is a
+junk value, indices `n + 2` use `sInf`), but index `1` is
+`1` by an explicit base clause in each, so no
+characterisation of the `sInf` terms is needed or claimed.
+The other hypotheses of the reduction are not proved here.
+
+Duplicate status: checking before proof work found the
+problem brief reporting this target already solved by
+@zhoubobby via `lefttosolve2/open-math-agents` PR #162925
+(closed, merged 2026-12-04), and
+`proofs/oeis-a133411.R1.H1.lean` is on upstream main
+(metadata-only code search). Exact-title pull requests
+#219615, #162931 and #109705 are also closed, and batch
+PR #188761 is open (titles/state only). Disclosure: an
+exact-title PR search returned pull request bodies,
+including the body of #219615, which described this step
+as holding by reflexivity from the base clauses
+`a 1 = 1` and `b 1 = 1`; that description was seen. No
+upstream proof code was read or copied; the proof here is
+the base-clause computation itself. This is a verified
+local proof, not a claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -537,7 +571,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA077391.main`,
 `Musemath.OeisA262526.main`,
 `Musemath.OeisA066722.main`,
-`Musemath.OeisA236102.main`, and only `propext` and
+`Musemath.OeisA236102.main`,
+`Musemath.OeisA133411.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
