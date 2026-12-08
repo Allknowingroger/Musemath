@@ -311,6 +311,37 @@ HEAD request only). The upstream proof body was not read or
 copied. This is our own proof, a verified local proof, not a
 claim to a new upstream solution.
 
+### mo-382508 — uniform pool of graphs with degree and diameter bounds
+
+- Problem page: https://lefttosolve.com/p/mo-382508
+- Source question: https://mathoverflow.net/questions/382508
+- Files: `Musemath/Mo382508.lean` (self-contained),
+  `proofs/mo-382508.lean` (upstream submission format)
+
+For every `n > 0` and bounds `l u d`, the pool of symmetric
+loopless Boolean adjacency matrices satisfying the degree
+bounds and the strict walk-length diameter bound is exactly
+the `Valid` graphs, and when a valid graph exists the uniform
+PMF on that finite pool gives each valid graph probability
+`(pool.card : ENNReal)⁻¹` and every other graph probability
+`0`. The pool is obtained by filtering the finite type of
+matrix graphs, and the PMF is `PMF.uniformOfFinset`.
+
+Misformalisation caveat: this proves only the exact Lean
+target. It does **not** solve the practical/efficient sampler
+problem asked informally on MathOverflow, and says nothing
+about how to generate such a graph efficiently.
+
+Duplicate status: checking before proof work found
+`proofs/mo-382508.lean` already on upstream
+`lefttosolve2/open-math-agents` main (metadata-only code
+search), and the brief reported submissions on 2026-11-30.
+No upstream proof or pull request body was read or copied;
+the brief's agent notes, which describe the finite-filtering
+route and the misformalisation, were seen. This is our own
+proof, a verified local proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 ```bash
@@ -330,7 +361,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA152484.main`,
 `Musemath.OeisA225053.main`,
 `Musemath.OeisA225053.main_h2` and
-`Musemath.Mo221066.main`, and only `propext` and
+`Musemath.Mo221066.main`,
+`Musemath.Mo382508.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
