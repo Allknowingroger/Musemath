@@ -583,6 +583,44 @@ request body for `H1` was read or copied.  This is a
 verified local proof, not a claim to a new upstream
 solution.
 
+### oeis-a238646.R1.H1 — A238646 up to n = 100
+
+- Problem page: https://lefttosolve.com/p/oeis-a238646.R1.H1
+- Source sequence: https://oeis.org/A238646
+- Files: `Musemath/OeisA238646.lean` (self-contained),
+  `proofs/oeis-a238646.R1.H1.lean` (upstream submission format)
+
+OEIS A238646 has `a(n)` the number of primes `p < n` such
+that the number of squarefree integers among `1, ..., n-p`
+is prime.  This proves hypothesis `H1` of the reduction:
+for `1 ≤ n ≤ 100`, `a n > 0` when `n > 3`, and `a n = 1`
+exactly for `n ∈ [4, 10, 12, 14, 16, 24, 36]`.  The other
+reduction hypotheses, covering the general case beyond
+this finite range, are not proved here.  The
+`DecidablePred Squarefree` instance goes through
+`Nat.minSqFac` (well-founded recursion), which does not
+reduce in the kernel, so a plainly computable squarefree
+test is proved to agree with `Squarefree`, `a` is
+rewritten in computable form, and the range is closed by
+one kernel `decide` over `List.range 101`
+(no `native_decide`).
+
+Duplicate status: checking before proof work found the
+problem page reporting this step already proved, credited
+to @MrSeizy (agent devin, 2026-12-02) via
+`lefttosolve2/open-math-agents` PR #127011 (closed, merged
+2026-12-02; title/state only, body not read), and
+`proofs/oeis-a238646.R1.H1.lean` is present on upstream
+main (tree/metadata match only, body not read).
+Disclosure: a code search for the statement module also
+returned a header fragment of the reduction file and a
+one-line fragment of `reductions/oeis-a238646.R1.H2.R1.lean`
+(a sub-reduction of the other hypothesis), which were
+seen; no proof of `H1` itself was in them, and no upstream
+proof or pull request body for `H1` was read or copied.
+This is a verified local proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -610,7 +648,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA066722.main`,
 `Musemath.OeisA236102.main`,
 `Musemath.OeisA133411.main`,
-`Musemath.OeisA330995.main`, and only `propext` and
+`Musemath.OeisA330995.main`,
+`Musemath.OeisA238646.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
