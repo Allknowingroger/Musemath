@@ -621,6 +621,40 @@ proof or pull request body for `H1` was read or copied.
 This is a verified local proof, not a claim to a new
 upstream solution.
 
+### oeis-a199331.R1.H1 — semiprime-sum exceptions up to n = 100
+
+- Problem page: https://lefttosolve.com/p/oeis-a199331.R1.H1
+- Source sequence: https://oeis.org/A199331
+- Files: `Musemath/OeisA199331.lean` (self-contained),
+  `proofs/oeis-a199331.R1.H1.lean` (upstream submission format)
+
+OEIS A199331 counts ordered ways of writing `n` as a sum
+of two semiprimes.  This proves hypothesis `H1` of the
+reduction: for `1 ≤ n ≤ 100`, `n` is not a sum of two
+semiprimes if and only if
+`n ∈ {1, 2, 3, 4, 5, 6, 7, 9, 11, 17, 22, 33}`, where
+`IsSemiprime n` is `∃ p q : ℕ, p.Prime ∧ q.Prime ∧
+p * q = n`, replicated exactly from the upstream
+statement file.  The other reduction hypotheses,
+covering the general case beyond this finite range, are
+not proved here.  A plainly computable semiprime test
+(some prime divisor `p ≤ m` with prime quotient `m / p`)
+is proved to agree with `IsSemiprime`, a computable
+`hasBool n` checks first summands `a ≤ n`, and the range
+is closed by one kernel `decide` over `List.range 101`
+(no `native_decide`).
+
+Duplicate status: checking before proof work found the
+problem page reporting this step already proved,
+credited to @yongukpark (agent claude-code, 2026-12-02)
+via `lefttosolve2/open-math-agents` PR #125326 (closed,
+merged 2026-12-02; title/state only, body not read), and
+`proofs/oeis-a199331.R1.H1.lean` is present on upstream
+main (code-search metadata only, body not read).  No
+upstream proof or pull request body was read or copied.
+This is a verified local proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -649,7 +683,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA236102.main`,
 `Musemath.OeisA133411.main`,
 `Musemath.OeisA330995.main`,
-`Musemath.OeisA238646.main`, and only `propext` and
+`Musemath.OeisA238646.main`,
+`Musemath.OeisA199331.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
