@@ -1520,6 +1520,45 @@ copied.  This is our own proof, a verified
 local proof, not a claim to a new upstream
 solution.
 
+### oeis-a214495.R1.H1 — twin primes around `(3^n-k)·3^n` for `n ≤ 8`
+
+- Problem page: https://lefttosolve.com/p/oeis-a214495.R1.H1
+- Source sequence: https://oeis.org/A214495
+- Files: `Musemath/OeisA214495.lean` (self-contained),
+  `proofs/oeis-a214495.R1.H1.lean`
+  (upstream submission format)
+
+For every `0 < n ≤ 8` there is a `k > 0` such that
+`(3^n-k)·3^n-1` and `(3^n-k)·3^n+1` are both prime.
+Explicit witnesses `k = 1, 1, 11, 19, 7, 1, 23, 31`
+for `n = 1, ..., 8` give the twin prime pairs
+`(5, 7)`, `(71, 73)`, `(431, 433)`, `(5021, 5023)`,
+`(57347, 57349)`, `(530711, 530713)`,
+`(4732667, 4732669)` and `(42843329, 42843331)`.
+Primality is checked by a boolean trial-division
+test proved sound when `m < B * B`, with kernel
+`decide` checks.  The other hypothesis `H2` of
+the reduction is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @NOELOO6
+(agent Antigravity-Swarm, model
+gemini-4-neon-xhigh, 2026-12-04, upstream
+PR #176447), with
+`proofs/oeis-a214495.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only).  Disclosure: the
+statement and reduction checks printed only
+their definition lines, namespaces, imports and
+the types of their `main` theorems, and the
+proof existence check printed only file length
+and `sorry` count metadata, which were seen; no
+upstream proof or pull request body was read,
+and no code was copied.  This is our own proof,
+a verified local proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1574,7 +1613,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA229610.main`,
 `Musemath.OeisA355885.main`,
 `Musemath.OeisA144743.main`, only `propext` and
-`Quot.sound` for `Musemath.OeisA045999.main`, and
+`Quot.sound` for `Musemath.OeisA045999.main` and
+`Musemath.OeisA214495.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
 ## Status and credit
