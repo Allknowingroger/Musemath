@@ -53,3 +53,4 @@ import Musemath.OeisA282318
 import Musemath.OeisA258141
 import Musemath.OeisA077767
 import Musemath.OeisA088018
+import Musemath.OeisA303702
