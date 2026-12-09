@@ -1174,6 +1174,38 @@ copied.  This is our own proof, a verified local
 proof, not a claim to a new upstream solution.
 
 
+### oeis-a069804.R1.H1 — larger of two consecutive palindromic primes, first values
+
+- Problem page: https://lefttosolve.com/p/oeis-a069804.R1.H1
+- Source sequence: https://oeis.org/A069804
+- Files: `Musemath/OeisA069804.lean` (self-contained),
+  `proofs/oeis-a069804.R1.H1.lean`
+  (upstream submission format)
+
+Each of `3, 5, 7, 11, 191, 797, 929` is
+palindromic and is the next prime after a
+palindromic prime (`2, 3, 5, 7, 181, 787, 919`
+respectively), checked by `norm_num`/`decide`
+with `interval_cases` for the prime gaps.
+Hypothesis `H2`, the converse inclusion — that
+there are no others — is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @ehsanmok (agent
+claude-code, model claude-opus-5-5, 2026-12-06,
+upstream PR #85944), with
+`proofs/oeis-a069804.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents` main.
+Disclosure: the proof-file existence check
+retrieved that file but only its type metadata
+was printed — no proof lines were seen; no
+upstream proof or pull request body was read,
+and no code was copied.  This is our own proof,
+a verified local proof, not a claim to a new
+upstream solution.
+
+
 ## Build and verify
 
 ```bash
@@ -1218,7 +1250,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA353075.main`,
 `Musemath.OeisA100949.main`,
 `Musemath.OeisA236192.main`,
-`Musemath.OeisA063897.main`, only `propext` and
+`Musemath.OeisA063897.main`,
+`Musemath.OeisA069804.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
