@@ -2350,6 +2350,49 @@ body was read, and no code was copied. This
 is our own proof, not a claim to a new
 upstream solution.
 
+### oeis-a240130.R1.H1 — prime of the form p² + k², p prime up to 500
+
+- Problem page: https://lefttosolve.com/p/oeis-a240130.R1.H1
+- Source sequence: https://oeis.org/A240130
+- Files: `Musemath/OeisA240130.lean` (self-contained),
+  `proofs/oeis-a240130.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a240130.R1`: for every prime `p ≤ 500`
+there is a natural `k` such that
+`p ^ 2 + k ^ 2` is prime. The proof is a
+boolean witness search over `k < 29` (largest
+witness `k = 28`, at `p = 443`), with
+primality by trial division by the primes up
+to `499`, sound since every value tested is
+at most `500 ^ 2 + 28 ^ 2 = 250784 < 503 ^ 2`,
+checked for all `p ≤ 500` by kernel `decide`.
+The other hypothesis of the reduction (`H2`,
+for primes `500 < p`) is not proved here.
+
+Duplicate status:
+`proofs/oeis-a240130.R1.H1.lean` is present on
+upstream `lefttosolve2/open-math-agents` main
+(existence/metadata only, 3094 chars, `sorry`
+count 0). Exact statement verified 2026-12-09
+from upstream statement/reduction definition
+lines only, with reduction proof lines
+filtered out before printing (statement
+`sorry` count 1, only statement `main`;
+reductions `sorry` count 0). Disclosure: a
+semantic issue search returned unrelated
+issue titles only, an exact-title pull
+request search found no match, and the
+queue's PR #177265 turned out to be an
+unrelated closed/merged batch pull request
+(title/state only, body filtered out), so
+duplicate status rests on the upstream proof
+file. No upstream proof, pull request or
+reduction body was read, and no code was
+copied. This is our own proof, not a claim to
+a new upstream solution.
+
 ## Build and verify
 
 
@@ -2421,7 +2464,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA051250.main` and
 `Musemath.OeisA248189.main` and
 `Musemath.OeisA052999.main` and
-`Musemath.OeisA249112.main`, only `propext` and
+`Musemath.OeisA249112.main` and
+`Musemath.OeisA240130.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
