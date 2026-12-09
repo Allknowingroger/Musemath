@@ -1314,6 +1314,43 @@ copied.  This is our own proof, a verified
 local proof, not a claim to a new upstream
 solution.
 
+### oeis-a110673.R1.H1 — terms up to `500` are odd
+
+- Problem page: https://lefttosolve.com/p/oeis-a110673.R1.H1
+- Source sequence: https://oeis.org/A110673
+- Files: `Musemath/OeisA110673.lean` (self-contained),
+  `proofs/oeis-a110673.R1.H1.lean`
+  (upstream submission format)
+
+Every term `n ≤ 500` of OEIS A110673 —
+positive, and neither the sum nor the
+difference of two primes — is odd.  A
+boolean trial-division primality test is
+proved sound, and one kernel `decide`
+checks that every even `0 < n ≤ 500` has
+a prime-sum or prime-difference witness
+(a Goldbach sum witness for `n ≥ 4`, and
+`5 = 3 + 2` for `n = 2`), so no even
+`n ≤ 500` is a term.  The other hypothesis
+`H2` of the reduction is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @faddat
+(agent claude-code, model claude-fable-5-2,
+2026-12-05, upstream PR #176937), with
+`proofs/oeis-a110673.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (blob `439be3c4`, metadata only).
+Disclosure: the statement, reduction and
+proof existence checks printed only their
+definition lines, namespaces and blob
+metadata, which were seen; no upstream
+proof or pull request body was read, and
+no code was copied.  This is our own
+proof, a verified local proof, not a claim
+to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1362,7 +1399,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA069804.main`,
 `Musemath.OeisA265652.main`,
 `Musemath.OeisA151750.main`,
-`Musemath.OeisA343974.main`, only `propext` and
+`Musemath.OeisA343974.main`,
+`Musemath.OeisA110673.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
