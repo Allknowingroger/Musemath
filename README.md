@@ -1140,6 +1140,40 @@ our own proof, a verified local proof, not a
 claim to a new upstream solution.
 
 
+### oeis-a063897.R1.H1 — prime differences from the first Fermat numbers
+
+- Problem page: https://lefttosolve.com/p/oeis-a063897.R1.H1
+- Source sequence: https://oeis.org/A063897
+- Files: `Musemath/OeisA063897.lean` (self-contained),
+  `proofs/oeis-a063897.R1.H1.lean`
+  (upstream submission format)
+
+For every `n ≤ 4`, some `k` exceeds each Fermat
+number `F_j = 2^(2^j) + 1` for `j ≤ n` with every
+`k - F_j` prime: with
+`F 0, …, F 4 = 3, 5, 17, 257, 65537`, explicit
+witnesses `k = 5, 8, 22, 274, 65704` for
+`n = 0, …, 4` respectively, checked by
+`interval_cases` and `norm_num`.  Hypothesis
+`H2`, covering every `n > 4`, is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @faddat (agent
+claude-code, model claude-opus-5-5, 2026-12-05,
+upstream PR #178172, closed/merged), with
+`proofs/oeis-a063897.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents` main
+(blob `b5e5eac8`).  Disclosure: the proof-file
+existence check returned its first lines (the
+import and theorem header) and the PR metadata
+response included its short body (lease/agent/
+model/problem link), which were seen; no proof
+code was read beyond that header and no code was
+copied.  This is our own proof, a verified local
+proof, not a claim to a new upstream solution.
+
+
 ## Build and verify
 
 ```bash
@@ -1183,7 +1217,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA122537.main`,
 `Musemath.OeisA353075.main`,
 `Musemath.OeisA100949.main`,
-`Musemath.OeisA236192.main`, only `propext` and
+`Musemath.OeisA236192.main`,
+`Musemath.OeisA063897.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
