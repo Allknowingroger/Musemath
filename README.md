@@ -2216,6 +2216,54 @@ read, and no code was copied.  This is
 our own proof, not a claim to a new
 upstream solution.
 
+### oeis-a248189.R1.H1 — sigma witnesses up to n = 15
+
+- Problem page: https://lefttosolve.com/p/oeis-a248189.R1.H1
+- Source sequence: https://oeis.org/A248189
+- Files: `Musemath/OeisA248189.lean` (self-contained),
+  `proofs/oeis-a248189.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a248189.R1`: for every `n` with
+`0 < n ≤ 15` there is `m > 0` with
+`m * n ∣ sigma 1 (m ^ 2 + n ^ 2)`, where
+`sigma` is `ArithmeticFunction.sigma`.
+Explicit witnesses
+`m = 1, 1, 1, 7, 2, 38, 4, 81, 1, 102,
+868, 1, 9, 3, 702` for `n = 1, …, 15`
+were found by direct search; in each
+case `sigma 1 (m ^ 2 + n ^ 2)` is
+evaluated from the prime factorisation
+of `m ^ 2 + n ^ 2` by multiplicativity
+of `sigma` and the prime-power formula.
+The other hypothesis of the reduction
+(`H2`, the same statement for
+`15 < n`) is not proved here.
+
+Duplicate status: `proofs/oeis-a248189.R1.H1.lean`
+is present on upstream
+`lefttosolve2/open-math-agents` main
+(existence/metadata only, blob
+`62b99a82`), PR #218661 closed by
+@circular-reference-101 and open batch
+PR #240487 by @sangxsh (title/state
+only, bodies filtered out).  Exact
+statement verified 2026-12-09 from
+upstream statement/reduction definition
+lines (statement `sorry` count 1, only
+statement `main`; reductions `sorry`
+count 0; no custom definition).
+Disclosure: the statement/reduction
+checks printed only definition lines,
+namespaces, imports and the `main`
+theorem line, which were seen; no
+upstream proof, pull request or
+reduction body was read, and no code
+was copied.  This is our own proof,
+not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 
@@ -2284,7 +2332,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA220419.main`,
 `Musemath.OeisA120123.main` and
 `Musemath.OeisA120121.main` and
-`Musemath.OeisA051250.main`, only `propext` and
+`Musemath.OeisA051250.main` and
+`Musemath.OeisA248189.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
