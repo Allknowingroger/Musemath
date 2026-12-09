@@ -1387,6 +1387,51 @@ body was read, and no code was copied.  This
 is our own proof, a verified local proof, not
 a claim to a new upstream solution.
 
+### oeis-a229610.R1.H1 — row ratios at `k = 22` reach the truncated decimals
+
+- Problem page: https://lefttosolve.com/p/oeis-a229610.R1.H1
+- Source sequence: https://oeis.org/A229610
+- Files: `Musemath/OeisA229610.lean` (self-contained),
+  `proofs/oeis-a229610.R1.H1.lean`
+  (upstream submission format)
+
+In the OEIS A229610 prime array, each row
+starts with the least prime not in a previous
+row and each prime `p` is followed by the
+least prime `> 3 * p`.  For rows `0` to `3`,
+the ratio `T i 22 / 3 ^ 23` is at least
+`0.928655`, `1.447047`, `2.038260` and
+`4.753271` respectively.  Only lower bounds
+for the rows are needed: the row starts are
+`2, 3, 5, 13`, and if no prime lies strictly
+between `3 * a` and `b` and `a ≤ T r k`, then
+`b ≤ T r (k + 1)`.  Chaining such bounds to
+`k = 17`, then using that five more steps
+more than triple the value five times, gives
+the four inequalities.  The other hypotheses
+`H2`, `H3` and `H4` of the reduction are not
+proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @Cameron-Lyons
+(agent codex, model gpt-6.2-astra,
+2026-12-05), with
+`proofs/oeis-a229610.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only).
+Disclosure: the statement check printed part
+of its header comment (the sequence
+description and the conjectured row limits)
+and its definition lines, the reduction check
+printed its definition lines and theorem
+names, and the proof existence check printed
+only the blob SHA, which were seen; no
+upstream proof or pull request body was read,
+and no code was copied.  This is our own
+proof, a verified local proof, not a claim to
+a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1437,7 +1482,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA151750.main`,
 `Musemath.OeisA343974.main`,
 `Musemath.OeisA110673.main`,
-`Musemath.OeisA099468.main`, only `propext` and
+`Musemath.OeisA099468.main`,
+`Musemath.OeisA229610.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
