@@ -2040,6 +2040,47 @@ This is our own proof, a verified local
 proof, not a claim to a new upstream
 solution.
 
+### oeis-a220419.R1.H1 — prime triples for `527 < n ≤ 557`
+
+- Problem page: https://lefttosolve.com/p/oeis-a220419.R1.H1
+- Source sequence: https://oeis.org/A220419
+- Files: `Musemath/OeisA220419.lean` (self-contained),
+  `proofs/oeis-a220419.R1.H1.lean`
+  (upstream submission format)
+
+This proves that every `n` with
+`527 < n ≤ 557` is `x + y` for positive
+`x, y` with `2 * x + 1`, `2 * y - 1` and
+`x ^ 3 + 2 * y ^ 3` all prime, by explicit
+witnesses `x` for `n = 528, …, 557`
+checked by `interval_cases` and
+`norm_num` primality certificates
+(largest cubic prime `291072413`, at
+`n = 547`).  The other hypothesis `H2`
+of the reduction (the corresponding
+statement for `557 < n`) is not proved
+here.
+
+Duplicate status: checking before proof
+work found `proofs/oeis-a220419.R1.H1.lean`
+already present on upstream
+`lefttosolve2/open-math-agents` main
+(existence/metadata only), so this step
+was already proved upstream; an
+exact-title pull request search found no
+matching title.  Disclosure: the problem
+page fetch timed out; the statement and
+reduction checks printed only definition
+lines, namespaces, imports and the `main`
+type, the proof existence check printed
+only length and `sorry`-count metadata,
+and a broader search returned unrelated
+issue titles only, which were seen; no
+upstream proof or pull request body was
+read, and no code was copied.  This is
+our own proof, a verified local proof,
+not a claim to a new upstream solution.
+
 ## Build and verify
 
 
@@ -2103,8 +2144,9 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA088018.main`,
 `Musemath.OeisA303702.main`,
 `Musemath.OeisA095017.main`,
-`Musemath.OeisA250204.main` and
-`Musemath.OeisA260928.main`, only `propext` and
+`Musemath.OeisA250204.main`,
+`Musemath.OeisA260928.main` and
+`Musemath.OeisA220419.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
