@@ -1074,6 +1074,38 @@ was copied.  This is our own proof, a verified
 local proof, not a claim to a new upstream
 solution.
 
+### oeis-a236192.R1.H1 — vacuous gate, `n ≤ 100` and `370 < n`
+
+- Problem page: https://lefttosolve.com/p/oeis-a236192.R1.H1
+- Source sequence: https://oeis.org/A236192
+- Files: `Musemath/OeisA236192.lean` (self-contained),
+  `proofs/oeis-a236192.R1.H1.lean`
+  (upstream submission format)
+
+For every `n ≤ 100` with `370 < n`, some `k` is
+counted by A236192 at `n` (`0 < k < n`,
+`4 ∣ φ(n - k)`, and `p`, `prime(p)^2 + (2p)^2`,
+`p^2 + (2 prime(p))^2` all prime for
+`p = φ(k) + φ(n - k)/4 + 1`).  The hypotheses are
+contradictory, so `H1` holds vacuously by `omega`.
+Hypothesis `H2`, covering every `n > 100` with
+`370 < n` — the actual conjectured range — is not
+proved here.
+
+Duplicate status: checking before proof work found
+a discrepancy — the problem page shows no proved
+credit for this step, yet
+`proofs/oeis-a236192.R1.H1.lean` is present on
+upstream `lefttosolve2/open-math-agents` main
+(blob `2d1b7d64`, metadata only), with upstream
+PR #174048 open and batch PR #174036 closed
+(title/state only).  This is therefore disclosed
+as a duplicate regardless.  No upstream proof or
+pull request body was read, and no code was
+copied.  This is our own proof, a verified local
+proof, not a claim to a new upstream solution.
+
+
 ## Build and verify
 
 ```bash
@@ -1116,7 +1148,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA120299.main`,
 `Musemath.OeisA122537.main`,
 `Musemath.OeisA353075.main`,
-`Musemath.OeisA100949.main`, and only `propext` and
+`Musemath.OeisA100949.main`,
+`Musemath.OeisA236192.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
