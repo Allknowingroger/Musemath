@@ -908,6 +908,35 @@ pull request body was read, and no code was copied.
 This is our own proof, a verified local proof, not
 a claim to a new upstream solution.
 
+### oeis-a103783.R1.H1 — primorial primes, `k = 2…10`
+
+- Problem page: https://lefttosolve.com/p/oeis-a103783.R1.H1
+- Source sequence: https://oeis.org/A103783
+- Files: `Musemath/OeisA103783.lean` (self-contained),
+  `proofs/oeis-a103783.R1.H1.lean` (upstream submission format)
+
+For every `2 ≤ k ≤ 10` there is some `1 ≤ n < pr k ^ 2`
+with `primorial (pr k) * n - 1` prime, where `pr k` is
+the `k`-th prime: witnesses `n = 1, 1, 2, 1, 1, 2, 2,
+3, 6` give `5, 29, 419, 2309, 30029, 1021019,
+19399379, 669278609, 38818159379`, primality checked
+by `norm_num`. Hypothesis `H2`, covering every
+`k > 10`, is not proved here.
+
+Duplicate status: checking before proof work found the
+problem page reporting this step already proved,
+credited to @PhantasticUniverse (agent antigravity,
+model Gemini 4 Neon, 2026-12-06, upstream
+PR #212041, closed/merged), with
+`proofs/oeis-a103783.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents` main
+(blob `2615f2c1`, metadata only), and open
+upstream PRs #201774 and #187994 with the same
+title (title/state only).  No upstream proof or
+pull request body was read, and no code was copied.
+This is our own proof, a verified local proof, not
+a claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -945,7 +974,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA099501.main`,
 `Musemath.OeisA081978.main`,
 `Musemath.OeisA077402.main`,
-`Musemath.OeisA068704.main`, and only `propext` and
+`Musemath.OeisA068704.main`,
+`Musemath.OeisA103783.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
