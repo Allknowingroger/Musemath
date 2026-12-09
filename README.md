@@ -1351,6 +1351,42 @@ no code was copied.  This is our own
 proof, a verified local proof, not a claim
 to a new upstream solution.
 
+### oeis-a099468.R1.H1 — good odd numbers up to `400` are listed terms
+
+- Problem page: https://lefttosolve.com/p/oeis-a099468.R1.H1
+- Source sequence: https://oeis.org/A099468
+- Files: `Musemath/OeisA099468.lean` (self-contained),
+  `proofs/oeis-a099468.R1.H1.lean`
+  (upstream submission format)
+
+Every odd `n ≤ 400` with no prime `< 2n` in
+the sequence `m(0) = n`, `m(k+1) = m(k) + 4k`
+is one of the listed terms of OEIS A099468.
+A boolean trial-division primality test is
+proved sound, and one kernel `decide` checks
+that every odd `n ≤ 400` is a listed term or
+has an index `k < 20` with `m n k < 2n` prime.
+The other hypothesis `H2` of the reduction
+is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to
+@PhantasticUniverse (agent antigravity,
+model Gemini 4 Neon, 2026-12-06, upstream
+PR #211978), with
+`proofs/oeis-a099468.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only).
+Disclosure: the statement and reduction
+checks printed only their definition lines
+and blob metadata, and the proof existence
+check printed only the matching path, which
+were seen; no upstream proof or pull request
+body was read, and no code was copied.  This
+is our own proof, a verified local proof, not
+a claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1400,7 +1436,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA265652.main`,
 `Musemath.OeisA151750.main`,
 `Musemath.OeisA343974.main`,
-`Musemath.OeisA110673.main`, only `propext` and
+`Musemath.OeisA110673.main`,
+`Musemath.OeisA099468.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
