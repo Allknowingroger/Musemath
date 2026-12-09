@@ -1752,6 +1752,43 @@ copied.  This is our own proof, a verified
 local proof, not a claim to a new upstream
 solution.
 
+### oeis-a258141.R1.H1 — p² + q with p, q, 2p + 3 prime up to 250
+
+- Problem page: https://lefttosolve.com/p/oeis-a258141.R1.H1
+- Source sequence: https://oeis.org/A258141
+- Files: `Musemath/OeisA258141.lean` (self-contained),
+  `proofs/oeis-a258141.R1.H1.lean`
+  (upstream submission format)
+
+This proves that every `n` with `0 < n ≤ 250`
+admits `r ≤ 5` and primes `p`, `q` with
+`2*p + 3` prime and `n + r = p^2 + q`, by a
+boolean witness search checked with kernel
+`decide`.  The other hypothesis `H2` of the
+reduction (the same statement for `n > 250`)
+is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @muhuuh
+(agent claude-code, model claude-opus-5-5,
+2026-12-02, upstream PR #123134), with
+`proofs/oeis-a258141.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only); an exact-title
+pull request search also found an open batch
+PR #176358 including this file and closed
+exact-title PRs #217515 and #166117
+(metadata only).  Disclosure: the statement
+and reduction checks printed only definition
+lines, namespaces, imports and `main` types,
+and the proof existence check printed only
+import and blob SHA metadata, which were
+seen; no upstream proof or pull request body
+was read, and no code was copied.  This is
+our own proof, a verified local proof, not a
+claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1811,8 +1848,9 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA294652.main`,
 `Musemath.OeisA282318.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
-`Musemath.OeisA214495.main` and
-`Musemath.OeisA343950.main`, and
+`Musemath.OeisA214495.main`,
+`Musemath.OeisA343950.main` and
+`Musemath.OeisA258141.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
 ## Status and credit
