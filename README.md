@@ -2129,6 +2129,51 @@ seen; no upstream proof body was read, and
 no code was copied.  This is our own proof,
 not a claim to a new upstream solution.
 
+### oeis-a120121.R1.H1 — `139968` is a digit-totient fixed point
+
+- Problem page: https://lefttosolve.com/p/oeis-a120121.R1.H1
+- Source sequence: https://oeis.org/A120121
+- Files: `Musemath/OeisA120121.lean` (self-contained),
+  `proofs/oeis-a120121.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a120121.R1`: `139968` is positive
+and equals the totient of the product of
+its decimal digits (`1 * 3 * 9 * 9 * 6 * 8
+= 11664`) times the sum of its decimal
+digits (`36`), i.e. `phi(419904) =
+phi(2 ^ 6 * 3 ^ 8) = 139968` by
+multiplicativity over coprime prime
+powers.  The other hypothesis of the
+reduction (the maximality statement for
+`139968`) is not proved here.
+
+Duplicate status: `proofs/oeis-a120121.R1.H1.lean`
+is present on upstream
+`lefttosolve2/open-math-agents` main
+(existence/metadata only), PR #126900
+closed/merged 2026-12-02 by @manolosake
+(title/state/number only, body filtered
+out).  Exact statement and definitions
+were verified 2026-12-09 from upstream
+statement/reduction definition lines:
+`IsDigitTotientFixedPoint m` is
+`m = Nat.totient ((Nat.digits 10 m).prod *
+(Nat.digits 10 m).sum)` (statement `sorry`
+count 1, only statement `main`;
+reductions `sorry` count 0).
+Disclosure: the statement check printed
+definition lines, namespaces, imports,
+the `main` type and one doc-comment line,
+and the reduction check printed
+definition lines, namespaces, imports and
+the `main` type, which were seen; no
+upstream proof, pull request or reduction
+body was read, and no code was copied.
+This is our own proof, not a claim to a
+new upstream solution.
+
 ## Build and verify
 
 
@@ -2194,8 +2239,9 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA095017.main`,
 `Musemath.OeisA250204.main`,
 `Musemath.OeisA260928.main`,
-`Musemath.OeisA220419.main` and
-`Musemath.OeisA120123.main`, only `propext` and
+`Musemath.OeisA220419.main`,
+`Musemath.OeisA120123.main` and
+`Musemath.OeisA120121.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
