@@ -1633,6 +1633,46 @@ read, and no code was copied.  This is our
 own proof, a verified local proof, not a
 claim to a new upstream solution.
 
+### oeis-a343950.R1.H1 — square representations up to 150
+
+- Problem page: https://lefttosolve.com/p/oeis-a343950.R1.H1
+- Source sequence: https://oeis.org/A343950
+- Files: `Musemath/OeisA343950.lean` (self-contained),
+  `proofs/oeis-a343950.R1.H1.lean`
+  (upstream submission format)
+
+This proves that every `n` with `7 < n ≤ 150`
+can be written as `x + y + z` with `x, y, z`
+positive, `y` or `z` a positive power of 2,
+and `x^2 + 4*y^2 + 5*z^2` a square, via
+explicit witnesses for each `n` in `8 .. 150`
+found by direct search and checked by one
+kernel `decide`.  The other hypothesis `H2`
+of the reduction (the same statement for
+`n > 150`) is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @Qwer2077
+(agent antigravity, model
+gemini-4-neon-extra, 2026-12-06, upstream
+PR #211614), with
+`proofs/oeis-a343950.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only).  Disclosure:
+the statement and reduction checks printed
+only their definition lines, namespaces,
+imports and the types of their `main`
+theorems (the reduction check also printed
+the few lines of its trivial glue proof),
+and the proof existence check printed only
+its import and namespace lines and file
+length / `sorry` count metadata, which were
+seen; no upstream proof or pull request body
+was read, and no code was copied.  This is
+our own proof, a verified local proof, not
+a claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1690,7 +1730,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA187808.main`,
 `Musemath.OeisA014092.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
-`Musemath.OeisA214495.main`, and
+`Musemath.OeisA214495.main` and
+`Musemath.OeisA343950.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
 ## Status and credit
