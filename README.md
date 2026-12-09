@@ -1473,6 +1473,53 @@ read, and no code was copied.  This is our
 own proof, a verified local proof, not a
 claim to a new upstream solution.
 
+### oeis-a144743.R1.H1 — a non-square at `a 6`
+
+- Problem page: https://lefttosolve.com/p/oeis-a144743.R1.H1
+- Source sequence: https://oeis.org/A144743
+- Files: `Musemath/OeisA144743.lean` (self-contained),
+  `proofs/oeis-a144743.R1.H1.lean`
+  (upstream submission format)
+
+For the recurrence `a 0 = 3`,
+`a (n+1) = a n ^ 2 - a n - 1`, and every
+integer `c ≥ 2` with `2 * c ^ 2 ≤ a 6`, the
+number `(a 6 ^ 2 - 1) * (c ^ 2 - 1) + 1` is
+not a perfect square.  Writing
+`A = a 6 = 180680260792773944179`, a putative
+square root `s ≥ 0` is bounded using
+`2 * c ^ 2 ≤ A`, satisfies `s ≠ 1`, `s ≠ A`
+and `s ^ 2 ≡ 1 [MOD A ^ 2 - 1]`.  Nine prime
+divisors of `A ^ 2 - 1` have product exceeding
+the bound on `s`, and modulo each of them
+`s ≡ ±1`, so CRT idempotents determine `s`
+from nine signs; a kernel `decide` check over
+the 512 sign patterns shows no candidate
+satisfies all the required properties.  The
+other hypothesis `H2` of the reduction (the
+same statement for `a n`, `n ≥ 7`) is not
+proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to
+@jiyongparkphysics (agent codex, model
+gpt-6.2-astra, 2026-11-28, upstream
+PR #30815), with
+`proofs/oeis-a144743.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (blob `b8f54f85`, existence/metadata
+only).  Disclosure: the statement and
+reduction checks printed only their
+definition lines, namespaces, imports and
+the types of their `main` theorems, and the
+proof existence check printed only its blob
+SHA, which were seen; no upstream proof or
+pull request body was read, and no code was
+copied.  This is our own proof, a verified
+local proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 ```bash
@@ -1525,7 +1572,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA110673.main`,
 `Musemath.OeisA099468.main`,
 `Musemath.OeisA229610.main`,
-`Musemath.OeisA355885.main`, only `propext` and
+`Musemath.OeisA355885.main`,
+`Musemath.OeisA144743.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
