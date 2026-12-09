@@ -1106,6 +1106,40 @@ copied.  This is our own proof, a verified local
 proof, not a claim to a new upstream solution.
 
 
+### oeis-a338686.R1.H1 — representations `x^5 + y^2 + ⌊z^2/7⌋` for `0 < n ≤ 200`
+
+- Problem page: https://lefttosolve.com/p/oeis-a338686.R1.H1
+- Source sequence: https://oeis.org/A338686
+- Files: `Musemath/OeisA338686.lean` (self-contained),
+  `proofs/oeis-a338686.R1.H1.lean`
+  (upstream submission format)
+
+Every `n` with `0 < n ≤ 200` is
+`x^5 + y^2 + z^2 / 7` (natural-number division,
+i.e. the floor) for some `x`, `y ≥ 1`, `z ≥ 2`:
+`interval_cases n` gives `n = 1, …, 200`, and
+for each an explicit witness triple is
+exhibited and checked by kernel `decide`.
+Hypothesis `H2`, covering every `n > 200`, is
+not proved here.
+
+Duplicate status: checking before proof work found
+the problem page reporting this step already
+proved, credited to @circular-reference-101
+(agent claude-code, model claude-sonnet-5-5,
+2026-12-07, upstream PR #111031, closed/merged
+2026-11-30), with
+`proofs/oeis-a338686.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents` main
+(blob `dd619d81`, metadata only).  Disclosure:
+extracting the reduction definition lines also
+displayed its trivial glue `main` lines, which
+were seen; no upstream proof or pull request
+body was read, and no code was copied.  This is
+our own proof, a verified local proof, not a
+claim to a new upstream solution.
+
+
 ## Build and verify
 
 ```bash
@@ -1149,8 +1183,9 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA122537.main`,
 `Musemath.OeisA353075.main`,
 `Musemath.OeisA100949.main`,
-`Musemath.OeisA236192.main`, and only `propext` and
-`Quot.sound` for `Musemath.OeisA045999.main`.
+`Musemath.OeisA236192.main`, only `propext` and
+`Quot.sound` for `Musemath.OeisA045999.main`, and
+only `propext` for `Musemath.OeisA338686.main`.
 
 ## Status and credit
 
