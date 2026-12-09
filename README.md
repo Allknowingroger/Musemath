@@ -2439,6 +2439,55 @@ pull request or reduction body was read, and
 no code was copied. This is our own proof,
 not a claim to a new upstream solution.
 
+### oeis-a319012.R1.H1 — squares in a prime-sum sequence, n up to 16
+
+- Problem page: https://lefttosolve.com/p/oeis-a319012.R1.H1
+- Source sequence: https://oeis.org/A319012
+- Files: `Musemath/OeisA319012.lean` (self-contained),
+  `proofs/oeis-a319012.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a319012.R1`: for `1 ≤ n ≤ 16`, `a n`
+is a perfect square if and only if `n = 2`
+or `n = 3`, where `a n` is the sum over
+`i = 1, …, n` of the prime with 0-indexed
+index `n * (i - 1) + i - 1`. The other
+hypothesis of the reduction (`H2`, no
+squares for `16 < n`) is not proved here.
+The 96 distinct prime indices needed are
+identified by a boolean prime count (trial
+division by the primes up to `37`, sound
+below `41 ^ 2`) checked by kernel `decide`,
+giving `a 1, …, a 16 = 2, 9, 36, 99, 224,
+407, 724, 1129, 1700, 2451, 3382, 4543,
+5986, 7661, 9724, 12041`; `9 = 3 ^ 2` and
+`36 = 6 ^ 2`, and every other value lies
+strictly between consecutive squares.
+
+Duplicate status:
+`proofs/oeis-a319012.R1.H1.lean` is present
+on upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only, 13449 chars,
+`sorry` count 0), and upstream PR #212873
+`oeis-a319012.R1.H1` by
+@PhantasticUniverse is closed/merged
+(title/state/author only, body filtered
+out). Exact statement verified 2026-12-09
+from upstream statement/reduction
+definition lines only, with reduction proof
+lines filtered out before printing
+(statement `sorry` count 1, only statement
+`main`; reductions `sorry` count 0).
+Disclosure: the statement/reduction checks
+printed only definition lines, namespaces,
+imports and `main`/`H1`/`H2` types, and a
+code search returned only file names/paths.
+No upstream proof, pull request or
+reduction body was read, and no code was
+copied. This is our own proof, not a claim
+to a new upstream solution.
+
 ## Build and verify
 
 
@@ -2512,7 +2561,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA052999.main` and
 `Musemath.OeisA249112.main` and
 `Musemath.OeisA240130.main` and
-`Musemath.OeisA188542.main`, only `propext` and
+`Musemath.OeisA188542.main` and
+`Musemath.OeisA319012.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
