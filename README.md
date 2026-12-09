@@ -1044,6 +1044,36 @@ request body was read, and no code was copied.
 This is our own proof, a verified local proof,
 not a claim to a new upstream solution.
 
+### oeis-a100949.R1.H1 — prime plus semiprime partitions, `11 ≤ n ≤ 50`
+
+- Problem page: https://lefttosolve.com/p/oeis-a100949.R1.H1
+- Source sequence: https://oeis.org/A100949
+- Files: `Musemath/OeisA100949.lean` (self-contained),
+  `proofs/oeis-a100949.R1.H1.lean`
+  (upstream submission format)
+
+For every `n ≤ 50` with `10 < n`, `a n > 0`, where
+`a n` counts the primes `p < n` such that `n - p`
+is semiprime (`cardFactors (n - p) = 2`).  For
+each `11 ≤ n ≤ 50` an explicit prime `p < n` is
+exhibited with `n - p` a product of two primes,
+so `cardFactors (n - p) = 1 + 1 = 2` and `p`
+lies in the filtered finset defining `a n`.
+Hypothesis `H2`, covering every `n > 50`, is not
+proved here.
+
+Duplicate status: checking before proof work found
+the problem page reporting this step already
+proved, credited to @Hashflower (2026-11-30,
+upstream PR #113986, closed/merged), with
+`proofs/oeis-a100949.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents` main
+(blob `e2d677d8`, metadata only).  No upstream
+proof or pull request body was read, and no code
+was copied.  This is our own proof, a verified
+local proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 ```bash
@@ -1085,7 +1115,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA103783.main`,
 `Musemath.OeisA120299.main`,
 `Musemath.OeisA122537.main`,
-`Musemath.OeisA353075.main`, and only `propext` and
+`Musemath.OeisA353075.main`,
+`Musemath.OeisA100949.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
