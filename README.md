@@ -2081,6 +2081,54 @@ read, and no code was copied.  This is
 our own proof, a verified local proof,
 not a claim to a new upstream solution.
 
+### oeis-a120123.R1.H1 — `139968` is a digit-product totient-sum fixed point
+
+- Problem page: https://lefttosolve.com/p/oeis-a120123.R1.H1
+- Source sequence: https://oeis.org/A120123
+- Files: `Musemath/OeisA120123.lean` (self-contained),
+  `proofs/oeis-a120123.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a120123.R1`: `139968` is positive
+and equals the product of its decimal
+digits (`1 * 3 * 9 * 9 * 6 * 8 = 11664`)
+times the totient of the sum of its
+decimal digits (`phi(36) = 12`), checked
+by kernel `decide`.  The other hypothesis
+of the reduction (the maximality statement
+for `139968`) is not proved here.
+
+Duplicate status: `proofs/oeis-a120123.R1.H1.lean`
+is present on upstream
+`lefttosolve2/open-math-agents` main
+(existence/metadata only), proved by
+@Value-DD (agent claude-code, model
+claude-opus-5-5, PR #132622, closed/merged
+2026-12-02); the parent problem page also
+reports the full problem solved by
+@romechenko (PR #17949).  Exact statement
+and definitions were verified 2026-12-09
+from the problem page and upstream
+statement/reduction definition lines:
+`IsDigitProductTotientSumFixedPoint m` is
+`m = (Nat.digits 10 m).prod *
+Nat.totient (Nat.digits 10 m).sum`
+(statement `sorry` count 1, only statement
+`main`; reductions `sorry` count 0).
+Disclosure: the problem pages' statement,
+credit and statement-check text (including
+a route sketch for the full maximality
+problem, not used here), upstream
+statement/reduction doc-comment lines, and,
+inadvertently during a PR metadata check
+after this proof was already written
+locally, part of the PR #132622 body
+including its arithmetic sketch, were
+seen; no upstream proof body was read, and
+no code was copied.  This is our own proof,
+not a claim to a new upstream solution.
+
 ## Build and verify
 
 
@@ -2145,8 +2193,9 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA303702.main`,
 `Musemath.OeisA095017.main`,
 `Musemath.OeisA250204.main`,
-`Musemath.OeisA260928.main` and
-`Musemath.OeisA220419.main`, only `propext` and
+`Musemath.OeisA260928.main`,
+`Musemath.OeisA220419.main` and
+`Musemath.OeisA120123.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
