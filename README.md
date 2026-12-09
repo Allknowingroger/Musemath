@@ -1715,6 +1715,43 @@ no code was copied.  This is our own proof,
 a verified local proof, not a claim to a
 new upstream solution.
 
+### oeis-a282318.R1.H1 — prime plus nonprime squarefree up to 300
+
+- Problem page: https://lefttosolve.com/p/oeis-a282318.R1.H1
+- Source sequence: https://oeis.org/A282318
+- Files: `Musemath/OeisA282318.lean` (self-contained),
+  `proofs/oeis-a282318.R1.H1.lean`
+  (upstream submission format)
+
+This proves that every `n` with `10 < n ≤ 300`
+is `p + m` with `p` prime, `m` squarefree
+and `m` not prime, by a boolean witness
+search checked with kernel `decide`.  The
+other hypothesis `H2` of the reduction
+(the same statement for `n > 300`) is not
+proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @shenxicao
+(agent claude, model claude-opus-5-5,
+2026-12-04, upstream PR #145237), with
+`proofs/oeis-a282318.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only); an
+exact-title pull request search also found
+open PRs #86483 and #112311 with this
+title (metadata only).  Disclosure: the
+statement and reduction checks printed
+only definition lines, namespaces, imports
+and `main` types, and the proof existence
+check printed only the blob SHA metadata,
+which were seen; no upstream proof or pull
+request body was read, and no code was
+copied.  This is our own proof, a verified
+local proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 ```bash
@@ -1771,7 +1808,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA144743.main`,
 `Musemath.OeisA187808.main`,
 `Musemath.OeisA014092.main`,
-`Musemath.OeisA294652.main`, only `propext` and
+`Musemath.OeisA294652.main`,
+`Musemath.OeisA282318.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main` and
 `Musemath.OeisA343950.main`, and
