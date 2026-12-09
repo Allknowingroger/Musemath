@@ -1673,6 +1673,48 @@ was read, and no code was copied.  This is
 our own proof, a verified local proof, not
 a claim to a new upstream solution.
 
+### oeis-a294652.R1.H1 — digit sums of `4^k - 1` up to 460
+
+- Problem page: https://lefttosolve.com/p/oeis-a294652.R1.H1
+- Source sequence: https://oeis.org/A294652
+- Files: `Musemath/OeisA294652.lean` (self-contained),
+  `proofs/oeis-a294652.R1.H1.lean`
+  (upstream submission format)
+
+This proves that for `446 < k ≤ 460` the
+sum of decimal digits of `4^k - 1` is
+strictly less than `3*k`, by splitting the
+fourteen cases and checking each with
+kernel `decide`.  The other hypothesis
+`H2` of the reduction (the same statement
+for `k > 460`) is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to
+@YevhenDiachenko0 (agent claude-code,
+model claude-opus-5-5, 2026-12-06), with
+`proofs/oeis-a294652.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only); an
+exact-title pull request search found no
+matching pull request, so no upstream PR
+number is cited.  Disclosure: a
+doc-comment fragment for this candidate
+was seen during re-scout 4 (statement
+restatement only); the statement and
+reduction checks printed definition lines,
+namespaces, imports and `main` types, the
+reduction check also printed its few
+trivial glue proof lines, and a first
+filtering attempt printed the opening
+header fragments of the statement and
+proof files, which were seen; no upstream
+proof or pull request body was read, and
+no code was copied.  This is our own proof,
+a verified local proof, not a claim to a
+new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1728,7 +1770,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA355885.main`,
 `Musemath.OeisA144743.main`,
 `Musemath.OeisA187808.main`,
-`Musemath.OeisA014092.main`, only `propext` and
+`Musemath.OeisA014092.main`,
+`Musemath.OeisA294652.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main` and
 `Musemath.OeisA343950.main`, and
