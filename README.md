@@ -2393,6 +2393,52 @@ reduction body was read, and no code was
 copied. This is our own proof, not a claim to
 a new upstream solution.
 
+### oeis-a188542.R1.H1 — a prime between n³ − n and n³ + n, n up to 200
+
+- Problem page: https://lefttosolve.com/p/oeis-a188542.R1.H1
+- Source sequence: https://oeis.org/A188542
+- Files: `Musemath/OeisA188542.lean` (self-contained),
+  `proofs/oeis-a188542.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a188542.R1`: for every `n` with
+`1 ≤ n ≤ 200` there is a prime `p` with
+`n ^ 3 - n ≤ p ≤ n ^ 3 + n`. The other
+hypothesis of the reduction (`H2`, the same
+statement for `200 < n`) is not proved here.
+The proof is a boolean witness search over
+offsets `d ≤ 2 * n` from `n ^ 3 - n` (the
+largest first offset needed is `d = 53`, at
+`n = 137`), with primality tested by trial
+division by the primes up to `2828`,
+stopping once `d * d` exceeds the candidate
+— sound since every value tested is at most
+`200 ^ 3 + 200 = 8000200 < 2829 ^ 2` —
+checked for all `1 ≤ n ≤ 200` by kernel
+`decide`.
+
+Duplicate status:
+`proofs/oeis-a188542.R1.H1.lean` is present on
+upstream `lefttosolve2/open-math-agents` main
+(existence/metadata only, 12153 chars, `sorry`
+count 0), and upstream PR #124308
+`oeis-a188542.R1.H1` by @muhuuh is
+closed/merged (title/state/author only, body
+filtered out; an exact-title search returned
+no match). Exact statement verified
+2026-12-09 from upstream statement/reduction
+definition lines only, with reduction proof
+lines filtered out before printing (statement
+`sorry` count 1, only statement `main`;
+reductions `sorry` count 0). Disclosure: the
+statement/reduction checks printed only
+definition lines, namespaces, imports and
+`main`/`H1`/`H2` types. No upstream proof,
+pull request or reduction body was read, and
+no code was copied. This is our own proof,
+not a claim to a new upstream solution.
+
 ## Build and verify
 
 
@@ -2465,7 +2511,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA248189.main` and
 `Musemath.OeisA052999.main` and
 `Musemath.OeisA249112.main` and
-`Musemath.OeisA240130.main`, only `propext` and
+`Musemath.OeisA240130.main` and
+`Musemath.OeisA188542.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
