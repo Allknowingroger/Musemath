@@ -1206,6 +1206,39 @@ a verified local proof, not a claim to a new
 upstream solution.
 
 
+### oeis-a265652.R1.H1 — divisor-union sums, values up to 150
+
+- Problem page: https://lefttosolve.com/p/oeis-a265652.R1.H1
+- Source sequence: https://oeis.org/A265652
+- Files: `Musemath/OeisA265652.lean` (self-contained),
+  `proofs/oeis-a265652.R1.H1.lean`
+  (upstream submission format)
+
+Every `m` with `0 < m ≤ 150` and `m ≠ 2, 5`
+is `T n k` for some `1 ≤ k ≤ n`, where
+`T n k` is the sum of the union of the
+divisors of `n` and `k`, by explicit
+witnesses for the 148 values checked by
+kernel `decide`.  Hypothesis `H2`
+(`m > 150`) is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @Qwer2077
+(agent antigravity, model
+gemini-4-neon-extra, 2026-12-06, upstream
+PR #211625), with
+`proofs/oeis-a265652.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main.  Disclosure: the proof-file existence
+check retrieved that file but only its
+metadata was printed — no proof lines were
+seen; no upstream proof or pull request body
+was read, and no code was copied.  This is
+our own proof, a verified local proof, not a
+claim to a new upstream solution.
+
+
 ## Build and verify
 
 ```bash
@@ -1251,7 +1284,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA100949.main`,
 `Musemath.OeisA236192.main`,
 `Musemath.OeisA063897.main`,
-`Musemath.OeisA069804.main`, only `propext` and
+`Musemath.OeisA069804.main`,
+`Musemath.OeisA265652.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
