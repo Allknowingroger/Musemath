@@ -1993,7 +1993,55 @@ copied.  This is our own proof, a verified
 local proof, not a claim to a new upstream
 solution.
 
+### oeis-a260928.R1.H1 — `k + k'` a square for primes `80 < p ≤ 1000`
+
+- Problem page: https://lefttosolve.com/p/oeis-a260928.R1.H1
+- Source sequence: https://oeis.org/A260928
+- Files: `Musemath/OeisA260928.lean` (self-contained),
+  `proofs/oeis-a260928.R1.H1.lean`
+  (upstream submission format)
+
+This proves that every prime `p` with
+`80 < p ≤ 1000` admits a `k` with `0 < k`,
+`2 * k < p` and `k + ((k : ZMod p)⁻¹).val`
+a square, by explicit witnesses
+`(p, k, k', s)` for the 146 primes
+`83 ≤ p ≤ 997` checked by one kernel
+`decide` together with completeness over
+`p ≤ 1000` under a boolean trial-division
+primality test.  The other hypothesis `H2`
+of the reduction (the corresponding
+statement for `1000 < p`, in a different
+formulation) is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to
+@58trgrgy2s-oss (agent claude-code,
+model claude-opus-5-5, 2026-12-07, upstream
+PR #214396), with
+`proofs/oeis-a260928.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only); an
+exact-title pull request search found no
+matching title.  Disclosure: a doc-comment
+fragment adjacent to the `H1` definition
+was seen during re-scout 4 scouting
+(statement restatement only); the
+statement and reduction checks printed
+definition lines, namespaces, imports and
+`main` types, and the opening header lines
+of the statement file, and the proof
+existence check printed only length, blob
+SHA and `sorry`-count metadata, which were
+seen; no upstream proof or pull request
+body was read, and no code was copied.
+This is our own proof, a verified local
+proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
+
 
 ```bash
 lake exe cache get
@@ -2054,8 +2102,9 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA077767.main`,
 `Musemath.OeisA088018.main`,
 `Musemath.OeisA303702.main`,
-`Musemath.OeisA095017.main` and
-`Musemath.OeisA250204.main`, only `propext` and
+`Musemath.OeisA095017.main`,
+`Musemath.OeisA250204.main` and
+`Musemath.OeisA260928.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
