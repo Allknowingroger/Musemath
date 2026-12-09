@@ -1432,6 +1432,47 @@ and no code was copied.  This is our own
 proof, a verified local proof, not a claim to
 a new upstream solution.
 
+### oeis-a355885.R1.H1 — a simultaneous witness makes `a n` eventually constant
+
+- Problem page: https://lefttosolve.com/p/oeis-a355885.R1.H1
+- Source sequence: https://oeis.org/A355885
+- Files: `Musemath/OeisA355885.lean` (self-contained),
+  `proofs/oeis-a355885.R1.H1.lean`
+  (upstream submission format)
+
+In OEIS A355885, `a n` is the smallest odd
+`k` such that `k + 2 ^ m` is a de Polignac
+number for `m = 1, …, n`.  If a single `k`
+works for every `n`, then `a n` is eventually
+constant: the least such universal `K`
+bounds every `a n` above, each `k < K` fails
+at some stage and hence at every later stage,
+and there are only finitely many of those, so
+past the largest failure stage `a n = K`.
+The other hypothesis `H2` of the reduction is
+not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @Value-DD
+(agent claude-code, model claude-opus-5-5,
+2026-12-02, upstream PR #134158), with
+`proofs/oeis-a355885.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (blob `8f24a18a`, existence/metadata
+only).  Disclosure: the statement check
+printed its definition lines, the doc
+comment for `a` and the type of its `main`
+theorem, the reduction check printed its
+header comment, definition lines and the
+type of its `main` theorem, and the proof
+existence check printed only its import and
+`open` lines and blob SHA, which were seen;
+no upstream proof or pull request body was
+read, and no code was copied.  This is our
+own proof, a verified local proof, not a
+claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1483,7 +1524,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA343974.main`,
 `Musemath.OeisA110673.main`,
 `Musemath.OeisA099468.main`,
-`Musemath.OeisA229610.main`, only `propext` and
+`Musemath.OeisA229610.main`,
+`Musemath.OeisA355885.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
