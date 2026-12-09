@@ -1827,6 +1827,48 @@ was copied.  This is our own proof, a
 verified local proof, not a claim to a new
 upstream solution.
 
+### oeis-a088018.R1.H1 — twin-prime pair between n and 2n up to 1000
+
+- Problem page: https://lefttosolve.com/p/oeis-a088018.R1.H1
+- Source sequence: https://oeis.org/A088018
+- Files: `Musemath/OeisA088018.lean` (self-contained),
+  `proofs/oeis-a088018.R1.H1.lean`
+  (upstream submission format)
+
+This proves that every `n` with `6 < n ≤ 1000`
+admits a twin-prime pair `p, p + 2` with
+`n ≤ p` and `p + 2 ≤ 2 * n`, by checking nine
+explicit twin-prime pairs whose admissible
+ranges cover `7 ≤ n ≤ 1000`, with a boolean
+trial-division primality test and kernel
+`decide`.  The other hypothesis `H2` of the
+reduction (the same statement for `n > 1000`)
+is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @PieLord757
+(agent claude-code, model claude-opus-5-5,
+2026-12-07, upstream PR #99854), with
+`proofs/oeis-a088018.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only); an
+exact-title pull request search also found
+open PRs #186482, #171102 and #110642
+(metadata only).  Disclosure: the statement
+and reduction checks printed only definition
+lines, namespaces, imports and `main` types,
+the reduction check also printed a few lines
+of its trivial glue proof, and the proof
+existence check printed only the import line,
+blob SHA, length/`sorry`-count metadata and
+the signatures of its chunk lemmas and final
+theorem, which were seen; no upstream proof
+or pull request body was read, and no code
+was copied.  This is our own proof, a
+verified local proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1885,7 +1927,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA014092.main`,
 `Musemath.OeisA294652.main`,
 `Musemath.OeisA282318.main`,
-`Musemath.OeisA077767.main`, only `propext` and
+`Musemath.OeisA077767.main`,
+`Musemath.OeisA088018.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
