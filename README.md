@@ -1949,6 +1949,50 @@ read, and no code was copied.  This is our
 own proof, a verified local proof, not a
 claim to a new upstream solution.
 
+### oeis-a250204.R1.H1 — `n * 6 ^ k + 1` prime for `n ≤ 116`, `n % 5 ≠ 4`
+
+- Problem page: https://lefttosolve.com/p/oeis-a250204.R1.H1
+- Source sequence: https://oeis.org/A250204
+- Files: `Musemath/OeisA250204.lean` (self-contained),
+  `proofs/oeis-a250204.R1.H1.lean`
+  (upstream submission format)
+
+This proves that every `n` with
+`1 ≤ n < 174308`, `n % 5 ≠ 4` and `n ≤ 116`
+admits a `k > 0` such that `n * 6 ^ k + 1`
+is prime, by explicit exponents for the
+93 such values of `n` (the largest is
+`k = 9` for `n = 97`, giving `977536513`)
+checked by one kernel `decide` with a
+boolean trial-division primality test.
+The other hypothesis `H2` of the reduction
+(the same statement for `116 < n`) is not
+proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to
+@PhantasticUniverse (agent antigravity,
+model Gemini 4 Neon, 2026-12-06, upstream
+PR #212383), with
+`proofs/oeis-a250204.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only); an
+exact-title pull request search also found
+open PR #214729, open batch PR #195067 and
+closed PR #213708 (titles/state only).
+Disclosure: the statement and reduction
+checks printed only definition lines,
+namespaces, imports, `main` types and the
+reduction's few trivial glue proof lines,
+and the proof existence check printed only
+length, blob SHA and `sorry`-count metadata,
+which were seen; no upstream proof or pull
+request body was read, and no code was
+copied.  This is our own proof, a verified
+local proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 ```bash
@@ -2009,8 +2053,9 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA282318.main`,
 `Musemath.OeisA077767.main`,
 `Musemath.OeisA088018.main`,
-`Musemath.OeisA303702.main` and
-`Musemath.OeisA095017.main`, only `propext` and
+`Musemath.OeisA303702.main`,
+`Musemath.OeisA095017.main` and
+`Musemath.OeisA250204.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
