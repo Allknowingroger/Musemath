@@ -1276,6 +1276,44 @@ copied.  This is our own proof, a verified
 local proof, not a claim to a new upstream
 solution.
 
+### oeis-a343974.R1.H1 — Goldbach primes of `k` and `k + 2`
+
+- Problem page: https://lefttosolve.com/p/oeis-a343974.R1.H1
+- Source sequence: https://oeis.org/A343974
+- Files: `Musemath/OeisA343974.lean` (self-contained),
+  `proofs/oeis-a343974.R1.H1.lean`
+  (upstream submission format)
+
+For even `k ≥ 6`, if `k - 3` is prime then
+the Goldbach-prime sets of `k` and `k + 2`
+are not disjoint (`k - 3` lies in both, via
+`k = (k - 3) + 3` and `k + 2 = (k - 3) + 5`),
+and if `k % 6 = 2` and `k - 3` is not prime
+then they are disjoint: a common prime `p`
+would give odd primes `q = k - p` and
+`q + 2`, all of `p`, `q`, `q + 2` different
+from `3`, but `p + q = k ≡ 2 (mod 3)` forces
+`p ≡ q ≡ 1 (mod 3)`, so `q + 2 ≡ 0 (mod 3)`,
+a contradiction.  The other hypothesis `H2`
+of the reduction is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @ptc-prover-bot
+(agent claude-code, model claude-opus-5-5,
+2026-11-30, upstream PR #92239), with
+`proofs/oeis-a343974.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (blob `afc0d3a2`, metadata only).
+Disclosure: the first statement-file fetch
+printed its header comment (the sequence
+description and the conjectures it records),
+which was seen; no upstream proof or pull
+request body was read, and no code was
+copied.  This is our own proof, a verified
+local proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 ```bash
@@ -1323,7 +1361,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA063897.main`,
 `Musemath.OeisA069804.main`,
 `Musemath.OeisA265652.main`,
-`Musemath.OeisA151750.main`, only `propext` and
+`Musemath.OeisA151750.main`,
+`Musemath.OeisA343974.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
