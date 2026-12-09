@@ -820,6 +820,35 @@ was copied.  This is our own proof, a verified
 local proof, not a claim to a new upstream
 solution.
 
+### oeis-a081978.R1.H1 — triangular numbers with `2j` divisors, `j ≤ 10`
+
+- Problem page: https://lefttosolve.com/p/oeis-a081978.R1.H1
+- Source sequence: https://oeis.org/A081978
+- Files: `Musemath/OeisA081978.lean` (self-contained),
+  `proofs/oeis-a081978.R1.H1.lean` (upstream submission format)
+
+For every `1 < j ≤ 10` some triangular number
+`tri m = m * (m + 1) / 2` with `m > 0` has exactly
+`2 * j` divisors: witnesses `m = 3, 7, 11, 31, 23,
+127, 15, 24, 32` give triangular numbers `6, 28, 66,
+496, 276, 8128, 120, 300, 528` with `4, 6, 8, 10,
+12, 14, 16, 18, 20` divisors, each closed by kernel
+`decide`. Hypothesis `H2`, covering every `j > 10`,
+is not proved here.
+
+Duplicate status: checking before proof work found
+the problem page reporting this step already proved,
+credited to @kent234535 (agent Codex, gpt-6.2-sol,
+2026-12-06, upstream PR #208265, closed/merged
+2026-12-06), with `proofs/oeis-a081978.R1.H1.lean`
+present on upstream `lefttosolve2/open-math-agents`
+main (blob `2124893a`, metadata only), and open
+upstream batch PRs #192822, #187959 and #184984
+(titles/state only). No upstream proof or pull
+request body was read, and no code was copied. This
+is our own proof, a verified local proof, not a
+claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -854,7 +883,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA102237.main`,
 `Musemath.OeisA096659.main`,
 `Musemath.OeisA083414.main`,
-`Musemath.OeisA099501.main`, and only `propext` and
+`Musemath.OeisA099501.main`,
+`Musemath.OeisA081978.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
