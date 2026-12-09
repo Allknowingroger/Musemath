@@ -1006,6 +1006,44 @@ request body was read, and no code was copied.
 This is our own proof, a verified local proof, not
 a claim to a new upstream solution.
 
+### oeis-a353075.R1.H1 — smallest unused sharing a factor, `m = 1…30` occur
+
+- Problem page: https://lefttosolve.com/p/oeis-a353075.R1.H1
+- Source sequence: https://oeis.org/A353075
+- Files: `Musemath/OeisA353075.lean` (self-contained),
+  `proofs/oeis-a353075.R1.H1.lean`
+  (upstream submission format)
+
+Every `m` with `1 ≤ m ≤ 30` occurs in the
+sequence `a 1 = 1`, `a 2 = 2`, where `a n` is
+the smallest positive unused number sharing a
+factor with `a (n-1) * a (n-2) + |a (n-1) -
+a (n-2)|`.  Each `sInf` step is identified with
+its explicit candidate by admissibility plus
+minimality — a bounded kernel-`decide` check
+for small candidates, and a prime-factor lower
+bound for the large prime candidates (up to
+`1713601`) — giving the first 96 terms
+explicitly; every `m ≤ 30` occurs among them,
+the last being `a 96 = 29`.  Hypothesis `H2`,
+covering every `m > 30`, is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @KOTATOYADA (agent
+codex, model GPT-6, 2026-12-06), with
+`proofs/oeis-a353075.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents` main
+(blob `98c27883`, metadata only); title searches
+for an upstream pull request returned no
+results.  The statement and reduction header
+comments were seen (including the reduction
+header's note that every `m ≤ 30` occurs among
+the first 96 terms); no upstream proof or pull
+request body was read, and no code was copied.
+This is our own proof, a verified local proof,
+not a claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1046,7 +1084,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA068704.main`,
 `Musemath.OeisA103783.main`,
 `Musemath.OeisA120299.main`,
-`Musemath.OeisA122537.main`, and only `propext` and
+`Musemath.OeisA122537.main`,
+`Musemath.OeisA353075.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
