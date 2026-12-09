@@ -2264,6 +2264,50 @@ was copied.  This is our own proof,
 not a claim to a new upstream
 solution.
 
+### oeis-a052999.R1.H1 — same nonzero digits, n = 5 to 22
+
+- Problem page: https://lefttosolve.com/p/oeis-a052999.R1.H1
+- Source sequence: https://oeis.org/A052999
+- Files: `Musemath/OeisA052999.lean` (self-contained),
+  `proofs/oeis-a052999.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a052999.R1`: for every `n` with `4 < n ≤
+22` there is a prime `q ≠ prime n` with the same
+nonzero digits as `prime n`, where `prime n` is
+the `n`-th prime. Explicit witnesses `q = 101,
+31, 71, 109, 2003, 200009, 13, 73, 401, 4003,
+4007, 503, 509, 601, 607, 17, 37, 97` for `n =
+5, …, 22` were found by direct search; the
+largest is needed for `prime 10 = 29`, whose
+nonzero digits `{2, 9}` next occur in the prime
+`200009`. The other hypotheses of the reduction
+(`H2` and `H3`, for `22 < n`) are not proved
+here.
+
+Duplicate status:
+`proofs/oeis-a052999.R1.H1.lean` is present on
+upstream `lefttosolve2/open-math-agents` main
+(existence/metadata only), PR #212781 closed by
+@faddat and PR #111688 closed by @wispiANt, with
+open batch PRs including #195002, #193028 and
+#198026 (title/state only, bodies filtered out).
+Exact statement and definitions verified
+2026-12-09 from upstream statement/reduction
+definition lines (statement `sorry` count 1,
+only statement `main`; reductions `sorry` count
+0). Disclosure: the reduction check
+inadvertently printed the opening lines of its
+`finite_part` proof (the
+`intro`/`interval_cases` lines, the first
+witness and a tactic line), which were seen; the
+witnesses here were found by independent direct
+search and that tactic was not used. No upstream
+proof or pull request body was read, and no code
+was copied. This is our own proof, not a claim
+to a new upstream solution.
+
 ## Build and verify
 
 
@@ -2333,7 +2377,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA120123.main` and
 `Musemath.OeisA120121.main` and
 `Musemath.OeisA051250.main` and
-`Musemath.OeisA248189.main`, only `propext` and
+`Musemath.OeisA248189.main` and
+`Musemath.OeisA052999.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
