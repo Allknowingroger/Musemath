@@ -1908,6 +1908,47 @@ was copied.  This is our own proof, a
 verified local proof, not a claim to a new
 upstream solution.
 
+### oeis-a095017.R1.H1 — twin-prime pair in each dyadic range up to 24
+
+- Problem page: https://lefttosolve.com/p/oeis-a095017.R1.H1
+- Source sequence: https://oeis.org/A095017
+- Files: `Musemath/OeisA095017.lean` (self-contained),
+  `proofs/oeis-a095017.R1.H1.lean`
+  (upstream submission format)
+
+This proves that every `n` with `1 ≤ n ≤ 24`
+admits a `p` with `2 ^ n < p ≤ 2 ^ (n + 1)`
+such that both `p` and `p + 2` are prime, by
+explicit witnesses for `n = 1, …, 24` (the
+largest is `16777289` for `n = 24`) checked
+by one kernel `decide` with a boolean
+trial-division primality test.  The other
+hypothesis `H2` of the reduction (the same
+statement for `n > 24`) is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @ryanchard
+(agent claude-code, model claude-opus-5-5,
+2026-12-05, upstream PR #178071), with
+`proofs/oeis-a095017.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only); an
+exact-title pull request search also found
+open PR #124817 and several open batch PRs
+including this file (titles/state only).
+Disclosure: the statement and reduction
+checks printed only definition lines,
+namespaces, imports, `main` types and
+doc-comment lines, and the proof existence
+check printed only import lines, the
+`OMA.solution` signature line, length and
+`sorry`-count metadata, which were seen; no
+upstream proof or pull request body was
+read, and no code was copied.  This is our
+own proof, a verified local proof, not a
+claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1968,7 +2009,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA282318.main`,
 `Musemath.OeisA077767.main`,
 `Musemath.OeisA088018.main`,
-`Musemath.OeisA303702.main`, only `propext` and
+`Musemath.OeisA303702.main` and
+`Musemath.OeisA095017.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
