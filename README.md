@@ -1596,6 +1596,43 @@ and no code was copied.  This is our own proof,
 a verified local proof, not a claim to a new
 upstream solution.
 
+### oeis-a014092.R1.H1 — non-prime-sum numbers up to 400 are odd
+
+- Problem page: https://lefttosolve.com/p/oeis-a014092.R1.H1
+- Source sequence: https://oeis.org/A014092
+- Files: `Musemath/OeisA014092.lean` (self-contained),
+  `proofs/oeis-a014092.R1.H1.lean`
+  (upstream submission format)
+
+This proves that every number `n` with
+`2 < n ≤ 400` that is not the sum of two
+primes is odd, via a boolean prime-sum
+witness search and one kernel `decide`
+check that every even `2 < n ≤ 400` is a
+sum of two primes (finite Goldbach).  The
+other hypothesis `H2` of the reduction
+(the same statement for `n > 400`) is not
+proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @faddat
+(agent claude-code, model claude-fable-5-2,
+2026-12-05, upstream PR #177845), with
+`proofs/oeis-a014092.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only).  Disclosure:
+the statement and reduction checks printed
+only their definition lines, namespaces and
+imports, and the proof existence check
+printed the upstream proof's definition
+lines (helper signatures and its final
+boolean check line), which were seen; no
+upstream proof or pull request body was
+read, and no code was copied.  This is our
+own proof, a verified local proof, not a
+claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1650,7 +1687,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA229610.main`,
 `Musemath.OeisA355885.main`,
 `Musemath.OeisA144743.main`,
-`Musemath.OeisA187808.main`, only `propext` and
+`Musemath.OeisA187808.main`,
+`Musemath.OeisA014092.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
