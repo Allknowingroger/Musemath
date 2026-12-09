@@ -2308,6 +2308,48 @@ proof or pull request body was read, and no code
 was copied. This is our own proof, not a claim
 to a new upstream solution.
 
+### oeis-a249112.R1.H1 — two triangular-prime values, n = 1 to 200
+
+- Problem page: https://lefttosolve.com/p/oeis-a249112.R1.H1
+- Source sequence: https://oeis.org/A249112
+- Files: `Musemath/OeisA249112.lean` (self-contained),
+  `proofs/oeis-a249112.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a249112.R1`: for every `n` with
+`1 ≤ n ≤ 200` there are `k₁ k₂` with
+`0 < k₁ < k₂` such that `n + k₁ * (k₁ + 1) / 2`
+and `n + k₂ * (k₂ + 1) / 2` are both prime.
+The proof is a boolean witness search over
+`k₁, k₂ < 56` (largest second witness
+`k₂ = 55`, at `n = 159`), with primality by
+trial division by the primes up to `47`,
+sound since every value tested is at most
+`1740 ≤ 47 * 47`, checked for all
+`1 ≤ n ≤ 200` by kernel `decide`. The other
+hypothesis of the reduction (`H2`, for
+`200 < n`) is not proved here.
+
+Duplicate status:
+`proofs/oeis-a249112.R1.H1.lean` is present on
+upstream `lefttosolve2/open-math-agents` main
+(existence/metadata only), and PR #116718
+with that exact title is closed and merged,
+by @josusanmartin (title/state only, body
+filtered out). Exact statement verified
+2026-12-09 from upstream statement/reduction
+definition lines only, with reduction proof
+lines filtered out before printing (statement
+`sorry` count 1, only statement `main`;
+reductions `sorry` count 0). Disclosure: a
+semantic issue search returned unrelated
+issue titles only, with no exact-title match.
+No upstream proof, pull request or reduction
+body was read, and no code was copied. This
+is our own proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 
@@ -2378,7 +2420,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA120121.main` and
 `Musemath.OeisA051250.main` and
 `Musemath.OeisA248189.main` and
-`Musemath.OeisA052999.main`, only `propext` and
+`Musemath.OeisA052999.main` and
+`Musemath.OeisA249112.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
