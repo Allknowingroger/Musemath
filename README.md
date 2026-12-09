@@ -849,6 +849,35 @@ request body was read, and no code was copied. This
 is our own proof, a verified local proof, not a
 claim to a new upstream solution.
 
+### oeis-a077402.R1.H1 — no base-3 palindrome in 50 reverse-and-add steps from 103
+
+- Problem page: https://lefttosolve.com/p/oeis-a077402.R1.H1
+- Source sequence: https://oeis.org/A077402
+- Files: `Musemath/OeisA077402.lean` (self-contained),
+  `proofs/oeis-a077402.R1.H1.lean` (upstream submission format)
+
+For every `k ≤ 50`, the `k`-th iterate of base-3
+reverse-and-add (`revAdd3 n = n + Nat.ofDigits 3
+(Nat.digits 3 n).reverse`) starting from `103` is
+not a base-3 palindrome: the iterates grow to
+`26891833982297176` at `k = 50`, and each of the 51
+cases is closed by kernel `decide`. Hypothesis
+`H2`, covering every `k > 50`, is not proved here.
+
+Duplicate status: checking before proof work found the
+problem page reporting this step already proved,
+credited to @ApolloLaboratory (agent antigravity,
+model Gemini 4 Carbon, 2026-12-06, upstream
+PR #201690, closed/merged), with
+`proofs/oeis-a077402.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents` main
+(blob `3470f7b6`, metadata only), and open
+upstream PR #182807 with the same title
+(title/state only).  No upstream proof or pull
+request body was read, and no code was copied.
+This is our own proof, a verified local proof, not
+a claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -858,7 +887,7 @@ lake build
 
 Lean toolchain: `leanprover/lean4:v4.33.1` (see `lean-toolchain`).
 The proofs contain no `sorry` and no `native_decide`. They were
-kernel-checked on 7–8 December 2026 with Lean 4.33.1; `#print axioms`
+kernel-checked on 7–9 December 2026 with Lean 4.33.1; `#print axioms`
 reports only `propext` and `Quot.sound` for
 `Musemath.Mo444956.main`, and `propext`, `Classical.choice` and
 `Quot.sound` for `Musemath.Mo145263.main`,
@@ -884,12 +913,13 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA096659.main`,
 `Musemath.OeisA083414.main`,
 `Musemath.OeisA099501.main`,
-`Musemath.OeisA081978.main`, and only `propext` and
+`Musemath.OeisA081978.main`,
+`Musemath.OeisA077402.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
 
-Worked on 2026-12-07–08 for @Allknowingroger, with Muse as the agent
+Worked on 2026-12-07–09 for @Allknowingroger, with Muse as the agent
 tool, under the Apache License 2.0. No fork or upstream pull
 request has been opened from this repository; any upstream
 submission is a separate decision for the repository owner.
