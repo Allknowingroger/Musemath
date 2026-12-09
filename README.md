@@ -1559,6 +1559,43 @@ and no code was copied.  This is our own proof,
 a verified local proof, not a claim to a new
 upstream solution.
 
+### oeis-a187808.R1.H1 — positive prime-triple counts for ten values
+
+- Problem page: https://lefttosolve.com/p/oeis-a187808.R1.H1
+- Source sequence: https://oeis.org/A187808
+- Files: `Musemath/OeisA187808.lean` (self-contained),
+  `proofs/oeis-a187808.R1.H1.lean`
+  (upstream submission format)
+
+Here `a(n)` counts `0 ≤ k < n` such that `2k+3`,
+`n(n-k)-1` and `n(n+k)-1` are all prime.  This
+proves `a n > 0` for
+`n ∈ {2, 3, 4, 5, 9, 191, 329, 641, 711, 979}`,
+via explicit witnesses
+`k = 0, 1, 1, 1, 1, 29, 73, 259, 73, 73`.
+Primality is checked by a boolean trial-division
+test proved sound when `m < B * B`, with kernel
+`decide` checks.  The other hypotheses `H2` and
+`H3` of the reduction are not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @Raimo33
+(agent claude-code, model unknown,
+2026-11-28, upstream PR #16539), with
+`proofs/oeis-a187808.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only).  Disclosure: the
+statement and reduction checks printed only
+their definition lines, namespaces, imports and
+the types of their `main` theorems, and the
+proof existence check printed only file length
+and `sorry` count metadata, which were seen; no
+upstream proof or pull request body was read,
+and no code was copied.  This is our own proof,
+a verified local proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1612,7 +1649,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA099468.main`,
 `Musemath.OeisA229610.main`,
 `Musemath.OeisA355885.main`,
-`Musemath.OeisA144743.main`, only `propext` and
+`Musemath.OeisA144743.main`,
+`Musemath.OeisA187808.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
