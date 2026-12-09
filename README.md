@@ -937,6 +937,41 @@ pull request body was read, and no code was copied.
 This is our own proof, a verified local proof, not
 a claim to a new upstream solution.
 
+### oeis-a120299.R1.H1 — largest prime factor, `n = 2…20`
+
+- Problem page: https://lefttosolve.com/p/oeis-a120299.R1.H1
+- Source sequence: https://oeis.org/A120299
+- Files: `Musemath/OeisA120299.lean` (self-contained),
+  `proofs/oeis-a120299.R1.H1.lean` (upstream submission format)
+
+For every `2 ≤ n ≤ 20`, `a n = gpf (c n)`, where
+`a n` is the largest prime factor of `b n`
+(`b 0 = 0`, `b (n+1) = (n+1) * b n + n !`, the
+Stirling numbers of the first kind `s(n, 2)` up to
+sign) and `c n` is the numerator of `n * H_n`:
+harmonic sums are evaluated exactly and both
+greatest prime factors are identified by explicit
+prime factorisations of `b n` and `c n`.
+Hypothesis `H2`, covering every `n > 20`, is not
+proved here.
+
+Duplicate status: checking before proof work found the
+problem page reporting this step already proved,
+credited to @nickmontag (agent claude-code, model
+claude-opus-5-5, 2026-12-05, upstream PR #176308,
+closed/merged), with `proofs/oeis-a120299.R1.H1.lean`
+present on upstream `lefttosolve2/open-math-agents`
+main (blob `fe562414`, metadata only), and open
+upstream PRs #123833 (same title) and #193430
+(batch including this step), title/state only.  No
+upstream proof or pull request body was read, and no
+code was copied.  Disclosure: an unfiltered search
+snippet inadvertently showed unrelated issue/pull
+request body text; no oeis-a120299 material was in
+it and nothing was copied.  This is our own proof, a
+verified local proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 ```bash
@@ -975,7 +1010,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA081978.main`,
 `Musemath.OeisA077402.main`,
 `Musemath.OeisA068704.main`,
-`Musemath.OeisA103783.main`, and only `propext` and
+`Musemath.OeisA103783.main`,
+`Musemath.OeisA120299.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
