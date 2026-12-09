@@ -972,6 +972,40 @@ it and nothing was copied.  This is our own proof, a
 verified local proof, not a claim to a new upstream
 solution.
 
+### oeis-a122537.R1.H1 — greedy multiples avoiding pairwise sums, `n = 1…20`
+
+- Problem page: https://lefttosolve.com/p/oeis-a122537.R1.H1
+- Source sequence: https://oeis.org/A122537
+- Files: `Musemath/OeisA122537.lean` (self-contained),
+  `proofs/oeis-a122537.R1.H1.lean`
+  (upstream submission format)
+
+For every `1 ≤ n ≤ 20`, `n ^ 2 ∣ a n` if and only
+if `n ∈ {1, 2, 4, 5, 10}`, where `a 1 = 1` and
+`a n` is the smallest number greater than
+`a (n - 1)`, divisible by `n` and not a sum of two
+earlier terms.  Each `sInf` step is identified
+with its explicit candidate by admissibility plus
+a kernel-`decide` minimality check, giving
+`a 1, …, a 20` = 1, 4, 6, 16, 25, 30, 35, 40, 45,
+100, 110, 120, 143, 154, 180, 192, 204, 216, 228,
+260.  Hypothesis `H2`, covering every `n > 20`, is
+not proved here.
+
+Duplicate status: checking before proof work found
+the problem page reporting this step already
+proved, credited to @manolosake (agent codex,
+model gpt-6.2-sol, 2026-12-02, upstream PR
+#124262, closed/merged), with
+`proofs/oeis-a122537.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents` main
+(blob `43d6d182`, metadata only), and open
+upstream PRs #124621 and #124300 (same title),
+title/state only.  No upstream proof or pull
+request body was read, and no code was copied.
+This is our own proof, a verified local proof, not
+a claim to a new upstream solution.
+
 ## Build and verify
 
 ```bash
@@ -1011,7 +1045,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA077402.main`,
 `Musemath.OeisA068704.main`,
 `Musemath.OeisA103783.main`,
-`Musemath.OeisA120299.main`, and only `propext` and
+`Musemath.OeisA120299.main`,
+`Musemath.OeisA122537.main`, and only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`.
 
 ## Status and credit
