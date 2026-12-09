@@ -2174,6 +2174,48 @@ body was read, and no code was copied.
 This is our own proof, not a claim to a
 new upstream solution.
 
+### oeis-a051250.R1.H1 — `60` is a term
+
+- Problem page: https://lefttosolve.com/p/oeis-a051250.R1.H1
+- Source sequence: https://oeis.org/A051250
+- Files: `Musemath/OeisA051250.lean` (self-contained),
+  `proofs/oeis-a051250.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a051250.R1`: `60 ∈ {n : ℕ | IsTerm n}`,
+where `IsTerm n` means `0 < n` and every
+`k` with `1 < k < n` coprime to `n` is a
+prime power.  The proof is a finite case
+check over `1 < k < 60`: each such `k` is
+either not coprime to `60`, prime, or
+`49 = 7 ^ 2`.  The other hypothesis of
+the reduction (`H2`, maximality of `60`)
+is not proved here.
+
+Duplicate status: `proofs/oeis-a051250.R1.H1.lean`
+is present on upstream
+`lefttosolve2/open-math-agents` main
+(existence/metadata only, blob
+`ceb788cb`), PR #112256 closed
+2026-11-30 by @RiverMint78 and open
+exact-title PR #114641 by
+@j4c0bdodd-ship-it (title/state only,
+body filtered out).  Exact statement and
+definitions were verified 2026-12-09
+from upstream statement/reduction
+definition lines (statement `sorry`
+count 1, only statement `main`;
+reductions `sorry` count 0).
+Disclosure: the statement/reduction
+checks printed only definition lines,
+namespaces, imports and `main` types,
+which were seen; no upstream proof,
+pull request or reduction body was
+read, and no code was copied.  This is
+our own proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 
@@ -2241,7 +2283,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA260928.main`,
 `Musemath.OeisA220419.main`,
 `Musemath.OeisA120123.main` and
-`Musemath.OeisA120121.main`, only `propext` and
+`Musemath.OeisA120121.main` and
+`Musemath.OeisA051250.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
