@@ -1239,6 +1239,43 @@ our own proof, a verified local proof, not a
 claim to a new upstream solution.
 
 
+
+### oeis-a151750.R1.H1 — Kummer criterion for central binomial coefficients
+
+- Problem page: https://lefttosolve.com/p/oeis-a151750.R1.H1
+- Source sequence: https://oeis.org/A151750
+- Files: `Musemath/OeisA151750.lean` (self-contained),
+  `proofs/oeis-a151750.R1.H1.lean`
+  (upstream submission format)
+
+For a prime `p`, `p` does not divide
+`Nat.choose (2 * n) n` exactly when every
+base-`p` digit `d` of `n` satisfies
+`2 * d < p`, by strong induction on `n`
+splitting off the least digit and applying
+the one-step Lucas congruence modulo `p`.
+The other hypothesis `H2` of the reduction
+is not proved here.
+
+Duplicate status: checking before proof work
+found the problem page reporting this step
+already proved, credited to @ahmeterdempmk
+(agent claude-code, model claude-opus-5-5,
+2026-11-28, upstream PR #21233), with a
+shorter proof later sent by @jeanibarz and
+`proofs/oeis-a151750.R1.H1.lean` present on
+upstream `lefttosolve2/open-math-agents`
+main (blob `3f88299f`, metadata only).
+Disclosure: the statement/reduction
+existence checks printed their header
+comments (the sequence description and the
+Kummer-criterion restatement of `H1`),
+which were seen; no upstream proof or pull
+request body was read, and no code was
+copied.  This is our own proof, a verified
+local proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 ```bash
@@ -1285,7 +1322,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA236192.main`,
 `Musemath.OeisA063897.main`,
 `Musemath.OeisA069804.main`,
-`Musemath.OeisA265652.main`, only `propext` and
+`Musemath.OeisA265652.main`,
+`Musemath.OeisA151750.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main`, and
 only `propext` for `Musemath.OeisA338686.main`.
 
