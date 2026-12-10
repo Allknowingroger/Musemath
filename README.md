@@ -2709,6 +2709,44 @@ reduction body was read. This is our own
 proof, not a claim to a new upstream
 solution.
 
+### oeis-a372078.R1.H1 — primes introduced after an even predecessor
+
+- Problem page: https://lefttosolve.com/p/oeis-a372078.R1.H1
+- Source sequence: https://oeis.org/A372078
+- Files: `Musemath/OeisA372078.lean` (self-contained),
+  `proofs/oeis-a372078.R1.H1.lean` (upstream submission format)
+
+For the greedy sequence starting `1, 2, 3` whose next term is the
+least positive integer not used before, coprime to the previous
+term, and sharing a common factor with some earlier term: for
+every `p ≤ 157`, `predecessorCondition p` holds if and only if
+`p` is one of `5, 13, 17, 29, 41, 43, 47, 59, 67, 97, 157`,
+where `predecessorCondition p` says `p` is prime, `3 < p`, and
+at the first index `n` with `p ∣ a n`, the predecessor
+`a (n - 1)` is even and not divisible by `3`. The other
+hypothesis (`H2`, that no `p > 157` satisfies
+`predecessorCondition`) is not proved here. The proof uses an
+explicit table of the first 333 terms: each greedy step is
+checked by kernel `decide` (prefix membership via a bitmask,
+sharing a factor with earlier terms via coprimality with their
+product), and a final kernel check over `p ≤ 157` compares the
+predecessor condition at table indices with the reported list.
+
+Duplicate status: `proofs/oeis-a372078.R1.H1.lean` is present on
+upstream `lefttosolve2/open-math-agents` main
+(existence/metadata only, 10871 chars, `sorry` count 0);
+exact-title pull requests #214753 and #223500 are closed, and
+open batch pull requests #193710 and #186753 include this step
+(title/state/author only, bodies filtered out). Disclosure: the
+statement/reduction checks printed definition lines, namespaces,
+imports, doc comments and `main`/`H1`/`H2` types, and reduction
+theorem names only; the reduction definition block for its
+reference sequence also printed its termination proof lines
+(`all_goals` with `exact`/`omega`) — seen, not used. No
+upstream proof, pull request or reduction proof body was read,
+and no code was copied. This is our own proof, not a claim to a
+new upstream solution.
+
 ## Build and verify
 
 
@@ -2786,8 +2824,9 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA319012.main` and
 `Musemath.OeisA122707.main` and
 `Musemath.OeisA187757.main`,
-`Musemath.OeisA242170.main` and
-`Musemath.OeisA248036.main`, only `propext` and
+`Musemath.OeisA242170.main`,
+`Musemath.OeisA248036.main` and
+`Musemath.OeisA372078.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
