@@ -2543,6 +2543,54 @@ reduction body was read, and no code was
 copied. This is our own proof, not a claim
 to a new upstream solution.
 
+### oeis-a187757.R1.H1 — four-prime witnesses, n up to 1001
+
+- Problem page: https://lefttosolve.com/p/oeis-a187757.R1.H1
+- Source sequence: https://oeis.org/A187757
+- Files: `Musemath/OeisA187757.lean` (self-contained),
+  `proofs/oeis-a187757.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a187757.R1`: for every `n` with
+`1 < n ≤ 1001` there are positive `x y` with
+`x + y = n` and `6 * x - 1`, `6 * x + 1`,
+`6 * y + 1` and `6 * y + 5` all prime. The
+other hypothesis of the reduction (`H2`, the
+same statement for `1001 < n`) is not proved
+here. The proof is a boolean witness search
+over `x < n` (the largest first witness
+needed is `x = 385`), with primality tested
+by trial division by the primes up to `79`,
+stopping once `d * d` exceeds the candidate
+— sound since every value tested is at most
+`6 * 1000 + 5 = 6005 < 80 ^ 2` — checked
+for all `1 < n ≤ 1001` by kernel `decide`.
+
+Duplicate status:
+`proofs/oeis-a187757.R1.H1.lean` is present
+on upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only, 6628 chars,
+`sorry` count 0), and upstream PR #40419
+`oeis-a187757.R1.H1` by @prathameshnium is
+closed/merged (title/state/author only,
+body filtered out). Exact statement verified
+2026-12-10 from upstream statement/reduction
+definition lines only, with reduction proof
+lines filtered out before printing
+(statement `sorry` count 1, only statement
+`main`; reductions `sorry` count 0).
+Disclosure: the statement/reduction checks
+printed only definition lines, namespaces,
+imports and `main`/`H1`/`H2` types
+(including the reduction's doc-comment line
+for `H2`), and a semantic issue search
+returned unrelated issue titles only. No
+upstream proof, pull request or reduction
+body was read, and no code was copied. This
+is our own proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 
@@ -2618,7 +2666,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA240130.main` and
 `Musemath.OeisA188542.main` and
 `Musemath.OeisA319012.main` and
-`Musemath.OeisA122707.main`, only `propext` and
+`Musemath.OeisA122707.main` and
+`Musemath.OeisA187757.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
