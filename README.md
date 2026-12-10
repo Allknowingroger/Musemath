@@ -2488,6 +2488,61 @@ reduction body was read, and no code was
 copied. This is our own proof, not a claim
 to a new upstream solution.
 
+### oeis-a122707.R1.H1 — eight consecutive prime squares, n up to 16
+
+- Problem page: https://lefttosolve.com/p/oeis-a122707.R1.H1
+- Source sequence: https://oeis.org/A122707
+- Files: `Musemath/OeisA122707.lean` (self-contained),
+  `proofs/oeis-a122707.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a122707.R1`: for `2 < n ≤ 16`, there
+are `k` and a prime `p` with
+`blockSum k = 2 ^ n * p`, where
+`blockSum k` is the sum of the squares of
+eight consecutive primes starting with the
+`k`-th prime (0-indexed). The other
+hypothesis of the reduction (`H2`, the same
+statement for `16 < n`) is not proved here.
+Explicit witnesses
+`k = 8, 1, 37, 55, 61, 13, 439, 3414, 1121,
+10841, 7669, 8157, 58049, 23925` for
+`n = 3, …, 16` were found by direct search.
+The prime indices are identified by a
+bitmask sieve (clearing multiples of each
+prime up to `849` by xor with a
+geometric-series pattern) together with a
+splitting popcount evaluated by kernel
+`decide +kernel`, giving the prime count
+below the first prime of each block; the
+remaining seven primes in each block are
+identified by boolean trial-division counts
+over the intervening interval.
+
+Duplicate status:
+`proofs/oeis-a122707.R1.H1.lean` is present
+on upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only, 27445 chars,
+`sorry` count 0), and upstream PR #232778
+`oeis-a122707.R1.H1` by @AaronChapman is
+closed/merged (title/state/author only,
+body filtered out; an exact-title search
+returned no match). Exact statement verified
+2026-12-10 from upstream statement/reduction
+definition lines only, with reduction proof
+lines filtered out before printing
+(statement `sorry` count 1, only statement
+`main`; reductions `sorry` count 0).
+Disclosure: the statement/reduction checks
+printed only definition lines, namespaces,
+imports and `main`/`H1`/`H2` types, and the
+statement check also printed its `sorry`
+line. No upstream proof, pull request or
+reduction body was read, and no code was
+copied. This is our own proof, not a claim
+to a new upstream solution.
+
 ## Build and verify
 
 
@@ -2498,7 +2553,7 @@ lake build
 
 Lean toolchain: `leanprover/lean4:v4.33.1` (see `lean-toolchain`).
 The proofs contain no `sorry` and no `native_decide`. They were
-kernel-checked on 7–9 December 2026 with Lean 4.33.1; `#print axioms`
+kernel-checked on 7–10 December 2026 with Lean 4.33.1; `#print axioms`
 reports only `propext` and `Quot.sound` for
 `Musemath.Mo444956.main`, and `propext`, `Classical.choice` and
 `Quot.sound` for `Musemath.Mo145263.main`,
@@ -2562,7 +2617,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA249112.main` and
 `Musemath.OeisA240130.main` and
 `Musemath.OeisA188542.main` and
-`Musemath.OeisA319012.main`, only `propext` and
+`Musemath.OeisA319012.main` and
+`Musemath.OeisA122707.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
@@ -2571,7 +2627,7 @@ only `propext` for `Musemath.OeisA338686.main`.
 
 ## Status and credit
 
-Worked on 2026-12-07–09 for @Allknowingroger, with Muse as the agent
+Worked on 2026-12-07–10 for @Allknowingroger, with Muse as the agent
 tool, under the Apache License 2.0. No fork or upstream pull
 request has been opened from this repository; any upstream
 submission is a separate decision for the repository owner.
