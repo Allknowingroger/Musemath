@@ -2811,6 +2811,42 @@ reduction proof body was read, and no code was copied.
 This is our own proof, not a claim to a new upstream
 solution.
 
+### oeis-a186255.R1.H1 — recurrence zeros up to 3000
+
+- Problem page: https://lefttosolve.com/p/oeis-a186255.R1.H1
+- Source sequence: https://oeis.org/A186255
+- Files: `Musemath/OeisA186255.lean` (self-contained),
+  `proofs/oeis-a186255.R1.H1.lean` (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a186255.R1`: for `2 < n ≤ 3000`, if
+`u n = 0` for the recurrence `u 1 = 1`,
+`u n = |u (n - 1) - gcd (u (n - 1)) (3 * n - 1)|`,
+then `3 * n + 2` is prime. The open tail
+`H2` (`n > 3000`) is not proved here. A
+one-step recurrence is proved equal to `u`;
+kernel `decide` checks the only zeros up to
+`3000` are `2, 5, 23, 89, 337, 1335`, with
+`3 * n + 2` prime at each zero above `2`.
+
+Duplicate status: `proofs/oeis-a186255.R1.H1.lean`
+is present on upstream
+`lefttosolve2/open-math-agents` main
+(existence/metadata only, 1623 chars,
+`sorry` count 0), and exact-title pull
+request #212353 by @faddat is closed and
+merged (title/state/author only, body
+filtered out). Disclosure: the
+statement/reduction checks printed definition
+lines, namespaces, imports, doc comments and
+`main`/`H1`/`H2` types only, with proof lines
+suppressed; a broad issue search also returned
+unrelated issue titles. No upstream proof,
+pull request or reduction proof body was
+read, and no code was copied. This is our
+own proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 
@@ -2892,7 +2928,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA248036.main`,
 `Musemath.OeisA372078.main` and
 `Musemath.OeisA056636.main` and
-`Musemath.OeisA127441.main`, only `propext` and
+`Musemath.OeisA127441.main` and
+`Musemath.OeisA186255.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
