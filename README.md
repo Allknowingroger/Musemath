@@ -2885,6 +2885,44 @@ reduction proof body was read, and no code
 was copied. This is our own proof, not a
 claim to a new upstream solution.
 
+### oeis-a053194.R1.H1 — cototient bound
+
+- Problem page: https://lefttosolve.com/p/oeis-a053194.R1.H1
+- Source sequence: https://oeis.org/A053194
+- Files: `Musemath/OeisA053194.lean` (self-contained),
+  `proofs/oeis-a053194.R1.H1.lean` (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a053194.R1`: for every `k` with
+`1 < cototient k`, where
+`cototient k = k - Nat.totient k`, we have
+`k ≤ (cototient k)^2`, and if equality holds
+then `cototient k` is prime. The remaining
+hypotheses `H2` and `H3` are not proved here.
+Writing `k = p * m` with `p` the least prime
+factor of `k`, the hypothesis forces `m ≥ 2`,
+hence `p ≤ m`; the `m` multiples of `p` below
+`k` are non-coprime to `k`, so
+`m ≤ cototient k` and
+`k = p * m ≤ m * m ≤ (cototient k)^2`, with
+equality only when `cototient k = m = p`.
+
+Duplicate status: `proofs/oeis-a053194.R1.H1.lean`
+is present on upstream
+`lefttosolve2/open-math-agents` main
+(existence/metadata only, 3127 chars,
+`sorry` count 0), and exact-title pull
+request #111155 by @ehsanmok is closed and
+merged (title/state/author only, body
+filtered out). Disclosure: the
+statement/reduction checks printed definition
+lines, namespaces, imports and
+`main`/`H1`/`H2`/`H3` types only, with proof
+lines suppressed. No upstream proof, pull
+request or reduction proof body was read, and
+no code was copied. This is our own proof, not
+a claim to a new upstream solution.
+
 ## Build and verify
 
 
@@ -2968,7 +3006,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA056636.main` and
 `Musemath.OeisA127441.main` and
 `Musemath.OeisA186255.main` and
-`Musemath.OeisA373634.main`, only `propext` and
+`Musemath.OeisA373634.main` and
+`Musemath.OeisA053194.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
