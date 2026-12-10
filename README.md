@@ -2651,6 +2651,64 @@ or reduction body was read. This is our own
 proof, not a claim to a new upstream
 solution.
 
+### oeis-a248036.R1.H1 — sigma witnesses, n up to 900
+
+- Problem page: https://lefttosolve.com/p/oeis-a248036.R1.H1
+- Source sequence: https://oeis.org/A248036
+- Files: `Musemath/OeisA248036.lean` (self-contained),
+  `proofs/oeis-a248036.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a248036.R1`: for every `n` with
+`1 ≤ n ≤ 900` there is a positive `m` with
+`m + n ∣ sigma 1 m ^ 2 + sigma 1 n ^ 2`,
+where `sigma` is
+`ArithmeticFunction.sigma`. The other
+hypothesis (`H2`, the same statement for
+`900 < n`) is not proved here. The proof
+gives an explicit witness table (the least
+witness for each `n`, found by direct
+search; the largest is `m = 130253` at
+`n = 512`), checked by kernel `decide` in
+three chunks. `sigma 1` is evaluated by a
+boolean function that strips prime factors
+`≤ 200` (using multiplicativity of `sigma`
+and the prime-power formula), then handles
+the remaining factor by a trial-division
+primality test or, failing that, by direct
+divisor summation up to half the remaining
+factor; that function is proved equal to
+`ArithmeticFunction.sigma 1` on the range
+needed.
+
+Duplicate status:
+`proofs/oeis-a248036.R1.H1.lean` is present
+on upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only, 11966 chars,
+`sorry` count 0); an exact-title pull
+request search returned no match, and the
+problem page credit is @pankajarm
+(2026-12-05, per the re-scout queue). Exact
+statement verified 2026-12-10 from upstream
+statement/reduction definition lines only,
+with reduction proof lines filtered out
+before printing (statement `sorry` count 1,
+only statement `main`; reductions `sorry`
+count 0). Disclosure: the
+statement/reduction checks printed only
+definition lines, namespaces, imports and
+`main`/`H1`/`H2` types, plus one reduction
+glue line (`by_cases`); a proof-file
+existence check inadvertently printed an
+opening fragment (import line and the start
+of a private definition signature) in raw
+output — seen, not used, and no code was
+copied. No upstream proof, pull request or
+reduction body was read. This is our own
+proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 
@@ -2728,7 +2786,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA319012.main` and
 `Musemath.OeisA122707.main` and
 `Musemath.OeisA187757.main`,
-`Musemath.OeisA242170.main`, only `propext` and
+`Musemath.OeisA242170.main` and
+`Musemath.OeisA248036.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
