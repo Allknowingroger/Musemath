@@ -2591,6 +2591,66 @@ body was read, and no code was copied. This
 is our own proof, not a claim to a new
 upstream solution.
 
+### oeis-a242170.R1.H1 — primitive prime divisors of central trinomial coefficients, n up to 100
+
+- Problem page: https://lefttosolve.com/p/oeis-a242170.R1.H1
+- Source sequence: https://oeis.org/A242170
+- Files: `Musemath/OeisA242170.lean` (self-contained),
+  `proofs/oeis-a242170.R1.H1.lean`
+  (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a242170.R1`: for every `n` with
+`1 < n ≤ 100` there is a prime `p` dividing
+`centralTrinomial n` (the central trinomial
+coefficient, the coefficient of `x ^ n` in
+`(1 + x + x ^ 2) ^ n`) and dividing no
+`centralTrinomial k` for `0 < k < n`. The
+other hypothesis of the reduction (`H2`, the
+same statement for `100 < n`) is not proved
+here. The proof gives an explicit primitive
+prime witness for each `n = 2..100` (the
+largest is the 38-digit prime for `n = 95`),
+found by direct search and factorisation;
+divisibility and non-divisibility for all
+earlier indices are checked in one boolean
+kernel `decide`. Primality of witnesses below
+`2000000` is by `norm_num`; larger witnesses
+(and, recursively, large prime factors of
+`p - 1`) are proved by Lucas primality
+certificates, with modular powers evaluated
+by a binary `powMod` and kernel `decide`.
+
+Duplicate status:
+`proofs/oeis-a242170.R1.H1.lean` is present
+on upstream `lefttosolve2/open-math-agents`
+main (existence/metadata only, 20117 chars,
+`sorry` count 0), and upstream PRs #216115
+`oeis-a242170.R1.H1` by @58trgrgy2s-oss and
+#194049 `[batch] oeis-a242170.R1.H1: primitive
+trinomial divisors through index 100` by
+@Lootheo are open (title/state/author only,
+bodies filtered out). Exact statement
+verified 2026-12-10 from upstream
+statement/reduction definition lines only,
+with reduction proof lines filtered out
+before printing (statement `sorry` count 1,
+only statement `main`; reductions `sorry`
+count 0). Disclosure: the
+statement/reduction checks printed only
+definition lines, namespaces, imports and
+`main`/`H1`/`H2` types; however, the
+proof-file existence check inadvertently
+printed a few lines of that file beyond
+metadata (its import, a comment restating
+`H1`, namespace/`open` lines, a private
+lemma signature and two `have` lines naming
+a table lookup) — seen, not used, and no
+code was copied. No upstream pull request
+or reduction body was read. This is our own
+proof, not a claim to a new upstream
+solution.
+
 ## Build and verify
 
 
@@ -2667,7 +2727,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA188542.main` and
 `Musemath.OeisA319012.main` and
 `Musemath.OeisA122707.main` and
-`Musemath.OeisA187757.main`, only `propext` and
+`Musemath.OeisA187757.main`,
+`Musemath.OeisA242170.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
