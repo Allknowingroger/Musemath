@@ -2847,6 +2847,44 @@ read, and no code was copied. This is our
 own proof, not a claim to a new upstream
 solution.
 
+### oeis-a373634.R1.H1 — 9314 not practical plus 17-gonal
+
+- Problem page: https://lefttosolve.com/p/oeis-a373634.R1.H1
+- Source sequence: https://oeis.org/A373634
+- Files: `Musemath/OeisA373634.lean` (self-contained),
+  `proofs/oeis-a373634.R1.H1.lean` (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a373634.R1`: `9314` is positive and is
+not a practical number plus a 17-gonal number
+`k * (15 * k - 13) / 2`. The maximality tail
+`H2` is not proved here. The polygonal summand
+forces `k ≤ 35`; for each of the 36 candidate
+practical summands `p`, a small `m ≤ p` (at
+most `121`) has the sum of the divisors of `p`
+not exceeding `m` strictly below `m`, checked
+by kernel `decide`, so no subset of divisors
+of `p` sums to `m` and `p` is not practical.
+
+Duplicate status: `proofs/oeis-a373634.R1.H1.lean`
+is present on upstream
+`lefttosolve2/open-math-agents` main
+(existence/metadata only, 2357 chars,
+`sorry` count 0), and exact-title pull
+request #156504 by @drdedge is closed and
+merged (title/state/author only, body
+filtered out). Disclosure: the
+statement/reduction checks printed definition
+lines, namespaces, imports and
+`main`/`H1`/`H2` types only, with proof lines
+suppressed; a proof-file existence check
+inadvertently printed its import line and the
+opening words of its doc comment, seen and
+not used. No upstream proof, pull request or
+reduction proof body was read, and no code
+was copied. This is our own proof, not a
+claim to a new upstream solution.
+
 ## Build and verify
 
 
@@ -2929,7 +2967,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA372078.main` and
 `Musemath.OeisA056636.main` and
 `Musemath.OeisA127441.main` and
-`Musemath.OeisA186255.main`, only `propext` and
+`Musemath.OeisA186255.main` and
+`Musemath.OeisA373634.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
