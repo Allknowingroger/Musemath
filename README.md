@@ -2995,6 +2995,46 @@ pull request or reduction proof body was read,
 and no code was copied. This is our own proof,
 not a claim to a new upstream solution.
 
+### oeis-a128913.R1.H1 — prime between 2a(n) and 2a(n+1), n ≤ 3000
+
+- Problem page: https://lefttosolve.com/p/oeis-a128913.R1.H1
+- Source sequence: https://oeis.org/A128913
+- Files: `Musemath/OeisA128913.lean` (self-contained),
+  `proofs/oeis-a128913.R1.H1.lean` (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a128913.R1`: for `1 ≤ n ≤ 3000`, some
+prime `p` satisfies `2 * a n < p < 2 * a (n + 1)`,
+where `a n = n * Nat.primeCounting n`. The
+tail `H2` (`n > 3000`) is not proved here.
+The literal list of the 431 primes `≤ 3001` is
+checked by kernel `decide` to equal the
+trial-division filter of `List.range 3002`, so
+`Nat.primeCounting n` is the length of its
+filter by `· ≤ n`; our own searched prime
+witnesses for `n = 1, …, 3000` are checked in
+thirty chunks of 100 for the inequalities,
+with primality by `norm_num`.
+
+Duplicate status: `proofs/oeis-a128913.R1.H1.lean`
+is present on upstream
+`lefttosolve2/open-math-agents` main
+(existence/metadata only, 83646 chars,
+`sorry` count 0); the problem page credits
+@pankajarm, and an exact-title pull-request
+search returned no match. Disclosure: the
+statement check printed its doc comment,
+definition and `main` type with its `sorry`
+line, and the reduction check printed
+definition lines, namespace, import and
+`H1`/`H2`/`main` types only, with proof
+lines suppressed; a broad issue search
+returned unrelated issue titles. No upstream
+proof, pull request or reduction proof body
+was read, and no code was copied. This is
+our own proof, not a claim to a new
+upstream solution.
+
 ## Build and verify
 
 
@@ -3081,7 +3121,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA373634.main` and
 `Musemath.OeisA053194.main` and
 `Musemath.OeisA058887.main` and
-`Musemath.OeisA247097.main`, only `propext` and
+`Musemath.OeisA247097.main` and
+`Musemath.OeisA128913.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
