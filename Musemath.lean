@@ -78,3 +78,4 @@ import Musemath.OeisA186255
 import Musemath.OeisA373634
 import Musemath.OeisA053194
 import Musemath.OeisA058887
+import Musemath.OeisA247097

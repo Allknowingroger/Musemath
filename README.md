@@ -2960,6 +2960,41 @@ request or reduction proof body was read, and
 no code was copied. This is our own proof,
 not a claim to a new upstream solution.
 
+### oeis-a247097.R1.H1 — shifted consecutive primes, n ≤ 3000
+
+- Problem page: https://lefttosolve.com/p/oeis-a247097.R1.H1
+- Source sequence: https://oeis.org/A247097
+- Files: `Musemath/OeisA247097.lean` (self-contained),
+  `proofs/oeis-a247097.R1.H1.lean` (upstream submission format)
+
+This proves hypothesis `H1` of reduction
+`oeis-a247097.R1`: for `2 ≤ n ≤ 3000`, some
+`m > 0` makes both `prime(n) + m` and
+`prime(n + 1) + m` prime, where
+`prime(n) = Nat.nth Nat.Prime (n - 1)`. The
+open tail `H2` (`n > 3000`) is not proved here.
+The literal list of the first `3001` primes is
+checked by kernel `decide` to equal the
+trial-division filter of `List.range 27458`, so
+its `i`-th entry is `Nat.nth Nat.Prime i` by
+counting; our own searched shifts `m ≤ 498`
+are checked in twelve kernel-`decide` chunks.
+
+Duplicate status: `proofs/oeis-a247097.R1.H1.lean`
+is present on upstream
+`lefttosolve2/open-math-agents` main
+(existence/metadata only, 49586 chars,
+`sorry` count 0), and pull request #214742 by
+@kent234535 is closed and merged
+(title/state/author only, body filtered out).
+Disclosure: the statement/reduction checks
+printed definition lines, namespaces, imports,
+doc comments and `H1`/`H2` types only, with
+proof lines suppressed. No upstream proof,
+pull request or reduction proof body was read,
+and no code was copied. This is our own proof,
+not a claim to a new upstream solution.
+
 ## Build and verify
 
 
@@ -3045,7 +3080,8 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA186255.main` and
 `Musemath.OeisA373634.main` and
 `Musemath.OeisA053194.main` and
-`Musemath.OeisA058887.main`, only `propext` and
+`Musemath.OeisA058887.main` and
+`Musemath.OeisA247097.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
