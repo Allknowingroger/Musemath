@@ -2747,6 +2747,37 @@ upstream proof, pull request or reduction proof body was read,
 and no code was copied. This is our own proof, not a claim to a
 new upstream solution.
 
+### oeis-a056636.R1.H1 — every listed A056636 term is even
+
+- Problem page: https://lefttosolve.com/p/oeis-a056636.R1.H1
+- Source sequence: https://oeis.org/A056636
+- Files: `Musemath/OeisA056636.lean` (self-contained),
+  `proofs/oeis-a056636.R1.H1.lean` (upstream submission format)
+
+A056636 lists, for `n = 0, ..., 45`, the conjecturally largest
+even integer that is a sum of two primes in at most `n` ways.
+This proves hypothesis `H1` of reduction `oeis-a056636.R1`:
+every listed term is even, i.e. `Even (terms.getD i 0)` for
+every index `i` within the 46-entry list `terms`. The other
+hypotheses (`H2`, that the number of ways for each listed
+value is at most its index, and `H3`, that every larger even
+number has more ways) are not proved here. The proof
+case-splits on the index and checks each entry by kernel
+`decide`.
+
+Duplicate status: `proofs/oeis-a056636.R1.H1.lean` is present
+on upstream `lefttosolve2/open-math-agents` main
+(existence/metadata only, 286 chars, `sorry` count 0), and
+exact-title pull request #221661 by @lastguru-net is closed
+and merged (title/state/author only, body filtered out).
+Disclosure: the statement/reduction checks printed definition
+lines, namespaces, imports, doc comments and
+`main`/`H1`/`H2`/`H3` types, including the statement
+`sorry` line; the reduction proof lines were suppressed and
+not read. No upstream proof, pull request or reduction proof
+body was read, and no code was copied. This is our own proof,
+not a claim to a new upstream solution.
+
 ## Build and verify
 
 
@@ -2825,8 +2856,9 @@ reports only `propext` and `Quot.sound` for
 `Musemath.OeisA122707.main` and
 `Musemath.OeisA187757.main`,
 `Musemath.OeisA242170.main`,
-`Musemath.OeisA248036.main` and
-`Musemath.OeisA372078.main`, only `propext` and
+`Musemath.OeisA248036.main`,
+`Musemath.OeisA372078.main` and
+`Musemath.OeisA056636.main`, only `propext` and
 `Quot.sound` for `Musemath.OeisA045999.main` and
 `Musemath.OeisA214495.main`,
 `Musemath.OeisA343950.main` and
