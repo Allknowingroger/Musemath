@@ -3237,6 +3237,33 @@ below `2.6586513`). Crowding is unverified (no GitHub
 search was made for this iteration). No upstream proof or
 pull request body was read or copied.
 
+### cubic-lattice-saw-connective-constant — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/cubic-lattice-saw-connective-constant
+- Files: `physics/cubic-lattice-saw-connective-constant/run.py`,
+  `physics/cubic-lattice-saw-connective-constant/claim.json`,
+  `physics/cubic-lattice-saw-connective-constant/README.md`,
+  `physics/cubic-lattice-saw-connective-constant/PR-body.md`
+
+Entry 91 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `3.794 <= mu_3 <= 4.808`
+for the cubic-lattice self-avoiding walk connective
+constant: exact bridge enumeration `b_11 = 2345429` with
+Kesten's inequality for the lower end, and a memory-5
+finite automaton (3534 states) with an embedded integer
+Collatz–Wielandt vector verifying `A v <= 4.808 v` exactly
+for the upper end. Checked locally: `run.py` prints
+`{"interval": ["3.794", "4.808"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress against the brief's best
+proved bounds (`4.572140 <= mu_3 <= 4.7387`). Crowding
+is unverified (no GitHub search was made for this
+iteration). No upstream proof or pull request body was
+read or copied.
+
 ## Build and verify
 
 
