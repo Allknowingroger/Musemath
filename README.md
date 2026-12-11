@@ -3184,6 +3184,32 @@ unverified (no GitHub calls were made for this
 iteration). No upstream proof or pull request body was
 read or copied.
 
+### honeycomb-lattice-monomer-dimer-entropy — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/honeycomb-lattice-monomer-dimer-entropy
+- Files: `physics/honeycomb-lattice-monomer-dimer-entropy/run.py`,
+  `physics/honeycomb-lattice-monomer-dimer-entropy/claim.json`,
+  `physics/honeycomb-lattice-monomer-dimer-entropy/README.md`,
+  `physics/honeycomb-lattice-monomer-dimer-entropy/PR-body.md`
+
+Entry 89 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `0.564 <= h_hc <= 0.601`
+for the honeycomb-lattice monomer-dimer entropy, by a
+width-12 strip transfer matrix: exact Collatz–Wielandt
+bounds `916836 <= rho <= 916873` on the two-column
+spectral radius, a separator-row tiling lower bound and a
+strip-partition upper bound. Checked locally: `run.py`
+prints `{"interval": ["0.564", "0.601"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress against the best proved
+bounds in the brief, `0.58170036482 <= h_hc <=
+0.58170036794`. Crowding is unverified (no GitHub search
+was made for this iteration). No upstream proof or pull
+request body was read or copied.
+
 ## Build and verify
 
 
