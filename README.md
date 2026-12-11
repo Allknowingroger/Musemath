@@ -3210,6 +3210,33 @@ bounds in the brief, `0.58170036482 <= h_hc <=
 was made for this iteration). No upstream proof or pull
 request body was read or copied.
 
+### square-lattice-saw-connective-constant — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/square-lattice-saw-connective-constant
+- Files: `physics/square-lattice-saw-connective-constant/run.py`,
+  `physics/square-lattice-saw-connective-constant/claim.json`,
+  `physics/square-lattice-saw-connective-constant/README.md`,
+  `physics/square-lattice-saw-connective-constant/PR-body.md`
+
+Entry 90 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `2.409 <= mu_2 <= 2.745`
+for the square-lattice self-avoiding walk connective
+constant: exact bridge enumeration `b_18 = 7466063` with
+Kesten's inequality for the lower end, and a memory-7
+finite automaton (2172 states) with an embedded integer
+Collatz–Wielandt vector verifying `A v <= 2.745 v` exactly
+for the upper end. Checked locally: `run.py` prints
+`{"interval": ["2.409", "2.745"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress against the brief's
+thresholds (lower end above `2.6275696` or upper end
+below `2.6586513`). Crowding is unverified (no GitHub
+search was made for this iteration). No upstream proof or
+pull request body was read or copied.
+
 ## Build and verify
 
 
