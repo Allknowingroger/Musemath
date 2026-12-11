@@ -3264,6 +3264,34 @@ is unverified (no GitHub search was made for this
 iteration). No upstream proof or pull request body was
 read or copied.
 
+### cubic-lattice-bond-percolation-threshold — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/cubic-lattice-bond-percolation-threshold
+- Files: `physics/cubic-lattice-bond-percolation-threshold/run.py`,
+  `physics/cubic-lattice-bond-percolation-threshold/claim.json`,
+  `physics/cubic-lattice-bond-percolation-threshold/README.md`,
+  `physics/cubic-lattice-bond-percolation-threshold/PR-body.md`
+
+Entry 92 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`0.2092 <= p_c^bond(Z^3) <= 0.3473` for the cubic-lattice
+bond percolation threshold: a memory-7 finite automaton
+(81390 states) with an embedded integer Collatz–Wielandt
+vector verifying `2092 * (A v) <= 10000 * v` exactly gives
+the lower end, and the upper end is the brief's stated
+allowance. Checked locally: `run.py` prints
+`{"interval": ["0.2092", "0.3473"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress — the brief's progress bar
+is a lower end above `0.2113` or an upper end below
+`2 sin(pi/18) ≈ 0.3472964`, and neither is met.
+Crowding is unverified (no GitHub search was made for
+this iteration). No upstream proof or pull request body
+was read or copied.
+
 ## Build and verify
 
 
