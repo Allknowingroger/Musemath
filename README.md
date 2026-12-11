@@ -3352,6 +3352,35 @@ unverified (no GitHub search was made for this
 iteration). No upstream proof or pull request body was
 read or copied.
 
+### cubic-lattice-site-percolation-threshold — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/cubic-lattice-site-percolation-threshold
+- Files: `physics/cubic-lattice-site-percolation-threshold/run.py`,
+  `physics/cubic-lattice-site-percolation-threshold/claim.json`,
+  `physics/cubic-lattice-site-percolation-threshold/README.md`,
+  `physics/cubic-lattice-site-percolation-threshold/PR-body.md`
+
+Entry 95 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`0.2092 <= p_c^site(Z^3) <= 1/2` for cubic-lattice site
+percolation: path counting `theta(p) <= c_n p^(n+1)` gives
+`p_c >= 1/mu_3`, and the own memory-7 automaton
+Collatz–Wielandt certificate `2092 * (A v) <= 10000 * v`
+(81390 states, exact integer arithmetic; same own vector
+as entry 92) gives `mu_3 <= 10000/2092`, hence the lower
+end; the upper end is the brief's stated allowance
+(Campanino–Russo 1985). Checked locally: `run.py` prints
+`{"interval": ["0.2092", "1/2"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress — the brief's progress bar
+is a lower end above `0.2522` or an explicit upper end
+below `1/2`, and neither is met. Crowding is unverified
+(no GitHub search was made for this iteration). No
+upstream proof or pull request body was read or copied.
+
 ## Build and verify
 
 
