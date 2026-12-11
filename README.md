@@ -3445,6 +3445,38 @@ unverified (no GitHub search was made for this
 iteration). No upstream proof or pull request body was
 read or copied.
 
+### growth-constant-polyiamonds-honeycomb-site-animals — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/growth-constant-polyiamonds-honeycomb-site-animals
+- Files: `physics/growth-constant-polyiamonds-honeycomb-site-animals/run.py`,
+  `physics/growth-constant-polyiamonds-honeycomb-site-animals/claim.json`,
+  `physics/growth-constant-polyiamonds-honeycomb-site-animals/README.md`,
+  `physics/growth-constant-polyiamonds-honeycomb-site-animals/PR-body.md`
+
+Entry 98 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`2.46 <= lambda_T <= 3.62` for the polyiamond growth
+constant: own Redelmeier bitmask enumeration of fixed
+polyiamonds up to 14 cells reproduces
+`T(1..8) = 2, 3, 6, 14, 36, 94, 250, 675` and gives
+`T(14) = 311751`; Bui's supermultiplicativity gives
+`lambda_T >= T(14)^(1/14)`, certified by the exact
+rational check `(246/100)^14 <= 311751`. The upper end
+is the brief's stated allowance (Barequet, Rote and
+Shalah, bound `3.6107186...`). Checked locally: `run.py`
+prints `{"interval": ["2.46", "3.62"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress — the brief's progress bar
+is a lower end above `2.8578` or an upper end below
+`3.6107186...`, and neither is met; the lower end is
+far weaker than the published `2.8578`. Crowding is
+unverified (no GitHub search was made for this
+iteration). No upstream proof or pull request body was
+read or copied.
+
 ## Build and verify
 
 
