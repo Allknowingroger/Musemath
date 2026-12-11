@@ -3477,6 +3477,39 @@ unverified (no GitHub search was made for this
 iteration). No upstream proof or pull request body was
 read or copied.
 
+### kagome-lattice-bond-percolation-threshold — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/kagome-lattice-bond-percolation-threshold
+- Files: `physics/kagome-lattice-bond-percolation-threshold/run.py`,
+  `physics/kagome-lattice-bond-percolation-threshold/claim.json`,
+  `physics/kagome-lattice-bond-percolation-threshold/README.md`,
+  `physics/kagome-lattice-bond-percolation-threshold/PR-body.md`
+
+Entry 99 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`0.375 <= p_c <= 0.52649` for the kagome lattice bond
+percolation threshold: path counting
+`theta(p) <= sum_n c_n p^n` plus a memory-8
+self-avoiding-walk automaton (5,220 states) with an
+embedded integer Collatz–Wielandt vector verifying
+`3 * sum V[j] <= 8 * V[i]` in exact integer arithmetic,
+so the connective constant satisfies `mu <= 8/3` and
+`p_c >= 3/8 = 0.375`. The upper end is the brief's
+stated allowance `0.526490` (Wierman 2017). Checked
+locally: `run.py` prints
+`{"interval": ["0.375", "0.52649"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress — the brief's progress bar
+is a lower end above `0.522551` or an upper end below
+`0.526490`, and neither is met; the lower end is far
+weaker than the published `0.522551`. Crowding is
+unverified (no GitHub search was made for this
+iteration). No upstream proof or pull request body was
+read or copied.
+
 ## Build and verify
 
 
