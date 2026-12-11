@@ -3381,6 +3381,38 @@ below `1/2`, and neither is met. Crowding is unverified
 (no GitHub search was made for this iteration). No
 upstream proof or pull request body was read or copied.
 
+### growth-constant-polyhexes-triangular-lattice-site-animals — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/growth-constant-polyhexes-triangular-lattice-site-animals
+- Files: `physics/growth-constant-polyhexes-triangular-lattice-site-animals/run.py`,
+  `physics/growth-constant-polyhexes-triangular-lattice-site-animals/claim.json`,
+  `physics/growth-constant-polyhexes-triangular-lattice-site-animals/README.md`,
+  `physics/growth-constant-polyhexes-triangular-lattice-site-animals/PR-body.md`
+
+Entry 96 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`3.68 <= lambda_H <= 5.91` for the polyhex growth
+constant: own Redelmeier bitmask enumeration of fixed
+polyhexes up to 11 cells reproduces
+`H(1..8) = 1, 3, 11, 44, 186, 814, 3652, 16689` and
+gives `H(11) = 1716033`; Klarner supermultiplicativity
+gives `lambda_H >= H(11)^(1/11)`, certified by the exact
+rational check `(368/100)^11 <= 1716033`. The upper end
+is the brief's stated allowance (Vöge and Guttmann
+2003). Checked locally: `run.py` prints
+`{"interval": ["3.68", "5.91"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress — the brief's progress bar
+is a lower end above `4.8049` or an upper end below
+`5.9047`, and neither is met; the lower end is far
+weaker than the published `4.8049`. Crowding is
+unverified (no GitHub search was made for this
+iteration). No upstream proof or pull request body was
+read or copied.
+
 ## Build and verify
 
 
