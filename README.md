@@ -3510,6 +3510,37 @@ unverified (no GitHub search was made for this
 iteration). No upstream proof or pull request body was
 read or copied.
 
+### oriented-bond-percolation-threshold-square-lattice — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/oriented-bond-percolation-threshold-square-lattice
+- Files: `physics/oriented-bond-percolation-threshold-square-lattice/run.py`,
+  `physics/oriented-bond-percolation-threshold-square-lattice/claim.json`,
+  `physics/oriented-bond-percolation-threshold-square-lattice/README.md`,
+  `physics/oriented-bond-percolation-threshold-square-lattice/PR-body.md`
+
+Entry 100 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`1/2 <= p_c <= 2/3` for oriented bond percolation on the
+square lattice: there are exactly `2^n` directed paths of
+length `n` from the origin, so by a union bound
+`P(origin reaches level n) <= 2^n p^n`, which tends to 0
+for `p < 1/2`, giving `p_c >= 1/2`; `run.py` enumerates
+the path counts for `n <= 20`, checks they equal `2^n`,
+and checks `2 * (1/2) = 1` in exact rational arithmetic.
+The upper end is the brief's stated allowance `2/3`
+(Liggett 1995). Checked locally: `run.py` prints
+`{"interval": ["1/2", "2/3"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress — the brief's progress bar
+is a lower end above `0.636893` or an upper end below
+`2/3`, and neither is met; the lower end is far weaker
+than the published `0.636893`. Crowding is unverified
+(no GitHub search was made for this iteration). No
+upstream proof or pull request body was read or copied.
+
 ## Build and verify
 
 
