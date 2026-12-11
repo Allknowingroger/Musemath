@@ -3156,6 +3156,34 @@ still above threshold. The concatenation method is [O1] of
 Barequet–Ben-Shachar–Osegueda (EuroCG 2020). No upstream
 proof or pull request body was read or copied.
 
+### spin-two-heisenberg-chain-haldane-gap — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/spin-two-heisenberg-chain-haldane-gap
+- Files: `physics/spin-two-heisenberg-chain-haldane-gap/run.py`,
+  `physics/spin-two-heisenberg-chain-haldane-gap/claim.json`,
+  `physics/spin-two-heisenberg-chain-haldane-gap/README.md`,
+  `physics/spin-two-heisenberg-chain-haldane-gap/PR-body.md`
+
+Entry 88 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `0 <= Delta <= 5/3` for
+the spin-2 Heisenberg chain Haldane gap: the upper end is
+proved, not an allowance, by the trial state
+`S^z_0|0>` on the unique singlet ground state
+(Lieb–Mattis), giving `Delta(L) <= -(1/3)E_0(L)/L`, with a
+three-site cluster bound `E_0(L)/L >= -5`. Checked
+locally: `run.py` prints `{"interval": ["0", "5/3"]}` and
+the official `physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress on the Haldane question —
+the brief's progress criterion is a positive lower end,
+and the lower end here is the allowed `0`; `5/3` is crude
+against the numerical gap of about `0.09`. Crowding is
+unverified (no GitHub calls were made for this
+iteration). No upstream proof or pull request body was
+read or copied.
+
 ## Build and verify
 
 
