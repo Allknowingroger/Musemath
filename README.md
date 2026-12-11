@@ -3066,6 +3066,96 @@ giving a slightly larger certified lower end. Credit for
 the underlying inequality: Lavi (2026), building on
 Csikvári (2016).
 
+### gilbert-disk-model-critical-density — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/gilbert-disk-model-critical-density
+- Files: `physics/gilbert-disk-model-critical-density/run.py`,
+  `physics/gilbert-disk-model-critical-density/claim.json`,
+  `physics/gilbert-disk-model-critical-density/README.md`,
+  `physics/gilbert-disk-model-critical-density/PR-body.md`
+
+Entry 85 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`0.7698 <= lambda_c <= 2.173` for the Gilbert disk model
+critical density: the upper end by coupling to
+triangular-lattice bond percolation (bond open iff the
+radius-1/4 disk about its midpoint contains a Poisson
+point; the disks are disjoint, so bonds are independent
+with `q = 1 - exp(-lambda*pi/16)`, and adjacent open bonds
+give Gilbert points at distance at most 1; at
+`lambda = 2.173`, `q` exceeds the exact triangular bond
+threshold `2*sin(pi/18)`, verified in interval
+arithmetic); the lower end is the published Kong–Yeh
+bound. Checked locally: `run.py` prints
+`{"interval": ["0.7698", "2.173"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or upstream
+pull request has been opened for it. The problem is crowded,
+with 11 open upstream pull requests at last check.
+Disclosure: a GitHub search returned the body of open pull
+request #254201, claiming `[0.7698, 2.092]`; it was seen,
+no code was read or copied. This elementary bound is weaker
+than that claim but improves the brief's stated 3.372
+analytic bound.
+
+### two-electron-atom-critical-nuclear-charge — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/two-electron-atom-critical-nuclear-charge
+- Files: `physics/two-electron-atom-critical-nuclear-charge/run.py`,
+  `physics/two-electron-atom-critical-nuclear-charge/claim.json`,
+  `physics/two-electron-atom-critical-nuclear-charge/README.md`,
+  `physics/two-electron-atom-critical-nuclear-charge/PR-body.md`
+
+Entry 86 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `1/2 <= Z_c <= 0.91109`
+for the critical nuclear charge binding two electrons,
+beating the brief's upper-end progress bar (below 0.9111):
+the lower end is Lieb's `N < 2Z + 1` bound; the upper end
+by an explicit 161-term Hylleraas trial function at
+`Z = 0.91109` whose Rayleigh quotient, evaluated in exact
+rational arithmetic, lies below the ionisation threshold
+`-Z^2/2`. Checked locally: `run.py` prints
+`{"interval": ["1/2", "0.91109"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or upstream
+pull request has been opened for it. Crowding is unverified:
+no GitHub calls were made for this iteration (rate limit),
+so competing open pull requests are unknown. No upstream
+proof, pull request or reduction body was read or copied.
+
+### polycube-growth-constant-cubic-lattice-animals — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/polycube-growth-constant-cubic-lattice-animals
+- Files: `physics/polycube-growth-constant-cubic-lattice-animals/run.py`,
+  `physics/polycube-growth-constant-cubic-lattice-animals/claim.json`,
+  `physics/polycube-growth-constant-cubic-lattice-animals/README.md`,
+  `physics/polycube-growth-constant-cubic-lattice-animals/PR-body.md`
+
+Entry 87 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`6.8026 <= lambda_3 <= 9.3835` for the polycube growth
+constant: the lower end by overlap concatenation
+(`A_3(m)^2 <= A_3(2m-1)`, iterated to
+`lambda_3 >= A_3(m)^(1/(m-1))`) applied at `m = 22`, in
+exact integer arithmetic; the upper end is the refereed
+Barequet–Shalah bound allowed by the statement. Checked
+locally: `run.py` prints
+`{"interval": ["6.8026", "9.3835"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or upstream
+pull request has been opened for it. Crowding is unverified
+(no GitHub calls were made for this iteration). Caveat:
+the cited count `A_3(22) = 306405169166373418` (Thompson
+2024 via OEIS A001931) is unrefereed — the same count the
+brief uses for its threshold; the pack includes a fallback
+from the refereed `A_3(19)` giving `lambda_3 > 6.6526`,
+still above threshold. The concatenation method is [O1] of
+Barequet–Ben-Shachar–Osegueda (EuroCG 2020). No upstream
+proof or pull request body was read or copied.
+
 ## Build and verify
 
 
