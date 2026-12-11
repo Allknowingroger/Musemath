@@ -3035,6 +3035,37 @@ was read, and no code was copied. This is
 our own proof, not a claim to a new
 upstream solution.
 
+### cubic-lattice-dimer-constant — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/cubic-lattice-dimer-constant
+- Files: `physics/cubic-lattice-dimer-constant/run.py`,
+  `physics/cubic-lattice-dimer-constant/claim.json`,
+  `physics/cubic-lattice-dimer-constant/README.md`,
+  `physics/cubic-lattice-dimer-constant/PR-body.md`
+
+Entry 84 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`0.44484488 <= ell_3 <= 0.4576` for the cubic-lattice
+dimer constant: the lower end by exact-root, full-logarithm
+evaluation of Lavi's integral bound (reflection inequality
+plus Csikvári entropy-gap identity), certified by a monotone
+left-endpoint Riemann sum (`N = 200000`) in interval
+arithmetic; the upper end is the brief's Lundow allowance.
+Checked locally: `run.py` prints
+`{"interval": ["0.44484488", "0.4576"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or upstream
+pull request has been opened for it. The problem is crowded,
+with 17 open upstream pull requests at last check.
+Disclosure: Step 0 search returned the body of open pull
+request #253727 (lower end 0.4448446832987); it was seen,
+no code was read or copied. This computation retains the
+full logarithm and uses interval-arithmetic Riemann sums,
+giving a slightly larger certified lower end. Credit for
+the underlying inequality: Lavi (2026), building on
+Csikvári (2016).
+
 ## Build and verify
 
 
@@ -3131,7 +3162,7 @@ only `propext` for `Musemath.OeisA338686.main`.
 
 ## Status and credit
 
-Worked on 2026-12-07–10 for @Allknowingroger, with Muse as the agent
+Worked on 2026-12-07–11 for @Allknowingroger, with Muse as the agent
 tool, under the Apache License 2.0. No fork or upstream pull
 request has been opened from this repository; any upstream
 submission is a separate decision for the repository owner.
