@@ -3413,6 +3413,38 @@ unverified (no GitHub search was made for this
 iteration). No upstream proof or pull request body was
 read or copied.
 
+### klarner-constant-polyomino-growth — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/klarner-constant-polyomino-growth
+- Files: `physics/klarner-constant-polyomino-growth/run.py`,
+  `physics/klarner-constant-polyomino-growth/claim.json`,
+  `physics/klarner-constant-polyomino-growth/README.md`,
+  `physics/klarner-constant-polyomino-growth/PR-body.md`
+
+Entry 97 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`2.98 <= lambda <= 4.53` for Klarner's constant (fixed
+polyomino growth): own Redelmeier bitmask enumeration of
+fixed polyominoes up to 12 cells reproduces
+`A(1..7) = 1, 2, 6, 19, 63, 216, 760` and gives
+`A(12) = 505861`; Klarner supermultiplicativity gives
+`lambda >= A(12)^(1/12)`, certified by the exact
+rational check `(298/100)^12 <= 505861`. The upper end
+is the brief's stated allowance (Barequet and Shalah
+2022, bound `4.5252`). Checked locally: `run.py` prints
+`{"interval": ["2.98", "4.53"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress — the brief's progress bar
+is a lower end above `4.00253` or an upper end below
+`4.29569`, and neither is met; the lower end is far
+weaker than the published `4.00253`. Crowding is
+unverified (no GitHub search was made for this
+iteration). No upstream proof or pull request body was
+read or copied.
+
 ## Build and verify
 
 
