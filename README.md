@@ -3292,6 +3292,36 @@ Crowding is unverified (no GitHub search was made for
 this iteration). No upstream proof or pull request body
 was read or copied.
 
+### cubic-lattice-ising-critical-point — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/cubic-lattice-ising-critical-point
+- Files: `physics/cubic-lattice-ising-critical-point/run.py`,
+  `physics/cubic-lattice-ising-critical-point/claim.json`,
+  `physics/cubic-lattice-ising-critical-point/README.md`,
+  `physics/cubic-lattice-ising-critical-point/PR-body.md`
+
+Entry 93 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`0.2123 <= K_c <= 0.2528` for the cubic-lattice Ising
+critical point: Fisher's inequality `tanh(K_c) >= 1/mu_3`
+plus the own memory-7 automaton Collatz–Wielandt
+certificate `mu_3 <= 10000/2092` (81390 states, exact
+integer arithmetic; same own vector as entry 92) and an
+exact rational Taylor bound `tanh(0.2123) < 2092/10000`
+give the lower end, and the upper end is the brief's
+stated allowance. Checked locally: `run.py` prints
+`{"interval": ["0.2123", "0.2528"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress — the brief's progress bar
+is a lower end above `0.2164203058` or an upper end below
+`0.2293910295`, and neither is met. Crowding is
+unverified (no GitHub search was made for this
+iteration). No upstream proof or pull request body was
+read or copied.
+
 ## Build and verify
 
 
