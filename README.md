@@ -3322,6 +3322,36 @@ unverified (no GitHub search was made for this
 iteration). No upstream proof or pull request body was
 read or copied.
 
+### square-lattice-site-percolation-threshold — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/square-lattice-site-percolation-threshold
+- Files: `physics/square-lattice-site-percolation-threshold/run.py`,
+  `physics/square-lattice-site-percolation-threshold/claim.json`,
+  `physics/square-lattice-site-percolation-threshold/README.md`,
+  `physics/square-lattice-site-percolation-threshold/PR-body.md`
+
+Entry 94 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`0.3642 <= p_c^site(Z^2) <= 0.666894` for square-lattice
+site percolation: path counting
+`theta(p) <= c_n p^(n+1)` plus the own memory-7 automaton
+Collatz–Wielandt certificate `c_n = O(2.745^n)` (2172
+states, exact arithmetic; same own vector as entry 90)
+give the lower end, and the upper end is the brief's
+stated allowance. Checked locally: `run.py` prints
+`{"interval": ["0.3642", "0.666894"]}` and the official
+`physics_evidence_check.py` reported OK.
+
+Status: prepared, not submitted upstream; no fork or
+upstream pull request has been opened for it. Honest
+caveat: this is not progress — the brief's progress bar
+is a lower end above `0.55855` or an upper end below
+`0.63345`, and neither is met; the lower end is far
+weaker than the refereed `0.556`. Crowding is
+unverified (no GitHub search was made for this
+iteration). No upstream proof or pull request body was
+read or copied.
+
 ## Build and verify
 
 
