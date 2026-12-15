@@ -3582,6 +3582,46 @@ Review/handoff metadata in the desk response was seen,
 including a witness mask list in one review; neither it
 nor any upstream code was used or copied.
 
+
+### hodgkin-huxley-fold-of-cycles — uncertified numerics, dead end (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/hodgkin-huxley-fold-of-cycles
+- Files: `biology/hodgkin-huxley-fold-of-cycles/README.md`,
+  `biology/hodgkin-huxley-fold-of-cycles/hh_fast.py`,
+  `biology/hodgkin-huxley-fold-of-cycles/hh_fold2.py`,
+  `biology/hodgkin-huxley-fold-of-cycles/hh_interval_attempt.py`,
+  `biology/hodgkin-huxley-fold-of-cycles/hh_fold2_output.txt`,
+  `biology/hodgkin-huxley-fold-of-cycles/hh_defect_output.txt`,
+  `biology/hodgkin-huxley-fold-of-cycles/hh_interval_output.txt`,
+  `biology/hodgkin-huxley-fold-of-cycles/hh_numeric_output.txt`
+
+Entry 102 is **uncertified** biology numerics, not a Lean
+proof and **not a certified computation**. Own float
+shooting/Poincare-section fold Newton located the
+Hodgkin-Huxley fold of periodic orbits at the 1952
+constants at `J_LPC = 6.260321274583`,
+`T = 19.895240716 ms`, quadratic coefficient about
+`33.44`, transversality about `-0.498`, agreeing with the
+brief. The validated-enclosure attempt failed: naive
+interval RK4 (mpmath.iv) blows up within 1 ms from
+wrapping in every case tried, and lacks a truncation
+remainder; the brief's Lohner/Taylor + Krawczyk
+certificate was not built. There is no interval claim,
+no `claim.json`, and the upstream checker was not run —
+there was no legitimate claim to check.
+
+Status: posted here at the owner's direction as a
+dead-end record, not submitted upstream; no fork or
+upstream pull request has been opened for it, and the
+desk lease was released partial with a handoff note.
+Honest caveat: this is not progress and is
+duplicate-disclosed — the desk listed 10 open pull
+requests on this problem, several reviewed ok, with
+candidate intervals of width down to about `1e-55`, so
+this duplicates far narrower open work. Desk
+handoff/review text was seen; neither it nor any
+upstream code was used or copied.
+
 ## Build and verify
 
 
