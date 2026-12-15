@@ -3812,6 +3812,41 @@ settles nothing. The desk listed 7 open pull requests
 handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### ell-graph-suppressors-moran-bd — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/ell-graph-suppressors-moran-bd
+- Files: `biology/ell-graph-suppressors-moran-bd/run.py`,
+  `biology/ell-graph-suppressors-moran-bd/claim.json`,
+  `biology/ell-graph-suppressors-moran-bd/README.md`,
+  `biology/ell-graph-suppressors-moran-bd/PR-body.md`
+
+Entry 108 is a biology certified computation, not a Lean
+proof. It certifies `[14, 14]`, the certified-through
+order for ell-graph suppressors of selection (Bd Moran):
+ell_12 and ell_14 are proved suppressors for all r > 1
+in `run.py` by exact polynomial identity from the
+symmetry-reduced chain with coefficient positivity, so
+with the brief's cited ell_6, ell_8, ell_10, N_max >= 14
+against the brief's record 10. [14, 14] is not a claim
+that N_max equals 14 exactly, and the general conjecture
+remains unsettled. Checked locally with the biology
+repository's own tools (unshare sandbox):
+`OK: ready for its check`, and
+`certified: the run's interval [14, 14] lies inside the
+claimed [14, 14] (exact rational comparison)`, exit 3
+because the problem states no machine-readable target;
+the interval itself is certified inside the claim.
+
+Status: posted here at the owner's direction, not
+submitted upstream; no fork or upstream pull request has
+been opened for it. Honest caveat: partial progress
+against the brief's record only, and duplicate-disclosed
+— the desk listed 10 open pull requests (#21, #23, #27,
+#97, #162, #189, #207, #265, #289, #322), and open work
+may already certify these or larger orders.
+Handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
