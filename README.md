@@ -3778,6 +3778,40 @@ The desk listed 2 open pull requests (#75, #437);
 handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### minimizer-density-lower-bound-dna — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/minimizer-density-lower-bound-dna
+- Files: `biology/minimizer-density-lower-bound-dna/run.py`,
+  `biology/minimizer-density-lower-bound-dna/claim.json`,
+  `biology/minimizer-density-lower-bound-dna/README.md`,
+  `biology/minimizer-density-lower-bound-dna/PR-body.md`
+
+Entry 107 is a biology certified computation, not a Lean
+proof. It certifies `[7143/16384, 7143/16384]` (about
+0.4360) for an explicit (w,k)=(3,4) forward minimizer
+scheme over the DNA alphabet: `run.py` embeds the full
+table f:{0,1,2,3}^6->{0,1,2}, enumerates all 16384
+strings, verifies the forward condition everywhere, and
+counts exactly 7143 charged contexts. Checked locally
+with the biology repository's own tools (unshare
+sandbox): `OK: ready for its check`, and
+`certified: the run's interval [7143/16384, 7143/16384]
+lies inside the claimed [7143/16384, 7143/16384] (exact
+rational comparison)`, exit 3 because the problem states
+no machine-readable target; the interval itself is
+certified inside the claim.
+
+Status: posted here at the owner's direction, not
+submitted upstream; no fork or upstream pull request has
+been opened for it. Honest caveat: this is explicitly
+non-progress and duplicate-disclosed — the lower bound
+is 7024/16384, so this scheme is 119 charged contexts
+(about 1.7%) above it, does not attain the bound, and
+settles nothing. The desk listed 7 open pull requests
+(#41, #96, #293, #407, #423, #448, #622);
+handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
