@@ -3847,6 +3847,37 @@ may already certify these or larger orders.
 Handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### mp-distance-number-of-states — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/mp-distance-number-of-states
+- Files: `biology/mp-distance-number-of-states/run.py`,
+  `biology/mp-distance-number-of-states/claim.json`,
+  `biology/mp-distance-number-of-states/README.md`,
+  `biology/mp-distance-number-of-states/PR-body.md`
+
+Entry 109 is a biology certified computation, not a Lean
+proof. It certifies `[1, 1]` for s - d_MP on an explicit
+pair of unrooted binary trees on leaves 0..7: `run.py`
+proves by complete exact enumeration that d_MP = 3 (all
+4140 leaf partitions) and s = 4 (all convex characters),
+so s - k = 1 exactly, a tightness instance at k = 3.
+Checked locally with the biology repository's own tools
+(unshare sandbox): `OK: ready for its check`, and
+`certified: the run's interval [1, 1] lies inside the
+claimed [1, 1] (exact rational comparison)`, exit 3
+because the problem states no machine-readable target;
+the interval itself is certified inside the claim.
+
+Status: posted here at the owner's direction, not
+submitted upstream; no fork or upstream pull request has
+been opened for it. Honest caveat: this is explicitly
+non-progress and duplicate-disclosed — progress would
+need a pair with s >= k+2, and s >= k+1 being sometimes
+necessary is already known. The desk listed 3 open pull
+requests (#112, #247, #504); handoff/review bodies were
+not read or used, and no upstream code was read or
+copied.
+
 ## Build and verify
 
 
