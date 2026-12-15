@@ -3659,6 +3659,47 @@ notes on partial obstructions; that text was seen in
 desk metadata, and neither it nor any upstream code was
 used or copied.
 
+### leslie-holling-iii-limit-cycles — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/leslie-holling-iii-limit-cycles
+- Files: `biology/leslie-holling-iii-limit-cycles/run.py`,
+  `biology/leslie-holling-iii-limit-cycles/claim.json`,
+  `biology/leslie-holling-iii-limit-cycles/README.md`,
+  `biology/leslie-holling-iii-limit-cycles/PR-body.md`
+
+Entry 104 is a biology certified computation, not a Lean
+proof. It certifies `[2, 2]` limit cycles for the Leslie
+predator–prey model with generalized Holling III response,
+via exact focal-value computation at a weak focus with a
+Bautin-type cyclicity argument, a route the brief's
+verification contract explicitly allows. At the exact
+Bautin point `r = K = h = 1`, `a = 98`, `b = 0`,
+`m = 126`, `s = 1/7`, equilibrium `(1/7, 1/7)`, `run.py`
+verifies in exact `Q(sqrt(5))` arithmetic that the first
+focal value is exactly 0 and the second exactly
+`-1168/35`, so the weak focus has order exactly 2, with
+exact unfolding transversality; nearby rational parameters
+therefore have 2 limit cycles in `x > 0, y > 0` (inner
+unstable, outer stable). The perturbed parameters are
+proved to exist, not named; no validated Poincaré
+enclosure is claimed. Checked locally with the biology
+repository's own tools (unshare sandbox):
+`biology_evidence_check.py` reported
+`OK: ready for its check`, and `biology_run.sh` reported
+`certified: the run's interval [2, 2] lies inside the
+claimed [2, 2] (exact rational comparison)`, exit 0.
+
+Status: posted here at the owner's direction, not
+submitted upstream; no fork or upstream pull request has
+been opened for it. Honest caveat: this is explicitly
+non-progress and duplicate-disclosed — the record is 4
+limit cycles (2 stable) and the targets are at least 5
+cycles or at least 3 stable, so certifying 2 cycles (one
+stable) advances neither. The desk listed 1 open pull
+request (#403); a large handoff note was inadvertently
+seen in desk/tool output, and neither it nor any upstream
+code was used or copied.
+
 ## Build and verify
 
 
