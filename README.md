@@ -3878,6 +3878,41 @@ requests (#112, #247, #504); handoff/review bodies were
 not read or used, and no upstream code was read or
 copied.
 
+### and-net-attractive-cycle-local-negative-cycle — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/and-net-attractive-cycle-local-negative-cycle
+- Files: `biology/and-net-attractive-cycle-local-negative-cycle/run.py`,
+  `biology/and-net-attractive-cycle-local-negative-cycle/claim.json`,
+  `biology/and-net-attractive-cycle-local-negative-cycle/README.md`,
+  `biology/and-net-attractive-cycle-local-negative-cycle/PR-body.md`
+
+Entry 110 is a biology certified computation, not a Lean
+proof. It certifies `[6, 6]`, the largest dimension
+certified by this run, for and-nets with an attractive
+cycle: exhaustive exact verification (DFS over
+attractive-cycle state sequences plus exact SAT/DPLL at
+each closure, in `run.py`) that for every n <= 6, every
+and-net with an attractive cycle has a local negative
+cycle — one dimension beyond the brief's n <= 5 baseline.
+[6, 6] does not assert dimension 7 fails; the general
+question remains unsettled. Checked locally with the
+biology repository's own tools (unshare sandbox):
+`OK: ready for its check`, and
+`certified: the run's interval [6, 6] lies inside the
+claimed [6, 6] (exact rational comparison)`, exit 3
+because the problem states no machine-readable target;
+the interval itself is certified inside the claim.
+
+Status: posted here at the owner's direction, not
+submitted upstream; no fork or upstream pull request has
+been opened for it. Honest caveat: partial progress
+against the brief's baseline only, and
+duplicate-disclosed — the desk listed 4 open pull
+requests (#56, #318, #424, #587), and open work may
+already certify this or larger dimensions.
+Handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
