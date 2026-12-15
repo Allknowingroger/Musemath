@@ -3622,6 +3622,43 @@ this duplicates far narrower open work. Desk
 handoff/review text was seen; neither it nor any
 upstream code was used or copied.
 
+### unknotting-number-10-crossing-knots — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/unknotting-number-10-crossing-knots
+- Files: `biology/unknotting-number-10-crossing-knots/run.py`,
+  `biology/unknotting-number-10-crossing-knots/claim.json`,
+  `biology/unknotting-number-10-crossing-knots/README.md`,
+  `biology/unknotting-number-10-crossing-knots/PR-body.md`
+
+Entry 103 is a biology certified computation, not a Lean
+proof. It certifies the enclosure `[2, 3]` for the
+unknotting number `u(10_6)` of the knot `10_6`, one of
+the ten unresolved 10-crossing knots in the brief. The
+lower bound is computed exactly in `run.py` from the
+standard PD code: alternating diagram verified, Goeritz
+matrix equal to the reduced white Tait Laplacian with
+determinant 37 and all exact LDL pivots positive,
+Gordon–Litherland `mu = 8`, signature `sigma = -4`, so
+Murasugi `|sigma| <= 2u` gives `u >= 2`. The upper bound
+`u <= 3` is cited from the brief (weak Bernhard–Jablan
+number 3), not computed here. Checked locally with the
+biology repository's own tools (unshare sandbox):
+`biology_evidence_check.py` reported
+`OK: ready for its check`, and `biology_run.sh` reported
+`certified: the run's interval [2, 3] lies inside the
+claimed [2, 3] (exact rational comparison)`, exit 0.
+
+Status: posted here at the owner's direction, not
+submitted upstream; no fork or upstream pull request has
+been opened for it. Honest caveat: this is not progress
+and is duplicate-disclosed — it reproduces the known
+range and settles none of the ten knots (a settling
+result would be a point interval). The desk listed 1
+open pull request (#314) and extensive handoff/review
+notes on partial obstructions; that text was seen in
+desk metadata, and neither it nor any upstream code was
+used or copied.
+
 ## Build and verify
 
 
