@@ -3541,6 +3541,47 @@ than the published `0.636893`. Crowding is unverified
 (no GitHub search was made for this iteration). No
 upstream proof or pull request body was read or copied.
 
+### ctln-target-free-clique-smallest-counterexample — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/ctln-target-free-clique-smallest-counterexample
+- Files: `biology/ctln-target-free-clique-smallest-counterexample/run.py`,
+  `biology/ctln-target-free-clique-smallest-counterexample/claim.json`,
+  `biology/ctln-target-free-clique-smallest-counterexample/README.md`,
+  `biology/ctln-target-free-clique-smallest-counterexample/PR-body.md`
+
+Entry 101 is a biology certified computation, not a Lean
+proof. It certifies the enclosure `[5, 6]` for the minimal
+number of neurons in a counterexample to the CTLN
+target-free clique conjecture: an own simulated-annealing
+search found a 6-vertex graph (row masks
+`[52, 21, 57, 7, 45, 18]`, 19 of 30 directed edges) stable
+at `epsilon = 1/100`, `delta = 29/2500`, verified exactly
+with rational arithmetic — fixed point strictly positive
+(full support), all six Routh–Hurwitz determinants of
+`-I + W` strictly positive, and the support not a clique.
+The lower bound 5 is cited from the brief's known theorem
+(supports of size at most 4 are target-free cliques), not
+reproved here. Checked locally with the biology
+repository's own tools (Docker unavailable, unshare
+sandbox): `biology_evidence_check.py` reported
+`OK: ready for its check`, and `biology_run.sh` reported
+`certified: the run's interval [5, 6] lies inside the
+claimed [5, 6] (exact rational comparison)`, exit 0.
+With the problem file passed, the run script additionally
+noted the problem states no machine-readable target, so a
+maintainer decides whether the claim answers it.
+
+Status: posted here at the owner's direction, not
+submitted upstream; no fork or upstream pull request has
+been opened for it. Honest caveat: this is not progress
+and is duplicate-disclosed — the desk listed 9 open pull
+requests on this problem, with `[6, 6]` and
+standard-parameter 9-neuron examples already in open
+work, so `[5, 6]` is weaker than what already exists.
+Review/handoff metadata in the desk response was seen,
+including a witness mask list in one review; neither it
+nor any upstream code was used or copied.
+
 ## Build and verify
 
 
