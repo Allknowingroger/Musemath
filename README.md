@@ -3742,6 +3742,42 @@ The desk listed 1 open pull request (#410); handoff/review
 bodies were not read or used, and no upstream code was
 read or copied.
 
+### sirs-nonmonotone-saturated-incidence-four-limit-cycles — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/sirs-nonmonotone-saturated-incidence-four-limit-cycles
+- Files: `biology/sirs-nonmonotone-saturated-incidence-four-limit-cycles/run.py`,
+  `biology/sirs-nonmonotone-saturated-incidence-four-limit-cycles/claim.json`,
+  `biology/sirs-nonmonotone-saturated-incidence-four-limit-cycles/README.md`,
+  `biology/sirs-nonmonotone-saturated-incidence-four-limit-cycles/PR-body.md`
+
+Entry 106 is a biology certified computation, not a Lean
+proof. It certifies `[2, 2]` for the SIRS model with
+nonmonotone saturated incidence `kIS/(1+βI+αI²)`: an exact
+weak focus of order exactly 2 at an endemic equilibrium
+(first focal value 0, second `93/2 + 19√1161/16 > 0`, in
+exact ℚ(√1161) arithmetic in `run.py`), with full-rank
+Bautin unfolding, hence 2 small-amplitude limit cycles
+nearby (perturbed parameters proved to exist, not named;
+no Poincaré enclosure claimed). Checked locally with the
+biology repository's own tools (unshare sandbox):
+`biology_evidence_check.py` reported
+`OK: ready for its check`, and `biology_run.sh` reported
+`certified: the run's interval [2, 2] lies inside the
+claimed [2, 2] (exact rational comparison)`, exit 3
+because the problem states no machine-readable target, so
+a maintainer would decide upstream; the interval itself is
+certified inside the claim.
+
+Status: posted here at the owner's direction, not
+submitted upstream; no fork or upstream pull request has
+been opened for it. Honest caveat: this is explicitly
+non-progress and duplicate-disclosed — the record is
+multiplicity 3 (3 limit cycles) and the target is 4;
+`[2, 2]` is the certified attainable count, not a maximum.
+The desk listed 2 open pull requests (#75, #437);
+handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
