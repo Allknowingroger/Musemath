@@ -3700,6 +3700,48 @@ request (#403); a large handoff note was inadvertently
 seen in desk/tool output, and neither it nor any upstream
 code was used or copied.
 
+### transposition-diameter-s18 — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/transposition-diameter-s18
+- Files: `biology/transposition-diameter-s18/run.py`,
+  `biology/transposition-diameter-s18/claim.json`,
+  `biology/transposition-diameter-s18/README.md`,
+  `biology/transposition-diameter-s18/PR-body.md`
+
+Entry 105 is a biology certified computation, not a Lean
+proof. It certifies `[10, 11]` for TD(18), the transposition
+(block-swap) diameter of S_18. The lower bound is computed
+exactly in `run.py`: the reverse permutation has
+`c_odd = 1` in the Bafna–Pevzner cycle graph, exactly 95 of
+its 969 transpositions reach `c_odd = 3`, and none of those
+95 has a transposition reaching `c_odd = 5`, so no 9-move
+sorting sequence exists (it would need a `+2` `c_odd` change
+at every move, per the brief's contract lemma); an explicit
+10-move sort is replayed, so the reverse permutation has
+distance exactly 10 and TD(18) >= 10. The upper bound
+TD(18) <= 11 is cited from the brief (TD(15) = 9,
+TD(n) <= TD(n-3) + 2, Eriksson et al.), labelled as cited,
+not computed here. Checked locally with the biology
+repository's own tools (unshare sandbox):
+`biology_evidence_check.py` reported
+`OK: ready for its check`, and `biology_run.sh` reported
+`certified: the run's interval [10, 11] lies inside the
+claimed [10, 11] (exact rational comparison)`, exit 3
+because the problem states no machine-readable target, so
+a maintainer would decide upstream; the interval itself is
+certified inside the claim.
+
+Status: posted here at the owner's direction, not
+submitted upstream; no fork or upstream pull request has
+been opened for it. Honest caveat: this is explicitly
+non-progress and duplicate-disclosed — [10, 11] is the
+previously known range, TD(18) in {10, 11} remains open,
+and progress would be an explicit permutation at distance
+11 or an exhaustive certificate that all sort in <= 10.
+The desk listed 1 open pull request (#410); handoff/review
+bodies were not read or used, and no upstream code was
+read or copied.
+
 ## Build and verify
 
 
