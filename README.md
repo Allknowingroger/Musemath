@@ -4073,6 +4073,30 @@ disclosed: 5 open pull requests (#61, #237, #510, #558,
 #786); handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### feliu-helmer-one-reversible-reaction-three-steady-states — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/feliu-helmer-one-reversible-reaction-three-steady-states
+- Files: `biology/feliu-helmer-one-reversible-reaction-three-steady-states/run.py`, `biology/feliu-helmer-one-reversible-reaction-three-steady-states/claim.json`,
+  `biology/feliu-helmer-one-reversible-reaction-three-steady-states/README.md`, `biology/feliu-helmer-one-reversible-reaction-three-steady-states/PR-body.md`
+
+Entry 117 is a biology certified computation, not a Lean
+proof. It certifies `[3, 3]` positive steady states for an
+explicit one-reversible-reaction network (n=2, 3X2 <->
+X1+2X2 plus flows): exact rational sign changes of the
+reduced cubic in `run.py` give exactly three distinct
+positive steady states, attaining the conjectured maximum
+three. Explicitly non-progress (disproof needs >= 4);
+[3,3] is this instance's exact count, not a maximum bound.
+Checker: interval certified inside claim (unshare
+sandbox), exit 3 because the problem states no
+machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 6 open pull requests (#62, #182, #239, #259,
+#286, #530); handoff/review bodies were not read or used,
+and no upstream code was read or copied.
+
 ## Build and verify
 
 
