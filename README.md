@@ -5778,6 +5778,38 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 1 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### monostable-homogeneous-simplex-dimension-nine — regular simplex subcase (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/monostable-homogeneous-simplex-dimension-nine
+- Files: `physics/monostable-homogeneous-simplex-dimension-nine/MonostableSimplexRegular.lean`,
+  `physics/monostable-homogeneous-simplex-dimension-nine/README.md`,
+  `physics/monostable-homogeneous-simplex-dimension-nine/PR-body.md`
+
+Entry 174 is a Lean subcase, not a certified computation
+and not a settlement: existence of a monostable homogeneous
+simplex in R^9 is untouched (none for `d <= 8`, examples
+for `d >= 10`, `d = 9` open per the brief). For the
+standard regular 9-simplex (vertices `e_i`, `i : Fin 10`,
+in R^10), every one of the ten facets is stable: the
+projection of the centroid onto each facet's affine hull is
+the facet centroid, with strictly positive barycentric
+coordinates and the closest-point property by exact
+orthogonality and Pythagoras, so the regular simplex is
+not monostable. Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms` standard
+only `[propext, Classical.choice, Quot.sound]` for all
+headline theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — the regular 9-simplex is not
+monostable, and existence in R^9 is untouched. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
