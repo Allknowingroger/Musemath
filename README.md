@@ -4338,6 +4338,40 @@ disclosed: 8 open pull requests (#65, #72, #94, #101, #255,
 bodies were not read or used, and no upstream code was read
 or copied.
 
+### hexagonal-grid-firefighter-one-per-turn — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/hexagonal-grid-firefighter-one-per-turn
+- Files: `biology/hexagonal-grid-firefighter-one-per-turn/run.py`, `biology/hexagonal-grid-firefighter-one-per-turn/claim.json`,
+  `biology/hexagonal-grid-firefighter-one-per-turn/README.md`, `biology/hexagonal-grid-firefighter-one-per-turn/PR-body.md`
+
+Entry 127 is a biology certified computation, not a Lean
+proof. It certifies `[8, 8]`, explicitly non-progress and
+restricted: exhaustive breadth-first enumeration of all
+boundary-protection strategies (protect a boundary vertex
+every turn) on the honeycomb graph to depth 7, canonicalised
+under the 6 origin-fixing automorphisms (192925 canonical
+states at depth 7, cross-checked against a no-symmetry
+enumeration to depth 5), shows the minimum boundary size
+after 7 turns is exactly 10, so no boundary-protection
+strategy contains the infection within 8 turns. Strategies
+protecting non-boundary vertices are not ruled out, the
+1-containability question is not decided, and the brief's
+partial progress (all-strategy Lean non-containment within
+T turns, or beating the 2/3 surviving rate) is not achieved.
+Checker: run.py re-ran in sandbox and its interval [8, 8]
+was certified inside the claim (exact rational comparison),
+exit 0; the evidence format check rejects this contribution
+because the problem is Lean-contract (it expects a
+Statements/ or proofs/ Lean file), and no Lean statement or
+proof is claimed.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 4 open pull requests (#35, #81, #249, #346) may
+already certify this or stronger; handoff/review bodies
+were not read or used, and no upstream code was read
+or copied.
+
 ## Build and verify
 
 
