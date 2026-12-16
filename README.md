@@ -4549,6 +4549,46 @@ the checker clone's evidence folder for this problem
 showed two existing contributor folder names; they were
 not opened or used.
 
+### sairs-global-stability-conjecture — certified box (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/sairs-global-stability-conjecture
+- Files: `biology/sairs-global-stability-conjecture/run.py`, `biology/sairs-global-stability-conjecture/claim.json`,
+  `biology/sairs-global-stability-conjecture/README.md`, `biology/sairs-global-stability-conjecture/PR-body.md`
+
+Entry 133 is a biology certified computation, not a Lean
+proof. It certifies global stability of the endemic
+equilibrium on one explicit tiny positive-volume parameter
+box inside beta_A >= delta_I, R0 > 1 (mu 9+-1/100,
+nu 1+-1/100, gamma 90+-1/10, alpha 1+-1/100,
+delta_A 1+-1/100, delta_I 1+-1/100, beta_A 12+-1/100,
+beta_I 1+-1/100; R0 > 1.082 uniformly), by a
+Li-Muldowney Bendixson certificate with P = I:
+mu_inf(J^[2]) <= -6 on the whole simplex uniformly on
+the box (exact polynomial row-sum identities and rational
+bounds in run.py), plus an explicit compact absorbing
+set in the interior {S>=2/5, A>=1/20000, I>=1/500000,
+R>=1/300} via persistence/barrier estimates, all
+inequalities verified exactly. The claim interval
+`[1/3906250000000, 1/3906250000000]` is the exact box
+volume, not a threshold bound. Not claimed as new
+progress: tiny easy-regime box (large mu, gamma), far
+from the hard part of Conjecture 15, which remains open
+in general. Checker: evidence check OK; run.py re-ran
+in sandbox and its interval was certified inside the
+claim (exact rational comparison), exit 3 because the
+problem states no machine-readable target, so a
+maintainer decides whether the claim answers it.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 9 open pull requests (#33, #200, #201, #218,
+#389, #515, #769, #813, #989) may already certify this
+or larger regions; handoff/review bodies were not read
+or used, and no upstream code was read or copied. A
+truncated team-note fragment (candidate branch/file
+names only) was inadvertently seen in a filtered beat
+response; it was not read further or used.
+
 ## Build and verify
 
 
