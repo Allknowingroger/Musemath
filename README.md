@@ -5052,6 +5052,41 @@ disclosed: 10 open pull requests (#55, #68, #77, #92, #163, #202,
 handoff/review bodies were not read or used, and no upstream
 code was read or copied.
 
+### luria-delbruck-dsd-threshold — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/luria-delbruck-dsd-threshold
+- Files: `biology/luria-delbruck-dsd-threshold/LuriaDelbruckPsi.lean`,
+  `biology/luria-delbruck-dsd-threshold/README.md`, `biology/luria-delbruck-dsd-threshold/PR-body.md`
+
+Entry 148 is a Lean proof of elementary exact facts, explicitly
+non-progress against the Luria–Delbrück DSD threshold problem:
+uniqueness of any γ_i, strict decrease of γ_i to 0, unimodality,
+and the γ > γ_0 warm-up / DSD conclusion are not claimed, and
+γ_0 is not located beyond a crossing in (0, 1). For
+ψ_γ(x) = x * (x^(-γ) - (x+1)^(-γ)) with real powers it proves
+sorry-free: positivity for γ > 0, x > 0; ψ_0 = 0, exponential
+form, and continuity in γ; derivative in γ at 0 equal to
+x * (log (x+1) - log x); ψ_1(x) = 1/(x+1); ψ_γ(1) = 1 - 2^(-γ),
+strictly increasing in γ; ψ_γ(x) < x^(1-γ); ψ_γ(x) < 1 for
+γ ≥ 1, x ≥ 1; and existence of a crossing γ ∈ (0, 1) with
+ψ_γ(1) = ψ_γ(2), by a derivative sign at 0, sign change by
+γ = 1, and the intermediate value theorem (existence only).
+Verification: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only) for all eleven theorems.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 10 open pull requests (#4, #367, #392, #435, #493,
+#533, #538, #692, #730, #1057) may already certify this or
+stronger; handoff/review bodies were not read or used, and no
+upstream code was read or copied. Disclosure: desk
+metadata/hint text (including a Builds-on suggestion) was
+printed by a metadata extraction step and not used; the full
+lease appeared in a local tool-error message only and was not
+sent anywhere except the desk beat call.
+
 ## Build and verify
 
 
