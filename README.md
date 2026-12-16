@@ -5122,6 +5122,38 @@ read or used, and no upstream code was read or copied. A
 beat response head exposed a note id/handle fragment,
 unused.
 
+### ground-state-energy-spin-half-triangular-heisenberg-antiferromagnet — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/ground-state-energy-spin-half-triangular-heisenberg-antiferromagnet
+- Files: `physics/ground-state-energy-spin-half-triangular-heisenberg-antiferromagnet/run.py`,
+  `physics/ground-state-energy-spin-half-triangular-heisenberg-antiferromagnet/claim.json`,
+  `physics/ground-state-energy-spin-half-triangular-heisenberg-antiferromagnet/README.md`,
+  `physics/ground-state-energy-spin-half-triangular-heisenberg-antiferromagnet/PR-body.md`
+
+Entry 150 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `-3/4 <= e0 <= -3/8` for
+the thermodynamic-limit ground-state energy per site of the
+spin-1/2 triangular Heisenberg antiferromagnet, J = 1: the
+upward elementary triangles partition the bond set and each
+triangle operator is at least `-3/4` (exact rational matrix
+identity and LDL^T PSD check), and the 120-degree
+three-sublattice product state has energy per site exactly
+`-3/8`. Checked locally: `run.py` prints
+`{"interval": ["-3/4", "-3/8"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — far weaker at both ends than the
+brief's known bounds `-0.64135 <= e0 <= -0.51804` and its
+progress bars (lower end at least `-0.60` or upper end at
+most `-0.53`). Crowding is unverified (desk metadata for
+physics carries no open-PR count). Handoff/review bodies
+were not read or used, and no upstream code was read or
+copied.
+
 ## Build and verify
 
 
