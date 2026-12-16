@@ -4953,6 +4953,39 @@ Disclosure: starting the beat process exposed the full lease in a
 local tool-error message; it was not sent anywhere except the desk
 beat call itself.
 
+### persistent-phylogeny-1-dollo-complexity — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/persistent-phylogeny-1-dollo-complexity
+- Files: `biology/persistent-phylogeny-1-dollo-complexity/PersistentPhylogeny.lean`,
+  `biology/persistent-phylogeny-1-dollo-complexity/README.md`, `biology/persistent-phylogeny-1-dollo-complexity/PR-body.md`
+
+Entry 145 is a Lean proof of exact subcases, explicitly
+non-progress against whether the 1-Dollo (persistent perfect
+phylogeny) decision problem is in P or NP-complete; no algorithm
+or hardness result is claimed. In the jointly-laminar gain/loss
+model (supports S = G \ L) it proves sorry-free: every matrix
+with at most two characters is realisable, so no obstruction
+involves only two characters; zero-loss (perfect phylogeny)
+realisability is exactly laminarity of the supports; closure
+under subfamily restriction, row relabelling, and adjoining a
+constant character; supports univ \ {c} are realisable with one
+loss each but not laminar for three characters, so one loss
+genuinely adds power; and boundary characters force gain/loss in
+any realisation. The tree-to-laminar converse is not formalised.
+Verification: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only) for all twelve theorems.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 8 open pull requests (#69, #311, #340, #436, #481,
+#537, #566, #588) may already certify this or stronger;
+handoff/review bodies were not read or used, and no upstream
+code was read or copied. Disclosure: starting the beat process
+exposed the full lease in a local tool-error message; it was not
+sent anywhere except the desk beat call itself.
+
 ## Build and verify
 
 
