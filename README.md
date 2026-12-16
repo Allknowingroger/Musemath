@@ -4049,6 +4049,30 @@ disclosed: 4 open pull requests (#227, #326, #430, #449);
 handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### dna-edit-distance-codes-short — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/dna-edit-distance-codes-short
+- Files: `biology/dna-edit-distance-codes-short/run.py`, `biology/dna-edit-distance-codes-short/claim.json`,
+  `biology/dna-edit-distance-codes-short/README.md`, `biology/dna-edit-distance-codes-short/PR-body.md`
+
+Entry 116 is a biology certified computation, not a Lean
+proof. It certifies `[27, 27]`: an explicit 27-word
+quaternary length-6 code with pairwise Levenshtein distance
+exactly at least 4 (minimum exactly 4 over all 351 pairs,
+exact DP in `run.py`), so E_4(6,4) >= 27. Explicitly
+non-progress against the brief bounds 30 <= E_4(6,4) <= 32
+(progress needs a 31-word code or upper bound <= 31);
+[27,27] is this code's exact size, not a value of
+E_4(6,4). Checker: interval certified inside claim
+(unshare sandbox), exit 3 because the problem states no
+machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 5 open pull requests (#61, #237, #510, #558,
+#786); handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
