@@ -5932,6 +5932,35 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### optimal-qutrit-projective-simulability — depolarised POVMs (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/optimal-qutrit-projective-simulability
+- Files: `physics/optimal-qutrit-projective-simulability/QutritDepolarisedPOVM.lean`,
+  `physics/optimal-qutrit-projective-simulability/README.md`,
+  `physics/optimal-qutrit-projective-simulability/PR-body.md`
+
+Entry 179 is a Lean subcase, not a certified computation and not a
+settlement: whether every qutrit POVM becomes projective-simulable
+at visibility `c = (1 + 4 cos(pi/9))/6` is untouched and no
+projective-simulability statement is proved. It proves
+`(1 + 2 sqrt3)/6 < c < 5/6`, and that depolarisation at visibility
+`c` sends qutrit POVMs to qutrit POVMs (effects stay positive
+semidefinite, traces preserved, sum the identity).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
