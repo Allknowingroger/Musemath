@@ -5185,6 +5185,28 @@ brief's bars (upper end below `-0.668047` or lower end above
 carries no open-PR count). Handoff/review bodies were not
 read or used, and no upstream code was read or copied.
 
+
+### kagome-heisenberg-ground-state-energy — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/kagome-heisenberg-ground-state-energy
+- Files: `physics/kagome-heisenberg-ground-state-energy/run.py`,
+  `physics/kagome-heisenberg-ground-state-energy/claim.json`,
+  `physics/kagome-heisenberg-ground-state-energy/README.md`,
+  `physics/kagome-heisenberg-ground-state-energy/PR-body.md`
+
+Entry 152 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `-1/2 <= e0 <= -3/8` for the thermodynamic-limit ground-state energy per site of the spin-1/2 kagome Heisenberg antiferromagnet, J = 1: every bond lies in exactly one elementary triangle (2/3 triangles per site, counted exactly), each triangle operator is at least `-3/4` by exact rational LDL^T PSD check, and an explicit nearest-neighbour singlet covering has energy per site exactly `-3/8`. Checked locally: `run.py` prints
+`{"interval": ["-1/2", "-3/8"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — it reproduces the brief's elementary bounds exactly and meets neither progress bar (lower end above `-0.454976` or upper end below `-0.4332`). Crowding is unverified (desk metadata for physics
+carries no open-PR count). Handoff/review bodies were not
+read or used, and no upstream code was read or copied. Disclosure: a beat-template error message exposed the full desk lease in local tool output only; it was not sent anywhere except the desk.
+
 ## Build and verify
 
 
