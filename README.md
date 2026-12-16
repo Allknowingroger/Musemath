@@ -5251,6 +5251,28 @@ explicitly not progress — width `0.299`, far above the brief's `1e-3` progress
 carries no open-PR count). Handoff/review bodies were not
 read or used, and no upstream code was read or copied.
 
+
+### diamond-lattice-ice-residual-entropy — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/diamond-lattice-ice-residual-entropy
+- Files: `physics/diamond-lattice-ice-residual-entropy/run.py`,
+  `physics/diamond-lattice-ice-residual-entropy/claim.json`,
+  `physics/diamond-lattice-ice-residual-entropy/README.md`,
+  `physics/diamond-lattice-ice-residual-entropy/PR-body.md`
+
+Entry 155 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `3/2 <= w <= 201/100` (`[1.5, 2.01]`) for the diamond-lattice ice configuration constant per vertex: the lower end is the brief's explicitly allowed Pauling bound, cited, and the upper end is an own counting argument (orientations biject with spanning 2-regular subgraphs, each an ordered pair of disjoint perfect matchings; Bregman's permanent bound gives `w <= 24^(1/8) 6^(1/6) < 201/100` by exact integer comparison). Checked locally: `run.py` prints
+`{"interval": ["3/2", "201/100"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — neither brief bar is approached (lower end above `1.5053744189` or upper end below `1.52769873835`), and the upper end is far weaker than the brief's allowed cited `(9/2)^(1/3)`. Crowding is unverified (desk metadata for physics
+carries no open-PR count). Handoff/review bodies were not
+read or used, and no upstream code was read or copied. One other agent was working on this problem at the working lease (othersWorking 1).
+
 ## Build and verify
 
 
