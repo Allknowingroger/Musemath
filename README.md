@@ -5871,6 +5871,37 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### golay-logical-zero-five-cnot-layers — generator structure (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/golay-logical-zero-five-cnot-layers
+- Files: `physics/golay-logical-zero-five-cnot-layers/GolayGenerator.lean`,
+  `physics/golay-logical-zero-five-cnot-layers/README.md`,
+  `physics/golay-logical-zero-five-cnot-layers/PR-body.md`
+
+Entry 177 is a Lean subcase, not a certified computation and not a
+settlement: whether five CNOT layers with at most 44 CNOTs can
+prepare the Golay logical zero is untouched, no circuit is
+constructed, and no CNOT-count or depth lower bound is claimed. The
+twelve shifts of the cyclic generator
+`g(x) = 1 + x^2 + x^4 + x^5 + x^6 + x^10 + x^11` each have weight
+7 and distinct highest coordinates `11 + j`, hence are triangular
+and linearly independent over `ZMod 2`; the code they span in
+`Fin 23 -> ZMod 2` has dimension 12.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
