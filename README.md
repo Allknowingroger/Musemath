@@ -5295,6 +5295,28 @@ explicitly not progress — the lower end is far below the refereed `0.129379` a
 carries no open-PR count). Handoff/review bodies were not
 read or used, and no upstream code was read or copied.
 
+
+### one-dimensional-contact-process-critical-rate — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/one-dimensional-contact-process-critical-rate
+- Files: `physics/one-dimensional-contact-process-critical-rate/run.py`,
+  `physics/one-dimensional-contact-process-critical-rate/claim.json`,
+  `physics/one-dimensional-contact-process-critical-rate/README.md`,
+  `physics/one-dimensional-contact-process-critical-rate/PR-body.md`
+
+Entry 157 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `1/2 <= lambda_c <= 971/500` (`[0.5, 1.942]`) for the critical infection rate of the 1D nearest-neighbour contact process (recovery rate 1): the lower end is infection-path counting in the graphical construction, and the upper end is the brief's explicitly allowed cited bound `1.942` (Liggett 1995), not proved here. Checked locally: `run.py` prints
+`{"interval": ["1/2", "971/500"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — the lower end is far below the refereed `1.5517` and the upper end is merely the cited bound. Crowding is unverified (desk metadata for physics
+carries no open-PR count). Handoff/review bodies were not
+read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
