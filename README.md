@@ -5510,6 +5510,35 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### couette-2d-global-stability-reynolds — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/couette-2d-global-stability-reynolds
+- Files: `physics/couette-2d-global-stability-reynolds/run.py`,
+  `physics/couette-2d-global-stability-reynolds/claim.json`,
+  `physics/couette-2d-global-stability-reynolds/README.md`,
+  `physics/couette-2d-global-stability-reynolds/PR-body.md`
+
+Entry 165 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `0 <= kappa <= 1/19` for
+`kappa(L) = 1/Re_G(L)` at `L = 1659/1000`, the reciprocal
+global-stability Reynolds number of 2D plane Couette flow:
+the lower end `0` is as the brief allows, and the upper end
+is the brief's explicitly allowed elementary energy-method
+bound (`Re_G >= 2 pi^2 > 19`), proved in the evidence
+README; whether `kappa = 0` is untouched. Checked locally: `run.py` prints
+`{"interval": ["0", "1/19"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
