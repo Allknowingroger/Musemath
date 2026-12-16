@@ -5020,6 +5020,38 @@ disclosed: 9 open pull requests (#10, #212, #219, #353, #497,
 handoff/review bodies were not read or used, and no upstream
 code was read or copied.
 
+### group-testing-hu-hwang-wang-cutoff — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/group-testing-hu-hwang-wang-cutoff
+- Files: `biology/group-testing-hu-hwang-wang-cutoff/GroupTestingCounting.lean`,
+  `biology/group-testing-hu-hwang-wang-cutoff/README.md`, `biology/group-testing-hu-hwang-wang-cutoff/PR-body.md`
+
+Entry 147 is a Lean proof of exact subcases, explicitly
+non-progress against the Hu–Hwang–Wang cutoff conjecture
+M(d, n) = n - 1 for n ≤ 3d: no new constant c > 21/8, none of
+the listed warm-up cases (2,6), (3,8), (3,9), (4,11), (4,12)
+settled, and no refutation. In an explicit decision-tree model
+of adaptive algorithms it proves sorry-free: a correct tree of
+depth t for d defectives among n items satisfies C(n, d) ≤ 2^t;
+if 2^(n-2) < C(n, d) every correct tree has depth at least
+n - 1, giving depth ≥ n - 1 for (d, n) = (1,3), (2,4), (2,5),
+(3,6), (3,7), (4,8), all with n ≤ 3d (with the brief's
+M(d, n) ≤ n - 1, not formalised here in general, these have
+M(d, n) = n - 1); (d, n) = (2, 4) is exact in the tree model
+outright, with an explicit depth-3 individual-testing tree; and
+counting alone cannot settle (2, 6), since C(6, 2) = 15 ≤ 16.
+Verification: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only; counting-insufficiency [propext] only).
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 10 open pull requests (#55, #68, #77, #92, #163, #202,
+#277, #370, #517, #555) may already certify this or stronger;
+handoff/review bodies were not read or used, and no upstream
+code was read or copied.
+
 ## Build and verify
 
 
