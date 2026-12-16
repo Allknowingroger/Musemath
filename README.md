@@ -5719,6 +5719,36 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### pythagorean-three-body-problem-escape-proof — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/pythagorean-three-body-problem-escape-proof
+- Files: `physics/pythagorean-three-body-problem-escape-proof/run.py`,
+  `physics/pythagorean-three-body-problem-escape-proof/claim.json`,
+  `physics/pythagorean-three-body-problem-escape-proof/README.md`,
+  `physics/pythagorean-three-body-problem-escape-proof/PR-body.md`
+
+Entry 172 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `0 <= chi <= 1` for the
+escape indicator of Burrau's Pythagorean three-body orbit:
+exactly the brief's known interval, both ends by the
+definition `chi in {0, 1}`. The escape is neither proved
+nor disproved and no validated integration was performed;
+own exact rational checks of the initial data only (centre
+of mass at the origin, angular momentum `0`, distances
+`5, 4, 3`, energy `-769/60`, moment of inertia `60`). Checked locally: `run.py` prints
+`{"interval": ["0", "1"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
