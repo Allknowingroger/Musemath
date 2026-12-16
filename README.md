@@ -4438,6 +4438,41 @@ disclosed: 10 open pull requests (#60, #98, #302, #371,
 this or stronger; handoff/review bodies were not read or
 used, and no upstream code was read or copied.
 
+### bd-reducers-of-fixation-exist — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/bd-reducers-of-fixation-exist
+- Files: `biology/bd-reducers-of-fixation-exist/run.py`, `biology/bd-reducers-of-fixation-exist/claim.json`,
+  `biology/bd-reducers-of-fixation-exist/README.md`, `biology/bd-reducers-of-fixation-exist/PR-body.md`
+
+Entry 130 is a biology certified computation, not a Lean
+proof. It certifies `[8, 8]`, explicitly non-progress: an
+exhaustive certificate that no connected unweighted graph
+on N <= 8 vertices is a Bd reducer of fixation. [8, 8] is
+the exhaustive bound attained; partial progress is counted
+only from N0 >= 10, and existence for weighted graphs or
+N >= 9 remains open (one vertex beyond the brief's curator
+float scan over N <= 7). run.py embeds adjacency bitmasks
+for all 12111 connected unlabelled graphs on 3--8 vertices
+and verifies counts, distinctness, connectedness and
+canonical-representative status, so the list is exhaustive
+rather than trusted. Regular graphs (31) have Phi_G = Phi_0
+exactly; every non-regular graph has exact rational
+Phi_G'(1) != (N-1)/(2N) via the weak-selection formula with
+ancestral pair-coalescence times solved by Bareiss
+fraction-free elimination (734 derivative below, 11346
+above; no floating point). Checker: evidence check OK;
+run.py re-ran in sandbox (130 s) and its interval [8, 8]
+was certified inside the claim (exact rational comparison),
+exit 3 because the problem states no machine-readable
+target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 10 open pull requests (#17, #164, #188, #224,
+#284, #288, #315, #359, #363, #536) may already certify
+this or stronger; handoff/review bodies were not read or
+used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
