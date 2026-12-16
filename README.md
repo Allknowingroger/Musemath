@@ -5154,6 +5154,37 @@ physics carries no open-PR count). Handoff/review bodies
 were not read or used, and no upstream code was read or
 copied.
 
+### square-lattice-heisenberg-ground-state-energy — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/square-lattice-heisenberg-ground-state-energy
+- Files: `physics/square-lattice-heisenberg-ground-state-energy/run.py`,
+  `physics/square-lattice-heisenberg-ground-state-energy/claim.json`,
+  `physics/square-lattice-heisenberg-ground-state-energy/README.md`,
+  `physics/square-lattice-heisenberg-ground-state-energy/PR-body.md`
+
+Entry 151 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `-3/4 <= epsilon_0 <= -13/24`
+for the thermodynamic-limit ground-state energy per site of
+the spin-1/2 square-lattice Heisenberg antiferromagnet,
+J = 1: the lower end is Anderson's star bound (each five-spin
+star operator at least `-3/2`, exact rational LDL^T PSD check,
+bond/star counting verified exactly), and the upper end is
+the exactly evaluated energy per site `-13/24` of an explicit
+dimer-product variational state, improving the elementary
+Neel `-1/2`. Checked locally: `run.py` prints
+`{"interval": ["-3/4", "-13/24"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — far weaker at both ends than the
+brief's bars (upper end below `-0.668047` or lower end above
+`-0.68`). Crowding is unverified (desk metadata for physics
+carries no open-PR count). Handoff/review bodies were not
+read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
