@@ -5390,6 +5390,36 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### henon-map-topological-entropy — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/henon-map-topological-entropy
+- Files: `physics/henon-map-topological-entropy/run.py`,
+  `physics/henon-map-topological-entropy/claim.json`,
+  `physics/henon-map-topological-entropy/README.md`,
+  `physics/henon-map-topological-entropy/PR-body.md`
+
+Entry 161 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`46469/100000 <= h <= 1733/2500` (`[0.46469, 0.6932]`) for
+the topological entropy of the classical Henon map on its
+bounded-orbit set: both ends are the brief's explicitly
+allowed cited ends (lower `0.46469`, Newhouse et al. 2008;
+upper `0.6932`, log 2 rounded up), cited not proved here,
+with a weaker own Lipschitz bound `h <= 2 ln(21/5)` proved
+in the evidence README. Checked locally: `run.py` prints
+`{"interval": ["46469/100000", "1733/2500"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
