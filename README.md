@@ -3980,6 +3980,29 @@ requests (#16, #48, #59, #115, #128, #135, #154, #184,
 or stronger. Handoff/review bodies were not read or used,
 and no upstream code was read or copied.
 
+### cubic-kolmogorov-hilbert-number — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/cubic-kolmogorov-hilbert-number
+- Files: `biology/cubic-kolmogorov-hilbert-number/run.py`, `biology/cubic-kolmogorov-hilbert-number/claim.json`,
+  `biology/cubic-kolmogorov-hilbert-number/README.md`, `biology/cubic-kolmogorov-hilbert-number/PR-body.md`
+
+Entry 113 is a biology certified computation, not a Lean
+proof. It certifies `[4, 4]` limit cycles for an explicit
+cubic Kolmogorov system: exact weak focus of order 4
+(focal values L1=L2=L3=0, L4=1/2) with full-rank Bautin
+unfolding in `run.py`, giving 4 small limit cycles in
+x>0, y>0 for nearby parameters (existence only). Explicitly
+non-progress against the record 6 (progress needs 7);
+[4,4] is the certified count, not a maximum. Checker:
+interval certified inside claim (unshare sandbox), exit 3
+because the problem states no machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 4 open pull requests (#134, #193, #349, #429);
+handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
