@@ -4473,6 +4473,44 @@ disclosed: 10 open pull requests (#17, #164, #188, #224,
 this or stronger; handoff/review bodies were not read or
 used, and no upstream code was read or copied.
 
+### klarner-constant-lattice-animals — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/klarner-constant-lattice-animals
+- Files: `biology/klarner-constant-lattice-animals/run.py`, `biology/klarner-constant-lattice-animals/claim.json`,
+  `biology/klarner-constant-lattice-animals/README.md`, `biology/klarner-constant-lattice-animals/PR-body.md`
+
+Entry 131 is a biology certified computation, not a Lean
+proof. It certifies `[167/50, 22619/5000]` = [3.34, 4.5238]
+for the Klarner constant lambda, explicitly non-progress:
+the brief's known bounds are 4.00253 <= lambda <= 4.5238,
+so the lower bound computed here (3.34) is weaker than the
+known 4.00253 and the upper endpoint is cited from the
+brief (Bui 2026), not computed; neither bound is improved.
+The lower bound uses a width-7 strip transfer matrix
+(states are mask plus connectivity partition of the current
+column; 4139 states, 169115 transitions, transitions that
+permanently close a component forbidden). With z = 50/167,
+run.py finds a positive integer vector by floating-point
+power iteration and verifies in exact integer arithmetic
+that the weighted transition inequality holds for every
+state (minimum ratio about 1.0019); the float computation
+is only a search device and the certificate is the exact
+integer check. The DP is validated in run.py against
+brute-force enumeration in 3x4 and 4x3 strips. Checker:
+evidence check OK; run.py re-ran in sandbox (7 s) and its
+interval [167/50, 22619/5000] was certified inside the
+claim (exact rational comparison), exit 1 because the
+machine-readable target was not established (3.34 does not
+beat 4.00253 and the upper endpoint equals the known
+4.5238).
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 8 open pull requests (#70, #165, #206, #238,
+#397, #416, #503, #1081) may already certify far stronger
+bounds; handoff/review bodies were not read or used, and
+no upstream code was read or copied.
+
 ## Build and verify
 
 
