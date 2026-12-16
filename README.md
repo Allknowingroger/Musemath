@@ -4003,6 +4003,28 @@ disclosed: 4 open pull requests (#134, #193, #349, #429);
 handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### planar-mass-action-hilbert-number — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/planar-mass-action-hilbert-number
+- Files: `biology/planar-mass-action-hilbert-number/run.py`, `biology/planar-mass-action-hilbert-number/claim.json`,
+  `biology/planar-mass-action-hilbert-number/README.md`, `biology/planar-mass-action-hilbert-number/PR-body.md`
+
+Entry 114 is a biology certified computation, not a Lean
+proof. It certifies `[2, 2]` limit cycles in S_2 for an
+explicit planar mass-action system: exact weak focus of
+order 2 inside the sign constraints with Bautin unfolding
+staying in S_2, in `run.py`. Explicitly non-progress
+against S(2) >= 3 (progress needs 4); [2,2] is the
+certified count, not a maximum. Checker: interval
+certified inside claim (unshare sandbox), exit 3 because
+the problem states no machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 5 open pull requests (#99, #109, #425, #438,
+#617); handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
