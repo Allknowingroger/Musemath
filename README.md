@@ -5810,6 +5810,36 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### random-cluster-connectivity-positive-correlation — C4 subcase (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/random-cluster-connectivity-positive-correlation
+- Files: `physics/random-cluster-connectivity-positive-correlation/RandomClusterC4.lean`,
+  `physics/random-cluster-connectivity-positive-correlation/README.md`,
+  `physics/random-cluster-connectivity-positive-correlation/PR-body.md`
+
+Entry 175 is a Lean subcase, not a certified computation and not a
+settlement: the general question (every finite graph, `0 < q < 1`)
+is untouched. For the 4-cycle `a-b-c-d-a` with arbitrary positive
+activities, all sixteen edge subsets are summed explicitly and the
+exact difference `Z(B_ab cap B_cd) Z - Z(B_ab) Z(B_cd)` is
+`q^3 z1 z3` times an explicit positive polynomial, hence strict
+positive correlation holds for every `q > 0`, in particular
+`0 < q < 1`.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
