@@ -5568,6 +5568,35 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### classical-henon-map-attracting-periodic-orbit — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/classical-henon-map-attracting-periodic-orbit
+- Files: `physics/classical-henon-map-attracting-periodic-orbit/run.py`,
+  `physics/classical-henon-map-attracting-periodic-orbit/claim.json`,
+  `physics/classical-henon-map-attracting-periodic-orbit/README.md`,
+  `physics/classical-henon-map-attracting-periodic-orbit/PR-body.md`
+
+Entry 167 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `0 <= theta <= 1/29` for
+`theta = 1/p*`, where `p*` is the least period of an
+attracting periodic orbit of the classical Henon map in
+Henon's quadrilateral (`theta = 0` if none): exactly the
+brief's known bound, the upper end cited (Galias and Tucker
+2015: no sink of period `<= 28`), not proved here, with a
+weaker own exact check excluding only period-1 sinks. Checked locally: `run.py` prints
+`{"interval": ["0", "1/29"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
