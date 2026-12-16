@@ -4405,6 +4405,39 @@ disclosed: 10 open pull requests (#113, #228, #306, #312,
 this or stronger; handoff/review bodies were not read or
 used, and no upstream code was read or copied.
 
+### dna-codes-constant-gc-content — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/dna-codes-constant-gc-content
+- Files: `biology/dna-codes-constant-gc-content/run.py`, `biology/dna-codes-constant-gc-content/claim.json`,
+  `biology/dna-codes-constant-gc-content/README.md`, `biology/dna-codes-constant-gc-content/PR-body.md`
+
+Entry 129 is a biology certified computation, not a Lean
+proof. It certifies `[198, 198]`, explicitly non-progress: an
+explicit constant-GC code for the cell (n, d, w) = (8, 4, 4)
+with 198 words over {A, C, G, T}, each length 8 with exactly
+4 letters in {C, G}, pairwise Hamming distance at least 4
+(minimum exactly 4), so A_4^GC(8, 4, 4) >= 198. run.py
+embeds the word list and verifies length, alphabet, GC
+count, no duplicates, and all 19503 pairwise distances
+exactly. The brief's current best for this cell is 272
+(progress needs >= 273; primary cell (10, 6, 5) needs
+>= 153 vs record 152), so this settles nothing and
+[198, 198] is the exact size of this code, not a value of
+A_4^GC(8, 4, 4). Found by iterated local search ((1,2)-swap
+plateau search with tabu and perturbation) on the conflict
+graph of all 17920 constant-GC words; heuristic only.
+Checker: evidence check OK; run.py re-ran in sandbox and
+its interval [198, 198] was certified inside the claim
+(exact rational comparison), exit 3 because the problem
+states no machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 10 open pull requests (#60, #98, #302, #371,
+#396, #421, #443, #455, #480, #552) may already certify
+this or stronger; handoff/review bodies were not read or
+used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
