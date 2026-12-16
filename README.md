@@ -4780,6 +4780,42 @@ disclosed: 4 open pull requests (#67, #89, #187, #554) may
 already certify this or stronger; handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+### multitype-final-size-detailed-balance-k3 — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/multitype-final-size-detailed-balance-k3
+- Files: `biology/multitype-final-size-detailed-balance-k3/MultitypeFinalSize.lean`,
+  `biology/multitype-final-size-detailed-balance-k3/README.md`, `biology/multitype-final-size-detailed-balance-k3/PR-body.md`
+
+Entry 140 is a Lean proof of an exact subcase, explicitly
+non-progress against Bizzotto-Ball-Britton Conjecture 3.1
+for k = 3, |A| = 3. In the symmetric formulation
+S_ij = pi_i m_ij it proves sorry-free: the exponential
+final-size equation implies its logarithmic form
+pi_j (-log (1-tau_j)) = sum_i S_ij tau_i; the weighted
+identity sum_j pi_j (-log (1-tau_j)) = sum_i pi_i r_i tau_i
+for every final-size solution; constant row-sum rate r with
+uniform tau, 1-tau = exp(-r tau), solves the final-size
+equations for every symmetric S with those row sums;
+stationarity algebra 1/(1-tau) - r = c iff
+tau = 1 - 1/(c+r), with c, r > 0 and tau > 0 forcing
+tau < 1 and c + r > 1; stationarity at all types gives
+overall attack fraction 1 - sum_i pi_i/(c+r_i) and the
+exact constraint sum_i pi_i log(c+r_i) =
+sum_i pi_i r_i (1 - 1/(c+r_i)) on c. Not claimed:
+Conjecture 3.1 for k = 3 or any k, maximiser existence,
+interiority or stationarity, the Theorem 3.5 bound, or
+existence/maximality/uniqueness of final-size solutions.
+Verification: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only) for all seven theorems.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 5 open pull requests (#49, #82, #111, #250, #534)
+may already certify this or stronger; handoff/review bodies
+were not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
