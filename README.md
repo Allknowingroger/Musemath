@@ -4656,6 +4656,39 @@ disclosed: 10 open pull requests (#195, #203, #208, #241,
 far stronger bounds; handoff/review bodies were not read
 or used, and no upstream code was read or copied.
 
+### random-rna-max-base-pairs-constant — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/random-rna-max-base-pairs-constant
+- Files: `biology/random-rna-max-base-pairs-constant/run.py`, `biology/random-rna-max-base-pairs-constant/claim.json`,
+  `biology/random-rna-max-base-pairs-constant/README.md`, `biology/random-rna-max-base-pairs-constant/PR-body.md`
+
+Entry 136 is a biology certified computation, not a Lean
+proof. It certifies `[1032651433/4026531840, 1/2]`
+(0.2564617576... <= beta <= 1/2) for the Nussinov constant
+beta = lim E[N(X_n)]/n (min hairpin 3, pairs AU/GC/GU,
+uniform letters), explicitly non-progress: 0.25646 does
+not beat the target lower bound 0.30 and 1/2 does not beat
+0.49. Lower bound: superadditivity gives
+beta >= E[N(X_15)]/15, and run.py computes
+sum_x N(x) = 4130605732 over all 4^15 strings exactly by
+a bitset DP over all strings simultaneously; the same code
+at length 11 reproduces the brief's exact enumeration sum
+10143452 as a sanity check. Upper bound 1/2 is the trivial
+disjoint-pairs bound, not improved. The lower endpoint
+exceeds the brief's length-11 value 0.21985 only because
+the block is longer. Checker: evidence check OK; run.py
+re-ran in sandbox (40 s) and its interval
+[1032651433/4026531840, 1/2] was certified inside the
+claim (exact rational comparison), exit 1 because the
+machine-readable target was not established.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 10 open pull requests (#196, #197, #215, #236,
+#243, #303, #332, #333, #352, #444) may already certify
+far stronger bounds; handoff/review bodies were not read
+or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
