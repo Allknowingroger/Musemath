@@ -6048,6 +6048,36 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### rank-four-ppt-white-noise — diagonal example (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/rank-four-ppt-white-noise
+- Files: `physics/rank-four-ppt-white-noise/RankFourPPTWhiteNoise.lean`,
+  `physics/rank-four-ppt-white-noise/README.md`,
+  `physics/rank-four-ppt-white-noise/PR-body.md`
+
+Entry 183 is a Lean subcase, not a certified computation and not a
+settlement: the general rank-four question is untouched; this is
+one diagonal, already separable, example only. The state with
+weight `1/4` on the four even-parity basis states is positive
+semidefinite, trace one, rank exactly four, PPT across all three
+cuts, and its white-noise mixture at `lambda0 = 1 - 1/sqrt(2)` is
+an explicit convex combination of the eight product-basis
+projectors, hence fully separable for this state.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
