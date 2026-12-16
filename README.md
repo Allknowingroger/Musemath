@@ -4282,6 +4282,36 @@ disclosed: 6 open pull requests (#234, #401, #412, #431,
 handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### ranked-spr-hspr-diameter — certified exact value (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/ranked-spr-hspr-diameter
+- Files: `biology/ranked-spr-hspr-diameter/run.py`, `biology/ranked-spr-hspr-diameter/claim.json`,
+  `biology/ranked-spr-hspr-diameter/README.md`, `biology/ranked-spr-hspr-diameter/PR-body.md`
+
+Entry 125 is a biology certified computation, not a Lean
+proof. It certifies `[9, 9]`: the HSPR graph on ranked trees
+with 8 leaves has diameter Delta(8) = 9 exactly, matching
+floor(3(n-2)/2) — one of the brief's certified targets, so
+progress against the brief baseline (exact values were known
+only for n <= 7). Proof: all 1,587,600 ranked trees enumerated
+in parent-rank encoding; eccentricity is invariant under leaf
+relabelling, so reachability bitsets from one representative
+of each of the 272 shapes are propagated simultaneously over
+HSPR adjacency — after 8 steps some vertex is still unreached
+(diameter >= 9, explicit pair in the evidence), after 9 steps
+every vertex is reached from every representative (diameter
+<= 9). Delta(9), the general formula and RSPR remain open;
+nothing is claimed beyond n = 8. Checker: interval certified
+inside claim (unshare sandbox), exit 3 because the problem
+states no machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 7 open pull requests (#57, #125, #232, #242, #296,
+#624, #682) may already certify this or stronger;
+handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
