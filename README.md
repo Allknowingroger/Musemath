@@ -4312,6 +4312,32 @@ disclosed: 7 open pull requests (#57, #125, #232, #242, #296,
 handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### n-site-phosphorylation-2n-1-steady-states — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/n-site-phosphorylation-2n-1-steady-states
+- Files: `biology/n-site-phosphorylation-2n-1-steady-states/run.py`, `biology/n-site-phosphorylation-2n-1-steady-states/claim.json`,
+  `biology/n-site-phosphorylation-2n-1-steady-states/README.md`, `biology/n-site-phosphorylation-2n-1-steady-states/PR-body.md`
+
+Entry 126 is a biology certified computation, not a Lean
+proof. It certifies `[5, 5]`, explicitly non-progress: an
+explicit n=5 sequential distributive phosphorylation instance
+(positive rational rate constants, totals E_tot=F_tot=1,
+S_tot=60000) with exactly 5 nondegenerate positive steady
+states in one compatibility class, proved by exact rational
+Sturm root isolation of the degree-12 univariate polynomial
+from the standard parametrization plus a squarefreeness check.
+5 = 2*floor(5/2)+1 is already established for n=5; progress
+requires >= 8, target 9. Checker: interval certified inside
+claim (unshare sandbox), exit 3 because the problem states no
+machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 8 open pull requests (#65, #72, #94, #101, #255,
+#495, #514, #586) may already certify more; handoff/review
+bodies were not read or used, and no upstream code was read
+or copied.
+
 ## Build and verify
 
 
