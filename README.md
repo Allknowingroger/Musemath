@@ -4511,6 +4511,44 @@ disclosed: 8 open pull requests (#70, #165, #206, #238,
 bounds; handoff/review bodies were not read or used, and
 no upstream code was read or copied.
 
+### contact-process-z2-critical-rate-lower-bound — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/contact-process-z2-critical-rate-lower-bound
+- Files: `biology/contact-process-z2-critical-rate-lower-bound/run.py`, `biology/contact-process-z2-critical-rate-lower-bound/claim.json`,
+  `biology/contact-process-z2-critical-rate-lower-bound/README.md`, `biology/contact-process-z2-critical-rate-lower-bound/PR-body.md`
+
+Entry 132 is a biology certified computation, not a Lean
+proof. It certifies `[9/25, 971/500]` = [0.36, 1.942]
+enclosing lambda_c(Z^2) for the contact process,
+explicitly non-progress: the brief's record lower bound
+is 0.362 (Cho 2025) and progress requires lambda* > 0.362,
+so the lower bound computed here (0.36) is weaker and
+the upper endpoint 1.942 is cited from the brief's 1D
+bound via line restriction, not computed; no bound is
+improved. The lower bound is an exact rational dual
+certificate (143 multipliers, denominator 10^7) on the
+radius-2 diamond window (13 sites, inner plus shape):
+stationarity terms for monomials on the inner sites plus
+translation-invariance moment differences, verified
+pointwise F(xi_W) >= xi_centre over all 2^13
+configurations in exact rational arithmetic in run.py,
+so every translation-invariant invariant measure at
+lambda = 9/25 has density 0. Checker: evidence check OK;
+run.py re-ran in sandbox (27 s) and its interval
+[9/25, 971/500] was certified inside the claim (exact
+rational comparison), exit 1 because the machine-readable
+target was not established (0.36 does not beat 0.362).
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 9 open pull requests (#74, #198, #328, #406,
+#408, #415, #507, #1070, #1093) may already certify this
+or stronger; handoff/review bodies were not read or
+used, and no upstream code was read or copied. Listing
+the checker clone's evidence folder for this problem
+showed two existing contributor folder names; they were
+not opened or used.
+
 ## Build and verify
 
 
