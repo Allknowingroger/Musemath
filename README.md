@@ -5627,6 +5627,36 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### fewest-faces-homogeneous-mono-monostatic-polyhedron — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/fewest-faces-homogeneous-mono-monostatic-polyhedron
+- Files: `physics/fewest-faces-homogeneous-mono-monostatic-polyhedron/run.py`,
+  `physics/fewest-faces-homogeneous-mono-monostatic-polyhedron/claim.json`,
+  `physics/fewest-faces-homogeneous-mono-monostatic-polyhedron/README.md`,
+  `physics/fewest-faces-homogeneous-mono-monostatic-polyhedron/PR-body.md`
+
+Entry 169 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `6 <= F* <= 56946` for
+the least faces of a nondegenerate homogeneous
+mono-monostatic convex polyhedron: exactly the brief's
+known bound, both ends cited not proved here (lower `6`;
+upper `56946`, a smaller explicit exactly-verified
+example), with weaker own exact checks (regular
+tetrahedron `S = U = 4`, cube `S = 6, U = 8`, neither
+mono-monostatic). Checked locally: `run.py` prints
+`{"interval": ["6", "56946"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
