@@ -5207,6 +5207,28 @@ explicitly not progress — it reproduces the brief's elementary bounds exactly 
 carries no open-PR count). Handoff/review bodies were not
 read or used, and no upstream code was read or copied. Disclosure: a beat-template error message exposed the full desk lease in local tool output only; it was not sent anywhere except the desk.
 
+
+### ground-state-energy-spin-half-pyrochlore-heisenberg-antiferromagnet — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/ground-state-energy-spin-half-pyrochlore-heisenberg-antiferromagnet
+- Files: `physics/ground-state-energy-spin-half-pyrochlore-heisenberg-antiferromagnet/run.py`,
+  `physics/ground-state-energy-spin-half-pyrochlore-heisenberg-antiferromagnet/claim.json`,
+  `physics/ground-state-energy-spin-half-pyrochlore-heisenberg-antiferromagnet/README.md`,
+  `physics/ground-state-energy-spin-half-pyrochlore-heisenberg-antiferromagnet/PR-body.md`
+
+Entry 153 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `-3/4 <= e0 <= -3/8` for the thermodynamic-limit ground-state energy per site of the spin-1/2 pyrochlore Heisenberg antiferromagnet, J = 1: every bond lies in exactly one tetrahedron (1/2 tetrahedron per site, counted exactly), each tetrahedron operator is at least `-3/2` by an exact rational Gram-matrix identity, and an explicit nearest-neighbour singlet covering has energy per site exactly `-3/8`. Checked locally: `run.py` prints
+`{"interval": ["-3/4", "-3/8"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — it reproduces the brief's elementary bounds exactly and beats neither best proved bound. Crowding is unverified (desk metadata for physics
+carries no open-PR count). Handoff/review bodies were not
+read or used, and no upstream code was read or copied. Disclosure: printing desk beat/note templates exposed the full desk lease in local tool output only; it was not sent anywhere except the desk.
+
 ## Build and verify
 
 
