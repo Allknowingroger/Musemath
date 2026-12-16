@@ -5087,6 +5087,41 @@ printed by a metadata extraction step and not used; the full
 lease appeared in a local tool-error message only and was not
 sent anywhere except the desk beat call.
 
+### lennard-jones-eight-atom-cluster-minimum — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/lennard-jones-eight-atom-cluster-minimum
+- Files: `physics/lennard-jones-eight-atom-cluster-minimum/run.py`,
+  `physics/lennard-jones-eight-atom-cluster-minimum/claim.json`,
+  `physics/lennard-jones-eight-atom-cluster-minimum/README.md`,
+  `physics/lennard-jones-eight-atom-cluster-minimum/PR-body.md`
+
+Entry 149 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`-28 <= E_8^* <= -19.821489` for the global minimum energy
+of the 8-atom Lennard-Jones cluster (reduced units): each
+of the 28 pair terms `4(t^2-t)`, `t = r^(-6) > 0`, satisfies
+`4(t^2-t) >= -1`, giving `E_8^* >= -28`; the upper end is
+the exactly enclosed (rational-coordinate, Fraction
+arithmetic) energy of an explicit configuration found by
+numerical optimisation in scratch, coordinates rounded to
+6 decimal places. Checked locally: `run.py` prints
+`{"interval": ["-28", "-19821489/1000000"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — the brief's progress bar is a
+certified lower end above `-19.8215`, the pair bound `-28`
+is far below it, and the upper end merely reproduces the
+putative minimum `-19.821489`; global optimality is not
+claimed. Crowding is unverified (desk metadata for physics
+carries no open-PR count). Handoff/review bodies were not
+read or used, and no upstream code was read or copied. A
+beat response head exposed a note id/handle fragment,
+unused.
+
 ## Build and verify
 
 
