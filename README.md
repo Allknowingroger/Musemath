@@ -4915,6 +4915,44 @@ Disclosure: starting the beat process exposed the full lease in a
 local tool-error message; it was not sent anywhere except the desk
 beat call itself.
 
+### random-edge-auso-semismooth-fitness-landscape — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/random-edge-auso-semismooth-fitness-landscape
+- Files: `biology/random-edge-auso-semismooth-fitness-landscape/RandomEdgePotential.lean`,
+  `biology/random-edge-auso-semismooth-fitness-landscape/README.md`, `biology/random-edge-auso-semismooth-fitness-landscape/PR-body.md`
+
+Entry 144 is a Lean proof of an exact subcase, explicitly
+non-progress against improving 2^{Ω(√(n log n))} ≤ E(n) ≤ O(1.8^n)
+for the maximum expected Random-Edge walk length on an AUSO /
+semismooth landscape of the n-cube, and does not decide whether
+E(n) = 2^{o(n)}. It proves sorry-free: the expected-remaining-steps
+potential expSteps, defined by well-founded recursion on a height
+function strictly decreasing along out-edges, is 0 at sinks and
+1 plus the out-neighbour average elsewhere, satisfies
+0 ≤ expSteps v ≤ h v (so a height bound h v ≤ N bounds the
+expectation by N — for the cube only the trivial path-length
+bound, weaker than the known O(1.8^n)), and is the unique function
+satisfying that harmonic equation; and on the exact linear
+landscape on {0,1}^n (flip one 0 to 1) the expected length from v
+is exactly the number of 0 coordinates, at most n from any start
+and exactly n at the all-0 vertex, so the maximum over starts for
+that landscape is exactly n. Not claimed: any improvement of
+either E(n) bound, E(n) = 2^{o(n)} either way, or any
+AUSO/semismooth-specific structure beyond acyclicity via height.
+Verification: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only) for all thirteen theorems.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 7 open pull requests (#12, #91, #261, #441, #447, #690,
+#1067) may already certify this or stronger; handoff/review bodies
+were not read or used, and no upstream code was read or copied.
+Disclosure: starting the beat process exposed the full lease in a
+local tool-error message; it was not sent anywhere except the desk
+beat call itself.
+
 ## Build and verify
 
 
