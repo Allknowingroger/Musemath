@@ -4097,6 +4097,30 @@ disclosed: 6 open pull requests (#62, #182, #239, #259,
 #286, #530); handoff/review bodies were not read or used,
 and no upstream code was read or copied.
 
+### max-number-of-ess — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/max-number-of-ess
+- Files: `biology/max-number-of-ess/run.py`, `biology/max-number-of-ess/claim.json`,
+  `biology/max-number-of-ess/README.md`, `biology/max-number-of-ess/PR-body.md`
+
+Entry 118 is a biology certified computation, not a Lean
+proof. It certifies `[27, 27]` ESS for an explicit
+symmetric rational 9x9 matrix (three 3x3 blocks): exact
+rational check of all 511 nonempty supports in `run.py`
+gives exactly the 27 one-per-block transversals, score
+27^(1/9) ~ 1.4422. Explicitly non-progress against
+U_9 >= 30 and the growth record 15120^(1/24) ~ 1.4933;
+[27,27] is U(A) for this matrix, not a bound on U_9.
+Checker: interval certified inside claim (unshare
+sandbox), exit 3 because the problem states no
+machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 6 open pull requests (#53, #183, #272, #445,
+#684, #932); handoff/review bodies were not read or used,
+and no upstream code was read or copied.
+
 ## Build and verify
 
 
