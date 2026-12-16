@@ -5657,6 +5657,37 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### bell-polytope-three-binary-settings-four-outcome-facets — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/bell-polytope-three-binary-settings-four-outcome-facets
+- Files: `physics/bell-polytope-three-binary-settings-four-outcome-facets/run.py`,
+  `physics/bell-polytope-three-binary-settings-four-outcome-facets/claim.json`,
+  `physics/bell-polytope-three-binary-settings-four-outcome-facets/README.md`,
+  `physics/bell-polytope-three-binary-settings-four-outcome-facets/PR-body.md`
+
+Entry 170 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`159 <= N <= 50936507213646227557682273214960065107352853347634373824000`
+(`[159, C(512,39)]`) for the number of classes of facets
+(positivity included) of the (3,3,4,2) bipartite Bell
+local polytope: the lower end `159` is cited from the
+brief (Jesus and Zambrini Cruzeiro list 159 classes,
+completeness unproved, none re-enumerated or verified
+here), and the upper end is an own crude counting bound
+(affine dimension exactly `39`, exact rational rank). Checked locally: `run.py` prints
+`{"interval": ["159", "50936507213646227557682273214960065107352853347634373824000"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
