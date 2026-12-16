@@ -5539,6 +5539,35 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### lorenz-attractor-largest-lyapunov-exponent — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/lorenz-attractor-largest-lyapunov-exponent
+- Files: `physics/lorenz-attractor-largest-lyapunov-exponent/run.py`,
+  `physics/lorenz-attractor-largest-lyapunov-exponent/claim.json`,
+  `physics/lorenz-attractor-largest-lyapunov-exponent/README.md`,
+  `physics/lorenz-attractor-largest-lyapunov-exponent/PR-body.md`
+
+Entry 166 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `0 <= lambda_1 <= 34` for
+the largest Lyapunov exponent of the SRB measure of the
+Lorenz attractor at the classical parameters: the lower end
+`0` is as the brief allows, and the upper end is an own
+crude trapping-ellipsoid plus Gershgorin bound proved in
+the evidence README, far weaker than the numerical value
+`0.9056`. Checked locally: `run.py` prints
+`{"interval": ["0", "34"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
