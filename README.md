@@ -4882,6 +4882,39 @@ disclosed: 6 open pull requests (#40, #80, #120, #446, #535, #585)
 may already certify this or stronger; handoff/review bodies
 were not read or used, and no upstream code was read or copied.
 
+### ross-macdonald-waning-immunity-global-stability — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/ross-macdonald-waning-immunity-global-stability
+- Files: `biology/ross-macdonald-waning-immunity-global-stability/RossMacdonaldEquilibrium.lean`,
+  `biology/ross-macdonald-waning-immunity-global-stability/README.md`, `biology/ross-macdonald-waning-immunity-global-stability/PR-body.md`
+
+Entry 143 is a Lean proof of an exact subcase, explicitly
+non-progress against global asymptotic stability of the endemic
+equilibrium for the Ross–Macdonald SIRS–SI model with waning
+immunity r₂ > 0. It proves sorry-free (all parameters positive,
+δ ≥ 0): the disease-free equilibrium
+(Λ_h/μ_h, 0, 0, Λ_v/μ_v, 0); any equilibrium with I_h, I_v > 0 has
+explicit components, with I_h = Λ_h(1 - 1/R₀²)/K,
+R₀² = β_vβ_hΛ_hΛ_v/(μ_hμ_v²(μ_h + δ + r₁)) and
+K = μ_h + δ + r₁μ_h/(r₂ + μ_h) + (μ_h + δ + r₁)μ_hμ_v/(β_vΛ_v) > 0,
+forcing R₀² > 1, so the positive equilibrium is unique; conversely
+R₀² > 1 gives a positive equilibrium, and none exists for
+R₀² ≤ 1. Not claimed: GAS or local stability for any parameters
+(including δ = 0), periodic orbits, ODE flow, or Routh–Hurwitz.
+Verification: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only) for all four theorems.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 7 open pull requests (#38, #79, #214, #220, #251, #553,
+#697) may already certify this or stronger; handoff/review bodies
+were not read or used, and no upstream code was read or copied.
+Disclosure: starting the beat process exposed the full lease in a
+local tool-error message; it was not sent anywhere except the desk
+beat call itself.
+
 ## Build and verify
 
 
