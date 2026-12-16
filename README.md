@@ -4719,6 +4719,38 @@ disclosed: 5 open pull requests (#19, #76, #248, #254, #832)
 may already certify this or stronger; handoff/review bodies
 were not read or used, and no upstream code was read or copied.
 
+### prion-general-incidence-global-stability — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/prion-general-incidence-global-stability
+- Files: `biology/prion-general-incidence-global-stability/PrionEquilibrium.lean`,
+  `biology/prion-general-incidence-global-stability/README.md`, `biology/prion-general-incidence-global-stability/PR-body.md`
+
+Entry 138 is a Lean proof of an exact subcase, explicitly
+non-progress against the prion global-stability problem
+(endemic equilibrium GAS also when p < 1 or delta < mu, or a
+periodic orbit). It proves sorry-free: any equilibrium with
+V, W, Q > 0 (lambda, delta, tau, mu, gamma > 0, omega,
+M_p >= 0, k, p free) has W = 1,
+V = (mu + lambda omega M_p)/(tau + delta omega M_p),
+Q = (R0 - 1)/(tau/delta + omega M_p) with
+R0 = lambda tau/(delta mu), and forces R0 > 1, so the
+positive equilibrium is unique when it exists and none exists
+for R0 <= 1; conversely R0 > 1 gives V, Q > 0 and (V, 1, Q)
+an equilibrium. Not claimed: global or local asymptotic
+stability in any parameter region, any periodic orbit, the
+ODE flow, or anything about the p-dependence of stability
+(equilibrium algebra is k,p-independent since W = 1).
+Verification: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only) for both theorems.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 5 open pull requests (#32, #78, #221, #245, #453)
+may already certify this or stronger; handoff/review bodies
+were not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
