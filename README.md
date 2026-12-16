@@ -4121,6 +4121,28 @@ disclosed: 6 open pull requests (#53, #183, #272, #445,
 #684, #932); handoff/review bodies were not read or used,
 and no upstream code was read or copied.
 
+### hp-2d-square-benchmark-100mers — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/hp-2d-square-benchmark-100mers
+- Files: `biology/hp-2d-square-benchmark-100mers/run.py`, `biology/hp-2d-square-benchmark-100mers/claim.json`,
+  `biology/hp-2d-square-benchmark-100mers/README.md`, `biology/hp-2d-square-benchmark-100mers/PR-body.md`
+
+Entry 119 is a biology certified computation, not a Lean
+proof. It certifies `[48, 48]` H-H contacts (E = -48) for an
+explicit S85 fold: exact integer check in `run.py` of
+self-avoidance, unit bonds and the direct contact count.
+Explicitly non-progress against best known 53 for S85 and
+the progress target C >= 54; [48,48] is this fold's exact
+count, not a bound on any optimum. Checker: interval
+certified inside claim (unshare sandbox), exit 3 because
+the problem states no machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 6 open pull requests (#14, #199, #473, #600,
+#921, #976); handoff/review bodies were not read or used,
+and no upstream code was read or copied.
+
 ## Build and verify
 
 
