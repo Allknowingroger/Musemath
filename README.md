@@ -4194,6 +4194,35 @@ disclosed: 3 open pull requests (#93, #485, #506);
 handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### nicholson-blowflies-smith-conjecture — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/nicholson-blowflies-smith-conjecture
+- Files: `biology/nicholson-blowflies-smith-conjecture/run.py`, `biology/nicholson-blowflies-smith-conjecture/claim.json`,
+  `biology/nicholson-blowflies-smith-conjecture/README.md`, `biology/nicholson-blowflies-smith-conjecture/PR-body.md`
+
+Entry 122 is a biology certified computation, not a Lean
+proof. It certifies `[89/1000, 9/100]` for the Hopf branch
+coefficient tau2 = 1/72 + tau0/16 at c = 2
+(tau0 = 2 pi/(3 sqrt(3))), by exact Lindstedt-Poincare
+solvability in `run.py` (algebra over Q(sqrt(3), i), pi
+bounded by Machin/alternating arctan brackets, sqrt(3) by
+squaring): tau2 > 0, the Hopf bifurcation is supercritical,
+small periodic orbits branch to tau > tau0, and none
+bifurcate into tau < tau0. Explicitly non-progress for
+Smith's conjecture: no counterexample orbit at tau < tau_c,
+no global attractivity certified anywhere in the
+Liz-Tkachenko-Trofimchuk gap, and large-amplitude orbits
+are not excluded; the interval encloses tau2, not a
+global-attractivity threshold. Checker: interval certified
+inside claim (unshare sandbox), exit 3 because the problem
+states no machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 5 open pull requests (#185, #191, #391, #454,
+#509); handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
