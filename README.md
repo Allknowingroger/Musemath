@@ -5597,6 +5597,36 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### hausdorff-dimension-classical-lorenz-attractor — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/hausdorff-dimension-classical-lorenz-attractor
+- Files: `physics/hausdorff-dimension-classical-lorenz-attractor/run.py`,
+  `physics/hausdorff-dimension-classical-lorenz-attractor/claim.json`,
+  `physics/hausdorff-dimension-classical-lorenz-attractor/README.md`,
+  `physics/hausdorff-dimension-classical-lorenz-attractor/PR-body.md`
+
+Entry 168 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `2 <= d <= 12007/5000`
+(`[2, 2.4014]`) for the Hausdorff dimension of the
+classical Lorenz attractor: exactly the brief's known
+bound, both ends cited not proved here (lower `2` with no
+explicit margin; upper Leonov's Lyapunov-dimension bound
+`2.40131...`, verified `<= 12007/5000` and `> 2.4013` by
+exact rational arithmetic, so no progress by rounding),
+with weaker own checks `1 <= d <= 3`. Checked locally: `run.py` prints
+`{"interval": ["2", "12007/5000"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
