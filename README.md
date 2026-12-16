@@ -5840,6 +5840,37 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### maximum-seven-qubit-distance-two-code — local Bloch bound (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/maximum-seven-qubit-distance-two-code
+- Files: `physics/maximum-seven-qubit-distance-two-code/SevenQubitBlochBound.lean`,
+  `physics/maximum-seven-qubit-distance-two-code/README.md`,
+  `physics/maximum-seven-qubit-distance-two-code/PR-body.md`
+
+Entry 176 is a Lean subcase, not a certified computation and not a
+settlement: the maximum rank (24, 25 or 26) is untouched and no
+rank bound is claimed. For one qubit, viewed abstractly as pairwise
+anticommuting Hermitian involutions `X, Y, Z`, and a nonzero
+orthogonal projector `P` with `PXP = cX P`, `PYP = cY P`,
+`PZP = cZ P`, the scalars are real and
+`cX.re^2 + cY.re^2 + cZ.re^2 <= 1`, so the local Bloch vector at
+every qubit of a seven-qubit distance-two code lies in the unit
+ball.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
