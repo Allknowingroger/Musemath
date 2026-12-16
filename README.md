@@ -6018,6 +6018,36 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### two-qutrit-absolutely-ppt-absolutely-separable — maximally mixed case (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/two-qutrit-absolutely-ppt-absolutely-separable
+- Files: `physics/two-qutrit-absolutely-ppt-absolutely-separable/MaximallyMixedQutrit.lean`,
+  `physics/two-qutrit-absolutely-ppt-absolutely-separable/README.md`,
+  `physics/two-qutrit-absolutely-ppt-absolutely-separable/PR-body.md`
+
+Entry 182 is a Lean subcase, not a certified computation and not a
+settlement: the general absolutely-PPT versus absolutely-separable
+question is untouched. The maximally mixed state `rho = (1/9) I`
+is positive semidefinite, Hermitian, trace one, invariant under
+unitary conjugation, fixed by partial transpose (so every unitary
+conjugate is PPT), and the uniform average of the nine
+computational product-basis projectors (so every unitary conjugate
+has that separable form).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
