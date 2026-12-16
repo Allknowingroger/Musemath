@@ -5420,6 +5420,35 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### regular-tetrahedra-packing-density-upper-bound — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/regular-tetrahedra-packing-density-upper-bound
+- Files: `physics/regular-tetrahedra-packing-density-upper-bound/run.py`,
+  `physics/regular-tetrahedra-packing-density-upper-bound/claim.json`,
+  `physics/regular-tetrahedra-packing-density-upper-bound/README.md`,
+  `physics/regular-tetrahedra-packing-density-upper-bound/PR-body.md`
+
+Entry 162 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `4000/4671 <= phi_T <= 1`
+for the supremum of upper densities of packings of R^3 by
+congruent regular tetrahedra: the lower end is the brief's
+explicitly allowed cited end (Chen, Engel and Glotzer
+2010), cited not proved here, the upper end `1` is trivial
+from disjoint interiors, and a weaker own enclosure
+`[1/3, 1]` is proved in the evidence README. Checked locally: `run.py` prints
+`{"interval": ["4000/4671", "1"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 1 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
