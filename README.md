@@ -5989,6 +5989,35 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### exact-two-copy-quantum-cloning-game — Bell projector bounds (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/exact-two-copy-quantum-cloning-game
+- Files: `physics/exact-two-copy-quantum-cloning-game/BellProjector.lean`,
+  `physics/exact-two-copy-quantum-cloning-game/README.md`,
+  `physics/exact-two-copy-quantum-cloning-game/PR-body.md`
+
+Entry 181 is a Lean subcase, not a certified computation and not a
+settlement: the exact supremum of the four-challenge average pass
+probability is untouched and no supremum value is proved. The Bell
+projector is positive semidefinite, Hermitian, idempotent and of
+trace one; its expectation in any positive semidefinite trace-one
+density matrix lies in `[0,1]`, hence an average of four such pass
+probabilities lies in `[0,1]`.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
