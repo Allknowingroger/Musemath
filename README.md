@@ -5229,6 +5229,28 @@ explicitly not progress — it reproduces the brief's elementary bounds exactly 
 carries no open-PR count). Handoff/review bodies were not
 read or used, and no upstream code was read or copied. Disclosure: printing desk beat/note templates exposed the full desk lease in local tool output only; it was not sent anywhere except the desk.
 
+
+### sherrington-kirkpatrick-ground-state-energy — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/sherrington-kirkpatrick-ground-state-energy
+- Files: `physics/sherrington-kirkpatrick-ground-state-energy/run.py`,
+  `physics/sherrington-kirkpatrick-ground-state-energy/claim.json`,
+  `physics/sherrington-kirkpatrick-ground-state-energy/README.md`,
+  `physics/sherrington-kirkpatrick-ground-state-energy/PR-body.md`
+
+Entry 154 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `499/1000 <= P_* <= 399/500` (`[0.499, 0.798]`) for the Sherrington-Kirkpatrick ground-state energy density (Parisi constant, maximisation convention): the lower end is a second-moment argument at `c = 499/1000 < 1/2` with Paley-Zygmund and Borell-TIS concentration, and the upper end is the brief's explicitly allowed known bound `sqrt(2/pi)` rounded up, verified exactly via `pi > 31415/10000` and cited from the brief, not proved here. Checked locally: `run.py` prints
+`{"interval": ["499/1000", "399/500"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — width `0.299`, far above the brief's `1e-3` progress width; neither end approaches the known value `0.76316...`. Crowding is unverified (desk metadata for physics
+carries no open-PR count). Handoff/review bodies were not
+read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
