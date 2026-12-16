@@ -4751,6 +4751,35 @@ disclosed: 5 open pull requests (#32, #78, #221, #245, #453)
 may already certify this or stronger; handoff/review bodies
 were not read or used, and no upstream code was read or copied.
 
+### household-herd-immunity-hd-exceeds-hc — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/household-herd-immunity-hd-exceeds-hc
+- Files: `biology/household-herd-immunity-hd-exceeds-hc/HouseholdMu4.lean`,
+  `biology/household-herd-immunity-hd-exceeds-hc/README.md`, `biology/household-herd-immunity-hd-exceeds-hc/PR-body.md`
+
+Entry 139 is a Lean proof of an exact subcase, explicitly
+non-progress against Conjecture 4.12 (hD > hC for every
+n >= 4; first target n = 4, T_I ~ Exp(1)). It proves
+sorry-free, for phi = 1/(1+theta) and L = lambda_L > 0, from
+the brief's beta equations: beta1 = 1, beta2 = 2L/(1+L),
+beta3 = 3L^2(2L+3)/((1+L)^2(2L+1)); exact rational mu2, mu3
+and mu4 = (48L^6+196L^5+310L^4+217L^3+73L^2+13L+1)/
+((1+L)^3(2L+1)^2(3L+1)); 1 < mu4(L) < 4 for L > 0; and
+lambda_G < R_* = mu4(L) lambda_G < 4 lambda_G (E[T_I] = 1).
+Not claimed: hD > hC for n = 4 or any n, any definition or
+comparison of hC and hD, the transcendental final-size
+equation, or constant/general infectious periods.
+Verification: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only) for all four theorems.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 4 open pull requests (#67, #89, #187, #554) may
+already certify this or stronger; handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
