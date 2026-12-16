@@ -4250,6 +4250,38 @@ disclosed: 6 open pull requests (#126, #186, #325, #355,
 #432, #508); handoff/review bodies were not read or used,
 and no upstream code was read or copied.
 
+### chvatal-sankoff-dna-alphabet — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/chvatal-sankoff-dna-alphabet
+- Files: `biology/chvatal-sankoff-dna-alphabet/run.py`, `biology/chvatal-sankoff-dna-alphabet/claim.json`,
+  `biology/chvatal-sankoff-dna-alphabet/README.md`, `biology/chvatal-sankoff-dna-alphabet/PR-body.md`
+
+Entry 124 is a biology certified computation, not a Lean
+proof. It certifies `[589413364681/1099511627776, 773/1000]`
+(approx [0.5360683323, 0.773]) for the Chvatal-Sankoff
+constant gamma_4 = lim E[LCS(X_n,Y_n)]/n over a uniform
+4-letter alphabet: the lower end is E[L_11]/11 by
+superadditivity, with E[L_11] computed exactly by
+profile-state DP over alphabet-permutation representatives
+of X (transition asserted against direct LCS DP, machinery
+cross-checked at n = 4 against brute force over all 4^8
+pairs); the upper end is the first-moment bound, with
+H_2(773/1000) < 773/1000 verified as an exact integer
+inequality. Explicitly non-progress: the brief records
+claimed bounds 0.625620068 <= gamma_4 <= 0.678862, and this
+enclosure improves neither end. Checker: interval certified
+inside claim (unshare sandbox), exit 1 because the
+machine-readable progress target (lo > 0.625620068 or
+hi < 0.678861544257) is not met — the disclosed
+non-progress, not a failure of the interval certification.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 6 open pull requests (#234, #401, #412, #431,
+#573, #1083) may already certify far stronger bounds;
+handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
