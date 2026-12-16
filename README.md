@@ -4025,6 +4025,30 @@ disclosed: 5 open pull requests (#99, #109, #425, #438,
 #617); handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### competitive-lv3-limit-cycles — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/competitive-lv3-limit-cycles
+- Files: `biology/competitive-lv3-limit-cycles/run.py`, `biology/competitive-lv3-limit-cycles/claim.json`,
+  `biology/competitive-lv3-limit-cycles/README.md`, `biology/competitive-lv3-limit-cycles/PR-body.md`
+
+Entry 115 is a biology certified computation, not a Lean
+proof. It certifies `[1, 1]` hyperbolic limit cycle for a
+rational positive competitive Lotka-Volterra 3-species
+system: exact Hopf point with first Lyapunov coefficient
+63/925 > 0 and transversal crossing in `run.py`, giving a
+hyperbolic cycle near (1,1,1) for nearby rational positive
+matrices (existence only). Explicitly non-progress against
+the record 9 (unrefereed) / 4 (refereed); [1,1] is the
+certified count, not a maximum. Checker: interval
+certified inside claim (unshare sandbox), exit 3 because
+the problem states no machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 4 open pull requests (#227, #326, #430, #449);
+handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
