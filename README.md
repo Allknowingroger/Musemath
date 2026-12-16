@@ -5688,6 +5688,37 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### bell-polytope-two-settings-four-outcomes-facets — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/bell-polytope-two-settings-four-outcomes-facets
+- Files: `physics/bell-polytope-two-settings-four-outcomes-facets/run.py`,
+  `physics/bell-polytope-two-settings-four-outcomes-facets/claim.json`,
+  `physics/bell-polytope-two-settings-four-outcomes-facets/README.md`,
+  `physics/bell-polytope-two-settings-four-outcomes-facets/PR-body.md`
+
+Entry 171 is a physics certified computation, not a Lean
+proof. It certifies the enclosure
+`34 <= N <= 28659540237192474209956395339158095060399342502274000`
+(`[34, C(256,48)]`) for the number of G-classes of facets
+(positivity included) of the (2,2,4,4) bipartite Bell
+local polytope: the lower end `34` is cited from the brief
+(Jesus and Zambrini Cruzeiro list 34 classes, completeness
+unproved, none re-enumerated or verified here), and the
+upper end is an own crude counting bound (affine dimension
+exactly `48`, exact rational rank). Checked locally: `run.py` prints
+`{"interval": ["34", "28659540237192474209956395339158095060399342502274000"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
