@@ -4816,6 +4816,38 @@ disclosed: 5 open pull requests (#49, #82, #111, #250, #534)
 may already certify this or stronger; handoff/review bodies
 were not read or used, and no upstream code was read or copied.
 
+### smoluchowski-self-similar-uniqueness — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/smoluchowski-self-similar-uniqueness
+- Files: `biology/smoluchowski-self-similar-uniqueness/SmoluchowskiKernel.lean`,
+  `biology/smoluchowski-self-similar-uniqueness/README.md`, `biology/smoluchowski-self-similar-uniqueness/PR-body.md`
+
+Entry 141 is a Lean proof of an exact subcase, explicitly
+non-progress against uniqueness of the mass-conserving
+self-similar profile for K(x,y) = x^α y^β + x^β y^α
+(concrete target K = √(x/y) + √(y/x)). It proves sorry-free:
+the general kernel (real powers) is symmetric, positive for
+x, y > 0, and homogeneous of degree α + β; the target kernel
+is symmetric, equals 2 on the diagonal, is scale-invariant,
+and satisfies 2 ≤ √(x/y) + √(y/x) for x, y > 0 with equality
+iff x = y; and finite weak-form moment identities for a
+symmetric discrete kernel — symmetry collapses the two loss
+terms, mass conservation (φ = id produces 0), and
+particle-number decay (φ = 1 produces -∑∑ κ_ij f_i f_j).
+Not claimed: existence, uniqueness or local uniqueness of
+self-similar profiles for any kernel, the profile integral
+equation, or any continuum moment identity (finite sums only).
+Verification: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only) for all eleven theorems.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 5 open pull requests (#42, #90, #428, #452, #929)
+may already certify this or stronger; handoff/review bodies
+were not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
