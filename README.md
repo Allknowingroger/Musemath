@@ -5339,6 +5339,28 @@ explicitly not progress — neither brief bar is approached (lower end above `2.
 carries no open-PR count). Handoff/review bodies were not
 read or used, and no upstream code was read or copied.
 
+
+### lieb-oxford-inequality-optimal-constant — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/lieb-oxford-inequality-optimal-constant
+- Files: `physics/lieb-oxford-inequality-optimal-constant/run.py`,
+  `physics/lieb-oxford-inequality-optimal-constant/claim.json`,
+  `physics/lieb-oxford-inequality-optimal-constant/README.md`,
+  `physics/lieb-oxford-inequality-optimal-constant/PR-body.md`
+
+Entry 159 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `767/1000 <= C_LO <= 79/50` (`[0.767, 1.58]`) for the optimal constant in the Lieb-Oxford inequality: the lower end is an explicit trial measure (N = 2, product of two uniform distributions on the unit ball, exact indirect energy `-6/5`), and the upper end is the brief's known refereed bound `1.58` (Lewin-Lieb-Seiringer 2022), cited not proved here. Checked locally: `run.py` prints
+`{"interval": ["767/1000", "79/50"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — neither brief bar is approached (lower end above `1.4442` or upper end below `1.5338543774`). Crowding is unverified (desk metadata for physics
+carries no open-PR count). Handoff/review bodies were not
+read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
