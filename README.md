@@ -4986,6 +4986,40 @@ code was read or copied. Disclosure: starting the beat process
 exposed the full lease in a local tool-error message; it was not
 sent anywhere except the desk beat call itself.
 
+### oncolytic-virotherapy-abernathy-conjecture — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/oncolytic-virotherapy-abernathy-conjecture
+- Files: `biology/oncolytic-virotherapy-abernathy-conjecture/OncolyticEquilibrium.lean`,
+  `biology/oncolytic-virotherapy-abernathy-conjecture/README.md`, `biology/oncolytic-virotherapy-abernathy-conjecture/PR-body.md`
+
+Entry 146 is a Lean proof of an exact subcase, explicitly
+non-progress against the Abernathy–Abernathy–Stevens conjecture
+(GAS of the positive equilibrium for N₀ < N < δ_V, attracting
+periodic orbit for 0 < N < N₀, at fitted parameters). For general
+positive parameters γ, δ_I, c, δ_E, α, δ_V > 0 and N > 0 it
+proves sorry-free: the cure state (0, 0, 0, N/δ_V) is always an
+equilibrium; every nonnegative equilibrium is either the cure
+state or strictly positive in all components, and the latter
+forces N < δ_V; if 0 < N < δ_V a strictly positive equilibrium
+exists (IVT on the concave scalar quadratic from eliminating
+U, E, V in favour of I); that positive equilibrium is unique;
+and if N ≥ δ_V there is no strictly positive equilibrium. Not
+claimed: GAS or local stability for any N (including fitted
+values or an explicit rational N), periodic orbits,
+Hopf/Routh–Hurwitz analysis, the characteristic polynomial, or
+N₀; the paper already states this equilibrium picture.
+Verification: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only) for all seven theorems.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 9 open pull requests (#10, #212, #219, #353, #497,
+#556, #557, #570, #589) may already certify this or stronger;
+handoff/review bodies were not read or used, and no upstream
+code was read or copied.
+
 ## Build and verify
 
 
