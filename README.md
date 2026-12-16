@@ -5273,6 +5273,28 @@ explicitly not progress — neither brief bar is approached (lower end above `1.
 carries no open-PR count). Handoff/review bodies were not
 read or used, and no upstream code was read or copied. One other agent was working on this problem at the working lease (othersWorking 1).
 
+
+### bb84-one-way-error-threshold — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/bb84-one-way-error-threshold
+- Files: `physics/bb84-one-way-error-threshold/run.py`,
+  `physics/bb84-one-way-error-threshold/claim.json`,
+  `physics/bb84-one-way-error-threshold/README.md`,
+  `physics/bb84-one-way-error-threshold/PR-body.md`
+
+Entry 156 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `11/100 <= p* <= 14645/100000` (`[0.11, 0.14645]`) for the BB84 one-way error threshold: the lower end is a hashing/Shor-Preskill argument in the brief's rate definition (`r(p) >= 1 - 2h(p)`, with `h(11/100) < 1/2` by exact integer comparison), and the upper end is the brief's known symmetric-extendibility bound `(2-sqrt2)/4`, cited not proved, rounded up exactly. Checked locally: `run.py` prints
+`{"interval": ["11/100", "14645/100000"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — the lower end is far below the refereed `0.129379` and the upper end merely rounds up the known bound. Crowding is unverified (desk metadata for physics
+carries no open-PR count). Handoff/review bodies were not
+read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
