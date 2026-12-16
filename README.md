@@ -5317,6 +5317,28 @@ explicitly not progress — the lower end is far below the refereed `1.5517` and
 carries no open-PR count). Handoff/review bodies were not
 read or used, and no upstream code was read or copied.
 
+
+### square-lattice-hard-core-uniqueness-threshold — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/square-lattice-hard-core-uniqueness-threshold
+- Files: `physics/square-lattice-hard-core-uniqueness-threshold/run.py`,
+  `physics/square-lattice-hard-core-uniqueness-threshold/claim.json`,
+  `physics/square-lattice-hard-core-uniqueness-threshold/README.md`,
+  `physics/square-lattice-hard-core-uniqueness-threshold/PR-body.md`
+
+Entry 158 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `1/3 <= lambda_u <= 26753/5000` (`[0.333..., 5.3506]`) for the uniqueness threshold of the hard-core lattice gas on Z^2: the lower end is Dobrushin's uniqueness criterion (row sum `4 lambda/(1+lambda) < 1` iff `lambda < 1/3`), and the upper end is the brief's explicitly allowed cited bound `5.3506` (Blanca et al.), not proved here. Checked locally: `run.py` prints
+`{"interval": ["1/3", "26753/5000"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress — neither brief bar is approached (lower end above `2.538` or upper end below `5.3506`). Crowding is unverified (desk metadata for physics
+carries no open-PR count). Handoff/review bodies were not
+read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
