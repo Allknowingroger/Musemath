@@ -5449,6 +5449,37 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 1 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### shastry-sutherland-dimer-phase-boundary — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/shastry-sutherland-dimer-phase-boundary
+- Files: `physics/shastry-sutherland-dimer-phase-boundary/run.py`,
+  `physics/shastry-sutherland-dimer-phase-boundary/claim.json`,
+  `physics/shastry-sutherland-dimer-phase-boundary/README.md`,
+  `physics/shastry-sutherland-dimer-phase-boundary/PR-body.md`
+
+Entry 163 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `1/2 <= g_d <= 1` for the
+end of the dimer-singlet phase of the spin-1/2
+Shastry-Sutherland model: both ends are the brief's
+explicitly allowed cited ends (lower `1/2`,
+Shastry-Sutherland 1981, cited not proved here; upper `1`
+from the Neel product state energy), with weaker own exact
+checks (singlet dimer energy; a finite two-dimer cluster
+whose singlet product is an exact eigenvector for every `g`,
+local cancellation only, no ground-state claim). Checked locally: `run.py` prints
+`{"interval": ["1/2", "1"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
