@@ -4623,6 +4623,39 @@ disclosed: 10 open pull requests (#22, #29, #127, #178,
 this or tighter enclosures; handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+### eden-fpp-time-constant-z2 — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/eden-fpp-time-constant-z2
+- Files: `biology/eden-fpp-time-constant-z2/run.py`, `biology/eden-fpp-time-constant-z2/claim.json`,
+  `biology/eden-fpp-time-constant-z2/README.md`, `biology/eden-fpp-time-constant-z2/PR-body.md`
+
+Entry 135 is a biology certified computation, not a Lean
+proof. It certifies `[3/10, 637/1000]` enclosing the
+exponential-FPP time constant mu on Z^2, explicitly
+non-progress: the upper bound 0.637 does not beat the
+record 0.503, and the lower endpoint 3/10 is the brief's
+cited record (Alm & Parviainen 2002), not reproved. The
+upper bound uses a width-1 strip (rows -1,0,1), block
+length 7; block concatenation gives mu <= E[T_block]/7,
+and E[T_block] <= 4.457940 is certified by an exact
+integer Bellman supersolution over all 180,999 reachable
+infected sets of the 24-vertex rectangle (float DP only
+proposes the candidate; every inequality is re-verified
+in exact integer arithmetic, worst slack 4 in units of
+1e-6). Checker: evidence check OK; run.py re-ran in
+sandbox (11 s) and its interval [3/10, 637/1000] was
+certified inside the claim (exact rational comparison),
+exit 1 because the machine-readable target was not
+established (0.637 does not beat 0.503 and the lower
+endpoint equals the record).
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 10 open pull requests (#195, #203, #208, #241,
+#279, #285, #327, #331, #334, #345) may already certify
+far stronger bounds; handoff/review bodies were not read
+or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
