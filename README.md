@@ -4372,6 +4372,39 @@ already certify this or stronger; handoff/review bodies
 were not read or used, and no upstream code was read
 or copied.
 
+### perfect-phylogeny-local-obstructions-four-states — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/perfect-phylogeny-local-obstructions-four-states
+- Files: `biology/perfect-phylogeny-local-obstructions-four-states/run.py`, `biology/perfect-phylogeny-local-obstructions-four-states/claim.json`,
+  `biology/perfect-phylogeny-local-obstructions-four-states/README.md`, `biology/perfect-phylogeny-local-obstructions-four-states/PR-body.md`
+
+Entry 128 is a biology certified computation, not a Lean
+proof. It certifies `[5, 5]`, explicitly non-progress: an
+explicit minimally incompatible set of 5 four-state
+characters on 5 taxa (11222 / 21133 / 32114 / 43311 /
+14441). The state-1 classes form an induced C5 in the
+partition-intersection graph (consecutive classes meet,
+non-consecutive are disjoint), so the five characters are
+incompatible by the Buneman/Steel chordal characterization;
+for each character omitted, an explicit perfect phylogeny
+for the remaining four is embedded in run.py and verified
+exactly (tree, taxa present, every state class connected),
+so every proper subset is compatible by heredity. Hence
+k = 5 is attained and f(4) >= 5 if it exists, equalling the
+brief's known lower bound / current best; progress needs
+k >= 6, which a bounded search did not find. Checker:
+evidence check OK; run.py re-ran in sandbox and its
+interval [5, 5] was certified inside the claim (exact
+rational comparison), exit 3 because the problem states no
+machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 10 open pull requests (#113, #228, #306, #312,
+#317, #336, #364, #539, #551, #631) may already certify
+this or stronger; handoff/review bodies were not read or
+used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
