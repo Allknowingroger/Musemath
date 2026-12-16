@@ -5361,6 +5361,35 @@ explicitly not progress — neither brief bar is approached (lower end above `1.
 carries no open-PR count). Handoff/review bodies were not
 read or used, and no upstream code was read or copied.
 
+
+### planar-xy-model-bkt-temperature — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/planar-xy-model-bkt-temperature
+- Files: `physics/planar-xy-model-bkt-temperature/run.py`,
+  `physics/planar-xy-model-bkt-temperature/claim.json`,
+  `physics/planar-xy-model-bkt-temperature/README.md`,
+  `physics/planar-xy-model-bkt-temperature/PR-body.md`
+
+Entry 160 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `0 <= T_c <= 5673/5000`
+(`[0, 1.1346]`) for the Berezinskii-Kosterlitz-Thouless
+temperature of the square-lattice XY model: both ends are the
+brief's explicitly allowed cited ends (lower `0`,
+Frohlich-Spencer; upper `1.1346`, Aizenman-Simon comparison),
+cited not proved here, with a far weaker own Dobrushin bound
+`T_c <= 8` proved in the evidence README. Checked locally: `run.py` prints
+`{"interval": ["0", "5673/5000"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
