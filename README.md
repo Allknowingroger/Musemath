@@ -4848,6 +4848,40 @@ disclosed: 5 open pull requests (#42, #90, #428, #452, #929)
 may already certify this or stronger; handoff/review bodies
 were not read or used, and no upstream code was read or copied.
 
+### glucose-insulin-sdm-global-stability — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/glucose-insulin-sdm-global-stability
+- Files: `biology/glucose-insulin-sdm-global-stability/GlucoseInsulinEquilibrium.lean`,
+  `biology/glucose-insulin-sdm-global-stability/README.md`, `biology/glucose-insulin-sdm-global-stability/PR-body.md`
+
+Entry 142 is a Lean proof of an exact subcase, explicitly
+non-progress against global asymptotic stability of the positive
+equilibrium of the glucose-insulin single-delay model at the
+fitted parameters of subjects 7 and 27. It proves sorry-free
+(all parameters positive, γ > 0): the Hill function
+f(x) = x^γ/(α^γ + x^γ) satisfies 0 < f x < 1 for x > 0,
+f α = 1/2, 1 - f x = 1/(1 + (x/α)^γ), is strictly increasing
+on positive inputs, and is differentiable at x > 0 with
+f' x = γ f x (1 - f x)/x; there is a unique positive equilibrium
+(G, I) with b = eG + aGI and cI = d f G (existence by IVT),
+with bounds b/(e + ad/c) < G < b/e and I < d/c; and the
+loop-gain identity a G d f' G = γ a c I (1 - f G) at equilibrium,
+so the Palumbo–Panunzi–De Gaetano condition γ a I (1 - f G) ≤ e + aI
+is equivalent to a G d f' G ≤ c (e + aI). Not claimed: GAS or
+local stability for any delay or parameters (including subjects
+7 and 27), characteristic equation or Hopf analysis, periodic
+orbits, or any fitted-parameter numerics.
+Verification: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only) for all eleven theorems.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 6 open pull requests (#40, #80, #120, #446, #535, #585)
+may already certify this or stronger; handoff/review bodies
+were not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
