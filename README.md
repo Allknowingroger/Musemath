@@ -5480,6 +5480,36 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### fewest-vertices-homogeneous-mono-unstable-polyhedron — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/fewest-vertices-homogeneous-mono-unstable-polyhedron
+- Files: `physics/fewest-vertices-homogeneous-mono-unstable-polyhedron/run.py`,
+  `physics/fewest-vertices-homogeneous-mono-unstable-polyhedron/claim.json`,
+  `physics/fewest-vertices-homogeneous-mono-unstable-polyhedron/README.md`,
+  `physics/fewest-vertices-homogeneous-mono-unstable-polyhedron/PR-body.md`
+
+Entry 164 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `7 <= V_U <= 18` for the
+fewest vertices of a homogeneous mono-unstable convex
+polyhedron: both ends are the brief's known bounds, cited
+not proved here (lower `7`, Bozoki, Domokos, Papp and
+Regos 2024; upper `18`, constructed examples), with weaker
+own exact checks (every vertex farthest from the centroid
+is unstable; regular tetrahedron and cube are not
+mono-unstable). Checked locally: `run.py` prints
+`{"interval": ["7", "18"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
