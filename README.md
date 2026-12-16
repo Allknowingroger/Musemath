@@ -4143,6 +4143,30 @@ disclosed: 6 open pull requests (#14, #199, #473, #600,
 #921, #976); handoff/review bodies were not read or used,
 and no upstream code was read or copied.
 
+### semple-steel-threshold-six-states — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/semple-steel-threshold-six-states
+- Files: `biology/semple-steel-threshold-six-states/run.py`, `biology/semple-steel-threshold-six-states/claim.json`,
+  `biology/semple-steel-threshold-six-states/README.md`, `biology/semple-steel-threshold-six-states/PR-body.md`
+
+Entry 120 is a biology certified computation, not a Lean
+proof. It certifies `[4, 4]`: an explicit 19-leaf caterpillar
+is defined by 4 six-state characters, optimal for that tree
+since 4 = ceil((19-3)/5), verified exactly in `run.py` by
+split enumeration (exactly its 16 internal splits are
+allowed). Explicitly non-progress: one tree shape at n = 19
+does not verify every shape, raise the verified range, or
+determine n_6; [4,4] is this tree's minimum defining-set
+size, not the brief quantity N. Checker: interval certified
+inside claim (unshare sandbox), exit 3 because the problem
+states no machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 5 open pull requests (#50, #117, #486, #525,
+#633); handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
