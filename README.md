@@ -5749,6 +5749,35 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### fewest-faces-homogeneous-monostable-polyhedron — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/fewest-faces-homogeneous-monostable-polyhedron
+- Files: `physics/fewest-faces-homogeneous-monostable-polyhedron/run.py`,
+  `physics/fewest-faces-homogeneous-monostable-polyhedron/claim.json`,
+  `physics/fewest-faces-homogeneous-monostable-polyhedron/README.md`,
+  `physics/fewest-faces-homogeneous-monostable-polyhedron/PR-body.md`
+
+Entry 173 is a physics certified computation, not a Lean
+proof. It certifies the enclosure `5 <= F_min <= 14` for
+the least faces of a nondegenerate homogeneous monostable
+convex polyhedron: exactly the brief's known bound, both
+ends cited not proved here (lower `5`, Conway-Guy; upper
+`14`, Reshetov's example), with weaker own exact checks
+(regular tetrahedron has 4 stable faces, cube 6, neither
+monostable). Checked locally: `run.py` prints
+`{"interval": ["5", "14"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 1 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
