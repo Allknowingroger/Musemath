@@ -4689,6 +4689,36 @@ disclosed: 10 open pull requests (#196, #197, #215, #236,
 far stronger bounds; handoff/review bodies were not read
 or used, and no upstream code was read or copied.
 
+### nimfa-sis-decay-complete-graph-bound — Lean exact subcase (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/nimfa-sis-decay-complete-graph-bound
+- Files: `biology/nimfa-sis-decay-complete-graph-bound/NimfaRegular.lean`,
+  `biology/nimfa-sis-decay-complete-graph-bound/README.md`, `biology/nimfa-sis-decay-complete-graph-bound/PR-body.md`
+
+Entry 137 is a Lean proof of an exact subcase, explicitly
+non-progress against the general NIMFA SIS decay conjecture
+(y(t) <= 1/(1+t) at threshold tau = 1/lambda_1(A) for all
+graphs, equality on K_N). It proves sorry-free: for any
+adjacency matrix with all row sums d and rate tau with
+tau * d = 1, the uniform vector v_i(t) = 1/(1+t) satisfies
+the NIMFA ODE exactly with v_i(0) = 1; its average is
+exactly 1/(1+t), so the conjectured bound is attained with
+equality on regular graphs (in particular K_N); and a scalar
+comparison lemma (y > 0, y(0) = 1, y'(s) <= -(y s)^2 on
+[0,t] implies y(t) <= 1/(1+t)). Not claimed: the general
+conjecture, lambda_1(A) = d (hypothesis stated as tau*d = 1),
+ODE uniqueness, or the pointwise differential inequality for
+general graphs. Verification: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no sorry/admit/native_decide,
+`#print axioms` = [propext, Classical.choice, Quot.sound]
+(standard only) for all three theorems.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 5 open pull requests (#19, #76, #248, #254, #832)
+may already certify this or stronger; handoff/review bodies
+were not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
