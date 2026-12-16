@@ -4167,6 +4167,33 @@ disclosed: 5 open pull requests (#50, #117, #486, #525,
 #633); handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### mackey-glass-decreasing-local-implies-global — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/mackey-glass-decreasing-local-implies-global
+- Files: `biology/mackey-glass-decreasing-local-implies-global/run.py`, `biology/mackey-glass-decreasing-local-implies-global/claim.json`,
+  `biology/mackey-glass-decreasing-local-implies-global/README.md`, `biology/mackey-glass-decreasing-local-implies-global/PR-body.md`
+
+Entry 121 is a biology certified computation, not a Lean
+proof. It certifies `[112/25, 9/2]` for the Hopf branch
+coefficient tau2 at tau0 = arccos(-1/10)/sqrt(99), by exact
+Lindstedt-Poincare solvability in `run.py` (algebra over
+Q(sqrt(99), i), rational bounds on tau0): 4.487 < tau2 <
+4.493, so tau2 > 0, the Hopf bifurcation is supercritical,
+and no subcritical small periodic branch exists just below
+tau0. Explicitly non-progress: this proves global
+attractivity for no tau, does not beat the published
+tau1 ~ 0.158294, and does not exclude large-amplitude
+orbits in [tau1, tau0); the interval encloses tau2, not a
+global-attractivity threshold. Checker: interval certified
+inside claim (unshare sandbox), exit 3 because the problem
+states no machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 3 open pull requests (#93, #485, #506);
+handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
