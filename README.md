@@ -3950,6 +3950,36 @@ desk listed 6 open pull requests (#51, #168, #246, #601,
 stronger bound. Handoff/review bodies were not read or
 used, and no upstream code was read or copied.
 
+### tanglegram-maximum-crossing-number — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/tanglegram-maximum-crossing-number
+- Files: `biology/tanglegram-maximum-crossing-number/run.py`,
+  `biology/tanglegram-maximum-crossing-number/claim.json`,
+  `biology/tanglegram-maximum-crossing-number/README.md`,
+  `biology/tanglegram-maximum-crossing-number/PR-body.md`
+
+Entry 112 is a biology certified computation, not a Lean
+proof. It certifies `[47, 47]` for crt(T) of an explicit
+size-16 tanglegram (both trees balanced; R leaf sequence
+0,14,4,8,6,10,2,12,9,1,5,13,3,11,15,7), computed exactly
+in `run.py` over all 2^15 layouts, hence gamma(16) >= 47
+versus the brief's published construction 44; exact
+gamma(16) remains open. Checked locally with the biology
+repository's own tools (unshare sandbox): `OK: ready for
+its check`, and `certified: the run's interval [47, 47]
+lies inside the claimed [47, 47] (exact rational
+comparison)`, exit 3 because the problem states no
+machine-readable target; the interval itself is certified.
+
+Status: posted here at the owner's direction, not
+submitted upstream; no fork or upstream pull request has
+been opened for it. Honest caveat: progress against the
+brief's baseline only, duplicate-disclosed — 10 open pull
+requests (#16, #48, #59, #115, #128, #135, #154, #184,
+#211, #256), and open work may already certify crt >= 47
+or stronger. Handoff/review bodies were not read or used,
+and no upstream code was read or copied.
+
 ## Build and verify
 
 
