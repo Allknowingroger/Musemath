@@ -4223,6 +4223,33 @@ disclosed: 5 open pull requests (#185, #191, #391, #454,
 #509); handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### wilhelm-heinrich-oscillator-unique-limit-cycle — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/wilhelm-heinrich-oscillator-unique-limit-cycle
+- Files: `biology/wilhelm-heinrich-oscillator-unique-limit-cycle/run.py`, `biology/wilhelm-heinrich-oscillator-unique-limit-cycle/claim.json`,
+  `biology/wilhelm-heinrich-oscillator-unique-limit-cycle/README.md`, `biology/wilhelm-heinrich-oscillator-unique-limit-cycle/PR-body.md`
+
+Entry 123 is a biology certified computation, not a Lean
+proof. It certifies `[-1/80, -1/80]` for the Hopf first
+Lyapunov coefficient l1 at kappa=(3,1,1,1,1), by exact
+Gaussian-rational multilinear-form computation in `run.py`
+under the stated normalisation q=(1,-i/2,(1-i)/2), Jq=iq,
+<p,q>=1, with transversality Re dlambda/da = 1/10 > 0:
+l1 < 0, so the Hopf bifurcation is supercritical, consistent
+with the brief. Explicitly non-progress: the brief already
+records supercritical Hopf and stable-cycle existence;
+uniqueness and the maximum number of periodic orbits remain
+open and untouched, and the interval encloses l1 only, not
+that maximum. Checker: interval certified inside claim
+(unshare sandbox), exit 3 because the problem states no
+machine-readable target.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Duplicate-
+disclosed: 6 open pull requests (#126, #186, #325, #355,
+#432, #508); handoff/review bodies were not read or used,
+and no upstream code was read or copied.
+
 ## Build and verify
 
 
