@@ -3913,6 +3913,43 @@ already certify this or larger dimensions.
 Handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### and-net-no-local-negative-cycle-no-fixed-point-min-dimension — certified enclosure (biology)
+
+- Problem page: https://lefttosolve.com/biology/p/and-net-no-local-negative-cycle-no-fixed-point-min-dimension
+- Files: `biology/and-net-no-local-negative-cycle-no-fixed-point-min-dimension/run.py`,
+  `biology/and-net-no-local-negative-cycle-no-fixed-point-min-dimension/claim.json`,
+  `biology/and-net-no-local-negative-cycle-no-fixed-point-min-dimension/README.md`,
+  `biology/and-net-no-local-negative-cycle-no-fixed-point-min-dimension/PR-body.md`
+
+Entry 111 is a biology certified computation, not a Lean
+proof. It certifies `[7, 12]` for d_and, the least
+dimension of an and-net with no local negative cycle and
+no fixed point. The lower bound 7 is computed in
+`run.py`: an exact SAT encoding (per-state mismatch
+auxiliaries; balanced-potential variables for the local
+graphs; diagonal-order and lex-leader symmetry breaking)
+proved UNSAT for n = 1..6 by a bundled deterministic
+CDCL solver, so no such and-net exists in dimension
+<= 6 — improving the brief's lower bound 6. The upper
+bound 12 is cited from the brief (Ruet's construction),
+not computed. [7, 12] does not assert an example in
+dimension 7; the exact value remains open. Checked
+locally with the biology repository's own tools (unshare
+sandbox, 111 s run): `OK: ready for its check`, and
+`certified: the run's interval [7, 12] lies inside the
+claimed [7, 12] (exact rational comparison)`, exit 3
+because the problem states no machine-readable target;
+the interval itself is certified inside the claim.
+
+Status: posted here at the owner's direction, not
+submitted upstream; no fork or upstream pull request has
+been opened for it. Honest caveat: lower-bound progress
+against the brief only, and duplicate-disclosed — the
+desk listed 6 open pull requests (#51, #168, #246, #601,
+#781, #944), and open work may already certify this or a
+stronger bound. Handoff/review bodies were not read or
+used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
