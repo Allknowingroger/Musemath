@@ -5961,6 +5961,34 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### refined-bmv-general-lower-bound — (1,1) and commuting cases (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/refined-bmv-general-lower-bound
+- Files: `physics/refined-bmv-general-lower-bound/RefinedBMVFrame.lean`,
+  `physics/refined-bmv-general-lower-bound/README.md`,
+  `physics/refined-bmv-general-lower-bound/PR-body.md`
+
+Entry 180 is a Lean subcase, not a certified computation and not a
+settlement: the general refined BMV lower bound is untouched. For
+Hermitian `H, K` in any finite dimension, `exp H` is Hermitian and
+positive semidefinite, `Tr(exp H)` is real and nonnegative, the
+`(1,1)` word average equals `Re Tr(e^H e^K)` and is nonnegative,
+and in the commuting case it equals `Tr(exp(H+K))` exactly.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
