@@ -6636,6 +6636,41 @@ carries no open-PR count; othersWorking 0 at lease).
 Handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### oeis-a235334.R1.H1 — disproof of stated step (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a235334.R1.H1
+- Files: `math/oeis-a235334.R1.H1/A235334Disproof.lean`,
+  `math/oeis-a235334.R1.H1/README.md`,
+  `math/oeis-a235334.R1.H1/PR-body.md`
+
+Entry 202 is a **disproof of the stated step, not a proof of H1**.
+Stated H1: for `1 <= u`, if every positive factor pair `a * b =
+(2u^2-1)(2u^2+1)` has `IsSquare (a+b)`, then `(2u^2-1).Prime`.
+This is false at `u = 1`: `(2-1)(2+1) = 3`, the factor pairs
+`(1,3)`, `(3,1)` have sum `4 = 2^2`, so the hypothesis holds, but
+the conclusion is `(1).Prime`.  Presumably `u > 1` was intended.
+The file proves the negation of the exact stated H1, that the two
+obvious factor pairs always have square sum for `u >= 1`, and the
+corrected implication for `2 <= u <= 200` by a 199-entry certificate
+table (own trial-division primality, odd primes 3..283 proved
+correct for `n <= 79999`, or an explicit factor pair whose sum lies
+strictly between consecutive squares; kernel `decide`).
+Definitions `IsSquare` / `Nat.Prime` are standard, with no custom
+definitions besides H1 itself.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for both
+`not_H1` and `corrected_range`.  One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork exists, so no upstream pull request was
+attempted. Crowding is unverified (desk metadata for math
+carries no open-PR count; othersWorking 0 at lease).
+Handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
