@@ -6563,6 +6563,45 @@ carries no open-PR count; othersWorking 0 at lease).
 Handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### oeis-a250201.R1.H1 — full proof (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a250201.R1.H1
+- Files: `math/oeis-a250201.R1.H1/A250201H1.lean`,
+  `math/oeis-a250201.R1.H1/README.md`,
+  `math/oeis-a250201.R1.H1/PR-body.md`
+
+Entry 200 proves H1 in full (genuine progress, not a subcase):
+for every `2 <= n <= 100` there exists `b >= 2` with
+`Phi_n(b, b-1)` prime, where `Phi_n` is the homogeneous cyclotomic
+value from the problem title.  An explicit certificate table
+(`n = 2..100`, 99 entries `(n, b, p, nodes)`) is checked by kernel
+`decide` in chunks: `p = Phi_n(b, b-1)` by own iterative definition
+via `x^k - y^k = prod_{d | k} Phi_d(x, y)`, and `p` prime by a
+Pratt/Lucas certificate (nodes in increasing order, factorisation
+of `q - 1` into earlier certified primes, Lucas witness checked by
+own binary modular exponentiation; soundness via Mathlib
+`lucas_primality`), with coverage
+`table.map Prod.fst = range' 2 99` by `decide`.
+Definition disclosure: the upstream definition of
+`homCyclotomic` was not read (statement/title lines only); the
+file defines it in the standard mathematical way matching the
+problem title `Phi_n(b, b-1)`.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for `h1`
+(`table_check`: `[propext, Quot.sound]`).  One Lean file, no
+claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork exists, so no upstream pull request was
+attempted despite this being a verified full proof (see
+disclosure). Crowding is unverified (desk metadata for math
+carries no open-PR count; othersWorking 0 at lease).
+Handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
