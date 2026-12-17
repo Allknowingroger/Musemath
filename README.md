@@ -6286,6 +6286,36 @@ unverified (desk metadata for math carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### oeis-a124648.R1.H1 — subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a124648.R1.H1
+- Files: `math/oeis-a124648.R1.H1/A124648Subcases.lean`,
+  `math/oeis-a124648.R1.H1/README.md`,
+  `math/oeis-a124648.R1.H1/PR-body.md`
+
+Entry 191 is a Lean subcase, not a settlement: existence of a
+threshold `K` with `2*(bases k).card < 2^k` for all `k >= K`, where
+`bases k = {n in [100^k, 100^(k+1)) : n^i zeroless, i=1..6}`, is
+untouched. It proves exact cards `(bases 0).card = 10` and
+`(bases 1).card = 16` by kernel `decide`, three explicit elements
+of `bases 2` (15314, 15483, 33736) via a membership criterion, that
+the inequality fails for `k = 0, 1, 2`, and hence any such threshold
+satisfies `K >= 3`.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for math carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
