@@ -6433,6 +6433,37 @@ unverified (desk metadata for math carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### Erdos677.erdos_677.R1.H4 — subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/Erdos677.erdos_677.R1.H4
+- Files: `math/Erdos677.erdos_677.R1.H4/Erdos677Subcases.lean`,
+  `math/Erdos677.erdos_677.R1.H4/README.md`,
+  `math/Erdos677.erdos_677.R1.H4/PR-body.md`
+
+Entry 196 is a Lean subcase, not a settlement: the general H4
+statement on `Finset.lcmInterval` is untouched. Using the
+own-definition `L n k = lcm {n, ..., n+k-1}` (convention disclosed;
+may differ by a shift from upstream `Finset.lcmInterval`), it
+proves divisibility properties, `L n k` divides `(n+k-1)!`, a
+distinctness criterion when the later interval contains a prime
+above the earlier interval, an H4-shaped consequence, and exact
+values `L 1 5 = 60`, `L 6 5 = 2520`, `L 11 5 = 60060`, pairwise
+distinct.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for math carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
