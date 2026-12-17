@@ -6256,6 +6256,36 @@ unverified (desk metadata for math carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### oeis-a079321.R1.H1 — subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a079321.R1.H1
+- Files: `math/oeis-a079321.R1.H1/A079321Subcases.lean`,
+  `math/oeis-a079321.R1.H1/README.md`,
+  `math/oeis-a079321.R1.H1/PR-body.md`
+
+Entry 190 is a Lean subcase, not a settlement: the full range
+`25 <= n <= 1000` for compositeness of `(prod k in Icc 1 n, k^k) + 1`
+is untouched (29 of 976 values). It proves a divisor criterion via
+the modular product recursion `R n p = F n % p`, that every prime
+divisor of `F n + 1` exceeds `n`, and compositeness for 29 values
+`n` in `25..100` with explicit small factors `p <= 983`,
+kernel-checked by `decide` (no `native_decide`). A bounded search
+found no factor `<= 200000` for many `n` (e.g. 25), disclosed.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for math carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
