@@ -6602,6 +6602,40 @@ carries no open-PR count; othersWorking 0 at lease).
 Handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### oeis-a342839.R1.H1.R1.H1 — disproof of stated step (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a342839.R1.H1.R1.H1
+- Files: `math/oeis-a342839.R1.H1.R1.H1/A342839Disproof.lean`,
+  `math/oeis-a342839.R1.H1.R1.H1/README.md`,
+  `math/oeis-a342839.R1.H1.R1.H1/PR-body.md`
+
+Entry 201 is a **disproof of the stated step, not a proof of H1**.
+Stated H1: for `88783 < n <= 1000000`, with `z = Real.log n`,
+`n * (z^2 + z + 2) <= Nat.primeCounting n * z^3`.  This is false at
+`n = 88788`: `pi(88788) = 8596` and `z = log 88788 ≈ 11.39401`, so
+`88788 * (z^2 + z + 2) > 8596 * z^3` (margin ≈ 0.48 in pi units).
+The form is Dusart's upper-bound shape with the inequality reversed.
+The file proves the negation of the exact stated H1: own
+trial-division prime checker (odd primes 3..307, proved correct for
+`n <= 88788`), prime count `pi(88788) = 8596` in nine blocks verified
+by kernel `decide`, and exp-series bounds
+`11 <= log 88788 <= 11.3945`.  Definitions `Nat.primeCounting` /
+`Real.log` are fully qualified in the statement, so there is no
+definition ambiguity.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for both
+`primeCounting_88788` and `not_h1`.  One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork exists, so no upstream pull request was
+attempted. Crowding is unverified (desk metadata for math
+carries no open-PR count; othersWorking 0 at lease).
+Handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
