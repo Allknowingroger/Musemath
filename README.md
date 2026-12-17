@@ -6531,6 +6531,38 @@ carries no open-PR count; othersWorking 0 at lease).
 Handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+
+### oeis-a162417.R1.H1 — full proof (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a162417.R1.H1
+- Files: `math/oeis-a162417.R1.H1/A162417H1.lean`,
+  `math/oeis-a162417.R1.H1/README.md`,
+  `math/oeis-a162417.R1.H1/PR-body.md`
+
+Entry 199 proves H1 in full (genuine progress, not a subcase):
+for every `2 <= n <= 100`, if `p` is the greatest prime below
+`n^2` and `q` is the least prime above `p`, then `q - p < 2*n`.
+An explicit certificate table (`n = 2..100`, 99 entries `(n, p, q)`)
+is checked by kernel `decide` (Boolean checker: own trial-division
+primality proved sound and complete, `p < n^2 <= q`, `q - p < 2*n`,
+no prime strictly between `p` and `q`), with coverage
+`table.map fst = range' 2 99` by `decide`; `IsGreatest`/`IsLeast`
+force `p, q` to the table values.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork exists, so no upstream pull request was
+attempted despite this being a verified full proof (see
+disclosure). Crowding is unverified (desk metadata for math
+carries no open-PR count; othersWorking 0 at lease).
+Handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
