@@ -6078,6 +6078,35 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### quantum-zhang-yeung-inequality-von-neumann-entropy — additive/independent cases (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/quantum-zhang-yeung-inequality-von-neumann-entropy
+- Files: `physics/quantum-zhang-yeung-inequality-von-neumann-entropy/ZhangYeungSubcases.lean`,
+  `physics/quantum-zhang-yeung-inequality-von-neumann-entropy/README.md`,
+  `physics/quantum-zhang-yeung-inequality-von-neumann-entropy/PR-body.md`
+
+Entry 184 is a Lean subcase, not a certified computation and not a
+settlement: the general four-party von Neumann question is
+untouched and no entropy inequality for arbitrary states is
+claimed. For an abstract entropy function, Zhang-Yeung holds with
+equality for additive (product-state) profiles including the
+uniform profile, and under stated independence or conditioning
+hypotheses with nonnegativity.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
