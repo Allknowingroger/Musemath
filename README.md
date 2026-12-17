@@ -6404,6 +6404,35 @@ unverified (desk metadata for math carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### mo-401719.R1.H1 — subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mo-401719.R1.H1
+- Files: `math/mo-401719.R1.H1/Mo401719Subcases.lean`,
+  `math/mo-401719.R1.H1/README.md`,
+  `math/mo-401719.R1.H1/PR-body.md`
+
+Entry 195 is a Lean subcase, not a settlement: irrationality of
+`Real.exp (a : Real)` for general nonzero integer `a` (in
+particular `|a| >= 2`) is untouched. It proves `exp 1` and
+`exp (-1)` irrational (the `a = +/-1` cases) via the exp series
+tail bound `0 < tail <= 1/(N * N!)`, so `N! * exp 1` lies strictly
+between consecutive integers for `N >= 2`, plus positivity and the
+reciprocal relation for general integer exponents.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for math carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
