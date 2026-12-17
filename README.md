@@ -6107,6 +6107,35 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### ppt-state-schmidt-number-three-two-ququarts — diagonal vs Bell contrast (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/ppt-state-schmidt-number-three-two-ququarts
+- Files: `physics/ppt-state-schmidt-number-three-two-ququarts/DiagonalPPTQuquarts.lean`,
+  `physics/ppt-state-schmidt-number-three-two-ququarts/README.md`,
+  `physics/ppt-state-schmidt-number-three-two-ququarts/PR-body.md`
+
+Entry 185 is a Lean subcase, not a certified computation and not a
+settlement: existence of a PPT state of Schmidt number at least
+three on `4x4` is untouched. Every diagonal two-ququart state is
+PPT and an explicit convex combination of product-basis projectors
+(Schmidt number at most one in explicit form), while the maximally
+entangled projector is not PPT (partial transpose quadratic form
+`-1/2` on `e01 - e10`).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
