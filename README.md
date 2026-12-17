@@ -6192,6 +6192,40 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### deep-water-stokes-wave-limiting-steepness — certified enclosure (physics)
+
+- Problem page: https://lefttosolve.com/physics/p/deep-water-stokes-wave-limiting-steepness
+- Files: `physics/deep-water-stokes-wave-limiting-steepness/run.py`,
+  `physics/deep-water-stokes-wave-limiting-steepness/claim.json`,
+  `physics/deep-water-stokes-wave-limiting-steepness/README.md`,
+  `physics/deep-water-stokes-wave-limiting-steepness/PR-body.md`
+
+Entry 188 is a physics certified computation, not a Lean proof. It
+certifies the enclosure `0 <= s_ext <= 29/100` for the steepness of
+the extreme deep-water Stokes wave: width `0.29` versus the
+brief's `1e-8` target, no digit certified. The lower end is
+trivial; the upper end integrates the cited Plotnikov-Toland
+inclination bound (`|eta'| <= 1/sqrt(3)` a.e., crest-to-trough
+distance `lambda/2`) to `s_ext <= 1/(2 sqrt(3)) < 29/100` by exact
+rational check. The Plotnikov-Toland theorem is cited, not
+reproved - the brief requires both ends proved and offers no
+elementary bound, so read the upper end as conditional on that
+published theorem.
+
+Checked locally: `run.py` prints
+`{"interval": ["0", "29/100"]}`, the official
+`physics_evidence_check.py` reported OK, and the sandboxed
+run certified the interval inside the claim by exact
+rational comparison.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
