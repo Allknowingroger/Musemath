@@ -6136,6 +6136,35 @@ unverified (desk metadata for physics carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### three-ququart-genuinely-unextendible-product-basis — computational families extendible (physics, Lean)
+
+- Problem page: https://lefttosolve.com/physics/p/three-ququart-genuinely-unextendible-product-basis
+- Files: `physics/three-ququart-genuinely-unextendible-product-basis/ComputationalUPBExtendible.lean`,
+  `physics/three-ququart-genuinely-unextendible-product-basis/README.md`,
+  `physics/three-ququart-genuinely-unextendible-product-basis/PR-body.md`
+
+Entry 186 is a Lean subcase, not a certified computation and not a
+settlement: existence of a genuinely unextendible 24-family is
+untouched; computational families only. Computational product-basis
+vectors are nonzero triple products across each cut and pairwise
+orthogonal for distinct triples, and any 24 of them leave an
+unrepresented computational triple (`24 < 64`), hence are
+extendible across every cut.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for physics carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
