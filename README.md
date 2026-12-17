@@ -6464,6 +6464,39 @@ unverified (desk metadata for math carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### oeis-a355374.R1.H2 — subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a355374.R1.H2
+- Files: `math/oeis-a355374.R1.H2/A355374Subcases.lean`,
+  `math/oeis-a355374.R1.H2/README.md`,
+  `math/oeis-a355374.R1.H2/PR-body.md`
+
+Entry 197 is a Lean subcase, not a settlement: existence of an
+eventual threshold `K` with `pi(4^k) <= (2k+1) * #{primes
+p <= 4^k with binary digit sum = k}` for all `k >= K` is untouched.
+It proves the digit sum of a prime `p <= 4^k` lies in `1..2k+1`,
+the partition of `pi(4^k)` over digit-sum classes, a pigeonhole
+class satisfying the H2-shaped inequality (not necessarily
+`j = k`), maximality of the `j = k` class as a sufficient
+condition, basic count bounds/monotonicity, and exact counts
+`(pi, digit) = (0,0), (2,1), (6,2), (18,6), (54,13)` for
+`k = 0..4` by kernel `decide`, hence the H2 inequality for
+`k <= 4`.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork or upstream pull request. Honest caveat:
+explicitly not progress, as detailed above. Crowding is
+unverified (desk metadata for math carries no open-PR
+count; othersWorking 0 at lease). Handoff/review bodies were
+not read or used, and no upstream code was read or copied.
+
 ## Build and verify
 
 
