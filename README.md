@@ -6497,6 +6497,40 @@ unverified (desk metadata for math carries no open-PR
 count; othersWorking 0 at lease). Handoff/review bodies were
 not read or used, and no upstream code was read or copied.
 
+
+### oeis-a334339.R1.H1 — full proof (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a334339.R1.H1
+- Files: `math/oeis-a334339.R1.H1/A334339H1.lean`,
+  `math/oeis-a334339.R1.H1/README.md`,
+  `math/oeis-a334339.R1.H1/PR-body.md`
+
+Entry 198 proves H1 in full (genuine progress, not a subcase):
+for every `0 < n <= 1000` there exist `m > 0` and `c` with
+`sigma 1 (m * n) = c ^ 3`. An explicit certificate table
+(`n = 1..1000`: `m`, `c`, prime factorisation of `m * n`) is
+checked by kernel `decide` (Boolean checker: `m > 0`,
+factorisation product `= m * n`, geometric-sum product `= c ^ 3`,
+own trial-division primality proved sound, exponents positive,
+primes distinct), with soundness via multiplicativity of
+`sigma 1` over coprime prime powers and coverage
+`table.map fst = range' 1 1000` by `decide`. Largest
+`m = 233551160449` (`n = 733`); largest listed prime 32789.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for all headline
+theorems. One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork exists, so no upstream pull request was
+attempted despite this being a verified full proof (see
+disclosure). Crowding is unverified (desk metadata for math
+carries no open-PR count; othersWorking 0 at lease).
+Handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
