@@ -6671,6 +6671,50 @@ carries no open-PR count; othersWorking 0 at lease).
 Handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+
+### oeis-a087677.R2.H2 — residue-class subcase (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a087677.R2.H2
+- Files: `math/oeis-a087677.R2.H2/A087677Subcase.lean`,
+  `math/oeis-a087677.R2.H2/README.md`,
+  `math/oeis-a087677.R2.H2/PR-body.md`
+
+Entry 203 is a Lean subcase, not a settlement and explicitly
+non-progress towards H2: the full step (for `7 <= n`, `n % 3 = 2`
+and real `C` with `1 <= (n-3)(1-C) <= 2`, some `k` has no natural
+`j` with `1 <= (n-3)(j - C (n/3)^k) <= 2`) is untouched.  The file
+proves only the subcase `n % 27` in `{2, 11, 14, 20, 26}` — five
+of the nine residue classes with `n % 3 = 2` — with some `k <= 3`
+good.  Method: between consecutive bad steps with witnesses
+`j, j'`, the integer `D = n*j - 3*j'` satisfies
+`(n-3) D = n*theta_k - 3*theta_{k+1}`, hence `D` is 1 or 2
+(transition lemma).  Step 0 is bad with `j = 1`, so `n = 3*j_1+2`.
+If `n % 9 = 2` then `3 | j_1`, making `D_1` divisible by 3, a
+contradiction.  If `n % 27 = 14` or `26`, the transition equation
+forces `3 | j_2`, making `D_2` divisible by 3, again a
+contradiction.  The remaining residues `5, 8, 17, 23 (mod 27)`
+are untouched; a bounded audit found no finite bound valid for
+all `n` and `C` (bad-step survival grows like `log_3 n`).
+Definitions are standard real arithmetic, with no custom
+definitions besides H2 itself.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for both
+`subcase_residues` and `H2_subcase`.  One Lean file, no claim.json.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork exists, so no upstream pull request was
+attempted. Crowding is unverified (desk metadata for math
+carries no open-PR count; othersWorking 0 at lease).
+Handoff/review bodies were not read or used, and no
+upstream code was read or copied.  Disclosure: this problem was
+first mis-leased under the identifier oeis-a087677.R1.H2 (a
+different residue statement); a correction note was posted to
+that lease and it was released before leasing R2.H2, and no work
+was done on R1.H2.
+
 ## Build and verify
 
 
