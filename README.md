@@ -6789,6 +6789,44 @@ carries no open-PR count; othersWorking 0 at lease).
 Handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### oeis-a338094.R1.H2 — four-squares subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a338094.R1.H2
+- Files: `math/oeis-a338094.R1.H2/A338094Subcase.lean`,
+  `math/oeis-a338094.R1.H2/README.md`,
+  `math/oeis-a338094.R1.H2/PR-body.md`
+
+Entry 206 is a Lean subcase result, not a settlement and
+explicitly non-progress towards H2: the full step (for every
+`n > 300`, witnesses `x ≤ y`, `z ≤ w`, `1 ≤ k` with
+`x + y = 2 ^ k` and `2 * n + 1 = x ^ 2 + y ^ 2 + z ^ 2 + w ^ 2`)
+is untouched. The file proves (1) two infinite structural
+families with arbitrarily large `n > 300` —
+`n = 2 ^ (2 * k - 1) + 2 * t * (t + 1)` for `k ≥ 5` via
+`x = 0, y = 2 ^ k, z = 0, w = 2 * t + 1`, and
+`n = (2 ^ j) ^ 2 + 2 * t * (t + 1)` for `j ≥ 5` via
+`x = y = 2 ^ j, z = 0, w = 2 * t + 1, k = j + 1` — and (2) the
+finite range `300 < n ≤ 20000`, by a 19700-entry witness
+certificate table in ten chunks, each kernel-checked for entry
+validity and interval coverage. Values `n > 20000` outside the
+families are not covered. Definitions are standard, with no
+custom definitions besides H2 itself.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0 (~2m34s), no `sorry`/`admit`/
+`native_decide`, `#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for the structural
+families, `[propext, Quot.sound]` for the finite range,
+`[propext]` for the table check and no axioms for coverage.
+Disclosure: table `decide` checks use raised `maxRecDepth`.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork exists, so no upstream pull request was
+attempted. Crowding is unverified (desk metadata for math
+carries no open-PR count; othersWorking 0 at lease).
+Handoff/review bodies were not read or used, and no upstream
+code was read or copied.
+
 ## Build and verify
 
 
