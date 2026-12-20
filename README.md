@@ -6916,6 +6916,27 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `#print axioms` standard only
 `[propext, Classical.choice, Quot.sound]`.
 
+### oeis-a077028.R1.H2.R1.H1 — finite full proof (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a077028.R1.H2.R1.H1
+- Files: `math/oeis-a077028.R1.H2.R1.H1/A077028H1.lean`,
+  `math/oeis-a077028.R1.H2.R1.H1/README.md`,
+  `math/oeis-a077028.R1.H2.R1.H1/PR-body.md`
+
+Entry 210 is a **full proof** of H1 (`n ∉ {0, 1, 6, 30, 54}`,
+`999 < n ≤ 1499`, some `k ≤ n` with `k * (n - k) + 1` prime):
+for every such `n` some `k < 61` works, kernel-checked over
+five chunks of the range with an own trial-division primality
+test proved sound. Definitions are standard, with no custom
+definitions besides H1 itself. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]`.
+
 ## Build and verify
 
 
