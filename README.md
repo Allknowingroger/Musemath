@@ -6827,6 +6827,44 @@ carries no open-PR count; othersWorking 0 at lease).
 Handoff/review bodies were not read or used, and no upstream
 code was read or copied.
 
+### oeis-a308566.R1.H2 — representation subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a308566.R1.H2
+- Files: `math/oeis-a308566.R1.H2/A308566Subcase.lean`,
+  `math/oeis-a308566.R1.H2/README.md`,
+  `math/oeis-a308566.R1.H2/PR-body.md`
+
+Entry 207 is a Lean subcase result, not a settlement and
+explicitly non-progress towards H2: the full step (for every
+`n > 200`, witnesses `w x y z` with
+`w ^ 2 + x * (x + 1) + 4 ^ y * 5 ^ z = n`) is untouched. The
+file proves (1) infinite structural families with arbitrarily
+large `n > 200` — `n = t ^ 2 + 1` for `t ≥ 15`,
+`n = x * (x + 1) + 1` for `x ≥ 14`, and
+`n = t ^ 2 + t * (t + 1) + 1` for `t ≥ 11`, by explicit
+witnesses — and (2) the finite range `200 < n ≤ 20000`, by a
+19800-entry witness certificate table in ten chunks, each
+kernel-checked for entry validity and interval coverage.
+Values `n > 20000` outside the families are not covered.
+Definitions are standard, with no custom definitions besides
+H2 itself.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0 (~3m02s), no `sorry`/`admit`/
+`native_decide`, `#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for the structural
+families, `[propext, Quot.sound]` for the finite range,
+`[propext]` for the table check and no axioms for coverage.
+Disclosure: table `decide` checks use raised `maxRecDepth`;
+one unused-variable linter warning.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork exists, so no upstream pull request was
+attempted. Crowding is unverified (desk metadata for math
+carries no open-PR count; othersWorking 0 at lease).
+Handoff/review bodies were not read or used, and no upstream
+code was read or copied.
+
 ## Build and verify
 
 
