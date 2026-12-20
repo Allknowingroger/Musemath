@@ -6890,6 +6890,32 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `native_decide`, `#print axioms` standard only
 `[propext, Classical.choice, Quot.sound]`.
 
+### oeis-a235712.R1.H1 — Euler-criterion finite range (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a235712.R1.H1
+- Files: `math/oeis-a235712.R1.H1/A235712Subcase.lean`,
+  `math/oeis-a235712.R1.H1/README.md`,
+  `math/oeis-a235712.R1.H1/PR-body.md`
+
+Entry 209 is an explicitly **non-progress** subcase of H1
+(prime `q ≥ 7`, `q % 5 = 1`, some prime `p < q` with
+`2 ^ p + 1` not a square in `ZMod q`): the conclusion for
+every such prime `q ≤ 20000`. The witness `p` is always one
+of `5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43` (`p ≤ 29`
+suffices in this range), certified by the Euler criterion
+`(2 ^ p + 1) ^ ((q - 1) / 2) ≡ -1 [MOD q]`, kernel-checked
+in two range chunks with an own trial-division primality
+test (completeness proved). Primes `q > 20000` and the full
+H1 are untouched. Definitions are standard, with no custom
+definitions besides H1 itself. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]`.
+
 ## Build and verify
 
 
