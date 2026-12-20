@@ -7016,6 +7016,34 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `prime_of_pocklington` and `h1_le_50000`, none for
 table/coverage checks.
 
+### oeis-a144590.R1.H2 — finite-range subcase (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a144590.R1.H2
+- Files: `math/oeis-a144590.R1.H2/A144590Subcase.lean`,
+  `math/oeis-a144590.R1.H2/README.md`,
+  `math/oeis-a144590.R1.H2/PR-body.md`
+
+Entry 214 is an explicitly **non-progress** subcase of H2
+(prime `p ≥ 5` with `p - 2`, `p - 6` composite, exists prime
+`q` and `j > 0` with `q + j * (j + 1) = p`): witnesses must
+have `j ≥ 3` (proved), and the conclusion holds for every
+such prime `p ≤ 50000` by a 3168-entry chunked witness
+table `(p, j)`, `j ≤ 42`, kernel-checked for entry validity
+plus coverage with own trial-division primality (soundness
+and completeness proved). The full H2 is a prime-gap type
+assertion at pronic shifts; it and `p > 50000` are
+untouched. Definitions are standard, with no custom
+definitions besides H2 itself. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0 (~4m51s), no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+[propext, Classical.choice, Quot.sound] for
+`prime_of_isPrimeBool`, `j_ne_one_two` and `h2_le_50000`,
+none for table/coverage checks.
+
 ## Build and verify
 
 
