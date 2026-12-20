@@ -7296,6 +7296,32 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### oeis-a282459.R1.H1 — composite `m - 2^k` under residue conditions, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a282459.R1.H1
+- Files: `math/oeis-a282459.R1.H1/A282459Subcase.lean`,
+  `math/oeis-a282459.R1.H1/README.md`,
+  `math/oeis-a282459.R1.H1/PR-body.md`
+
+Entry 225 is an explicitly **non-progress** subcase of
+H1 (`52 < n`, `m = 2 * n + 1` with `m % 15 = 0` and
+restricted residues modulo `7, 11, 13, 17, 19`, imply
+`∃ k > 0, 2 ^ k < m ∧ 1 < m - 2 ^ k ∧
+¬ Nat.Prime (m - 2 ^ k)`): structural criteria when
+`m % 11 ≠ 0` and `1035 < m`, or `m % 13 ≠ 0` and
+`4109 < m`, or `m % 19 ≠ 0` and `262163 < m`
+(`2` primitive modulo `11`, `13`, `19`), plus the
+conclusion for `52 < n ≤ 20000` (only 40 satisfying
+`n`, explicit witnesses, kernel-checked Boolean
+coverage in ten chunks). The remaining case and the
+full H1 are untouched. Definitions are standard.
+Crowding unverified; handoffs/reviews not read or
+used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
