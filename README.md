@@ -6988,6 +6988,34 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `#print axioms` [propext, Classical.choice, Quot.sound] for
 `not_congr_of_good` and `h2_le_5000`, none for table/coverage checks.
 
+### oeis-a066674.R1.H1 — Pocklington criterion and finite-range subcase (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a066674.R1.H1
+- Files: `math/oeis-a066674.R1.H1/A066674Subcase.lean`,
+  `math/oeis-a066674.R1.H1/README.md`,
+  `math/oeis-a066674.R1.H1/PR-body.md`
+
+Entry 213 is an explicitly **non-progress** subcase of H1
+(prime `p`, `p % 3 = 1`, exists prime `q` with `q % p = 1`
+and `q < p ^ 2`): a Pocklington primality criterion for
+`k * p + 1` with `k < p` (own square-and-multiply `powmod`,
+soundness proved), and the conclusion for every such prime
+`p ≤ 50000` by a 2556-entry chunked witness table `(p, k)`
+kernel-checked for entry validity plus coverage with own
+trial-division primality (completeness proved). The full
+H1 is a Linnik-type least-prime bound; it and `p > 50000`
+are untouched. Definitions are standard, with no custom
+definitions besides H1 itself. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0 (~2m18s), no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+[propext, Classical.choice, Quot.sound] for
+`prime_of_pocklington` and `h1_le_50000`, none for
+table/coverage checks.
+
 ## Build and verify
 
 
