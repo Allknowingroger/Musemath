@@ -7194,6 +7194,32 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### oeis-a234972.R1.H1 — Mersenne nonsquare criteria and finite range (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a234972.R1.H1
+- Files: `math/oeis-a234972.R1.H1/A234972Subcase.lean`,
+  `math/oeis-a234972.R1.H1/README.md`,
+  `math/oeis-a234972.R1.H1/PR-body.md`
+
+Entry 221 is an explicitly **non-progress** subcase of
+H1 (primes `q = 2r+1`, `r` prime, `7 < q`, `q % 7 ∉
+{1,2,4}` imply some prime `p < q` with `2^p - 1`
+nonsquare in `ZMod q`): the witnesses `p = 2, 3` never
+work (`3` and `7` are always squares, by quadratic
+reciprocity); structural criteria (`q` square in
+`ZMod 31` gives `p = 5`, `q` square in `ZMod 127` gives
+`p = 7`); and the conclusion for every such
+`q ≤ 50000`, by kernel-checked Euler-criterion
+witnesses `p ≤ 29` in ten chunks. `q > 50000` outside
+the criteria and the full H1 are untouched. Definitions
+are standard, with no custom definitions besides H1
+itself. Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
