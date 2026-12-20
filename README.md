@@ -7247,6 +7247,33 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### mo-314293.R1.H2 — three-square-sum representation, families and finite range (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mo-314293.R1.H2
+- Files: `math/mo-314293.R1.H2/Mo314293Subcase.lean`,
+  `math/mo-314293.R1.H2/README.md`,
+  `math/mo-314293.R1.H2/PR-body.md`
+
+Entry 223 is an explicitly **non-progress** subcase of
+H2 (`2543 < m`, `m % 8 = 7`, every divisor `d` of `m`
+with `d % 8 = 1 ∨ d % 8 = 7` imply
+`∃ x y z, (x + y) ^ 2 + (y + z) ^ 2 + (z + x) ^ 2 = 2 * m`):
+three infinite families of `m > 2543` with `m % 8 = 7`
+and explicit witnesses, and the conclusion for
+`2543 < m ≤ 20000` under the divisor hypothesis by a
+2182-entry certificate table in ten chunks (774
+witnesses, 1408 hypothesis-violating divisors),
+kernel-checked for validity and coverage. Values
+`m > 20000` outside the families and the full H2 are
+untouched. Definitions are standard, with no custom
+definitions besides H2 itself. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
