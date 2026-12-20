@@ -6715,6 +6715,43 @@ different residue statement); a correction note was posted to
 that lease and it was released before leasing R2.H2, and no work
 was done on R1.H2.
 
+### oeis-a321576.R3.H1 — non-Wieferich subcase (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a321576.R3.H1
+- Files: `math/oeis-a321576.R3.H1/A321576Subcase.lean`,
+  `math/oeis-a321576.R3.H1/README.md`,
+  `math/oeis-a321576.R3.H1/PR-body.md`
+
+Entry 204 is a Lean subcase, not a settlement and explicitly
+non-progress towards H1: the full step (for prime `p`, no
+`x : ZMod (2^p-1)` has `x^p = 2`) is untouched for Wieferich
+primes.  The file proves the subcase of every non-Wieferich odd
+prime `p` (not `2^(p-1) = 1 [MOD p^2]`), the case `p = 2`, and
+hence every prime `p <= 1000` by a kernel-checked table (own
+trial-division primality test, as in entry 199).  Method: if
+`x^p = 2` modulo `M = 2^p-1`, every prime divisor `q` of `M`
+satisfies `q = 1 [MOD 2p^2]`, because `ord_q(2) = p` gives
+`q = 2kp+1` and raising the reduced equation to `2k` gives
+`p | k`; hence `M = 1 [MOD 2p^2]`, the Wieferich condition.
+Definitions are standard, with no custom definitions besides
+H1 itself.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for the headline
+theorems and `[propext]` for the table.  One Lean file, no
+claim.json.  Disclosure: an earlier table compile using
+`Nat.Prime` decidability was OOM-killed; the final table uses
+the trial-division test.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork exists, so no upstream pull request was
+attempted. Crowding is unverified (desk metadata for math
+carries no open-PR count; othersWorking 0 at lease).
+Handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
