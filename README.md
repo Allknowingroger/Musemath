@@ -7121,6 +7121,30 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `#print axioms` standard only
 `[propext, Classical.choice, Quot.sound]`.
 
+### oeis-a343460.R1.H2 — sixth/cube/pentagonal finite range (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a343460.R1.H2
+- Files: `math/oeis-a343460.R1.H2/A343460Subcase.lean`,
+  `math/oeis-a343460.R1.H2/README.md`,
+  `math/oeis-a343460.R1.H2/PR-body.md`
+
+Entry 218 is an explicitly **non-progress** subcase of
+H2 (`n > 300`, `n = x ^ 6 + y ^ 3 + z * (3 * z + 1) / 2 +
+2 ^ k` with `0 < k`): three infinite families
+(`n = 2 ^ k + 2`, `n = y ^ 3 + 9`, `n = 2 ^ k + 1`) plus
+the finite range `300 < n ≤ 20000`, by a 19700-entry
+witness table in ten chunks, kernel-checked for entry
+validity plus interval coverage. `n > 20000` outside
+the families and the full H2 are untouched. Definitions
+are standard, with no custom definitions besides H2
+itself. Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]`.
+
 ## Build and verify
 
 
