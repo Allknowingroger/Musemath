@@ -7096,6 +7096,31 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 [propext, Classical.choice, Quot.sound] for `h1`, none
 for coverage, [propext] for the table check.
 
+### oeis-a056927.R1.H1.R1.H2 — Oppermann finite range (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a056927.R1.H1.R1.H2
+- Files: `math/oeis-a056927.R1.H1.R1.H2/A056927Subcase.lean`,
+  `math/oeis-a056927.R1.H1.R1.H2/README.md`,
+  `math/oeis-a056927.R1.H1.R1.H2/PR-body.md`
+
+Entry 217 is an explicitly **non-progress** subcase of
+H2 (even `m > 213`, a prime strictly between `m ^ 2`
+and `(m + 1) ^ 2`): the conclusion for every even
+`m ≤ 2000`, by an 894-entry witness table `(m, p)` in
+six chunks, kernel-checked for entry validity (own
+trial-division primality over the primes `≤ 2001`,
+soundness and completeness proved) plus coverage over
+`214 ≤ m ≤ 2000`. Even `m > 2000` and the full H2 are
+untouched. Definitions are standard, with no custom
+definitions besides H2 itself. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]`.
+
 ## Build and verify
 
 
