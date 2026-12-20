@@ -7171,6 +7171,29 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `#print axioms` standard only
 `[propext, Classical.choice, Quot.sound]`.
 
+### oeis-a307981.R1.H2 — cubes and tetrahedral finite range (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a307981.R1.H2
+- Files: `math/oeis-a307981.R1.H2/A307981Subcase.lean`,
+  `math/oeis-a307981.R1.H2/README.md`,
+  `math/oeis-a307981.R1.H2/PR-body.md`
+
+Entry 220 is an explicitly **non-progress** subcase of
+H2 (`n > 200` implies `n = x^3 + 2y^3 + 3z^3 +
+w(w+1)(w+2)/6`): three infinite families of `n > 200`
+with the conclusion, plus the conclusion for
+`200 < n ≤ 20000`, by a 19800-entry witness table in
+ten chunks, kernel-checked for entry validity plus
+coverage. `n > 20000` outside the families and the
+full H2 are untouched. Definitions are standard, with
+no custom definitions besides H2 itself. Crowding
+unverified; handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
