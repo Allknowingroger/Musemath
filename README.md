@@ -7220,6 +7220,33 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### mo-144208.R1.H4.R1.H2.R1.H1 — power-sum inequality, mod-32 reduction and finite range (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mo-144208.R1.H4.R1.H2.R1.H1
+- Files: `math/mo-144208.R1.H4.R1.H2.R1.H1/Mo144208Subcase.lean`,
+  `math/mo-144208.R1.H4.R1.H2.R1.H1/README.md`,
+  `math/mo-144208.R1.H4.R1.H2.R1.H1/PR-body.md`
+
+Entry 222 is an explicitly **non-progress** subcase of
+H1 (`4 ≤ b`, `b < c`, `c + 2 ≤ 2 * b`, `n % 8 = 5` imply
+`(∑ k ∈ Icc 1 n, k) ^ b ≠ ∑ k ∈ Icc 1 n, k ^ c`):
+modulo `32`, equality forces `c` odd and
+(`n % 32 = 13`, `b % 8 = 4`) or (`n % 32 = 29`,
+`b % 8 = 0`), so the inequality holds outside those
+classes (exponent reduction and block sums in
+`ZMod 32`, finite table kernel-checked); and the
+inequality holds for `n ≤ 29`, `b ≤ 32` by a 64-entry
+modular-certificate table (moduli `11, 13, 17`).
+Surviving classes with larger `n`/`b` and the full H1
+are untouched. Definitions are standard, with no
+custom definitions besides H1 itself. Crowding
+unverified; handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
