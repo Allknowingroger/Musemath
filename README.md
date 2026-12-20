@@ -7274,6 +7274,28 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### oeis-a224363.R1.H2 — Oppermann-type prime between consecutive squares, finite range (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a224363.R1.H2
+- Files: `math/oeis-a224363.R1.H2/A224363Subcase.lean`,
+  `math/oeis-a224363.R1.H2/README.md`,
+  `math/oeis-a224363.R1.H2/PR-body.md`
+
+Entry 224 is an explicitly **non-progress** subcase of
+H2 (`500 < n` imply `∃ p, p.Prime ∧ n ^ 2 < p ∧
+p < (n + 1) ^ 2`): the conclusion for `500 < n ≤ 2000`
+by a 1500-entry witness table in six chunks, own
+trial-division primality soundness, kernel-checked
+validity and coverage. Values `n > 2000` and the full
+H2 are untouched. Definitions are standard, with no
+custom definitions besides H2 itself. Crowding
+unverified; handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
