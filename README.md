@@ -7322,6 +7322,31 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### oeis-a300708.R1.H2 — four squares with square conditions, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a300708.R1.H2
+- Files: `math/oeis-a300708.R1.H2/A300708Subcase.lean`,
+  `math/oeis-a300708.R1.H2/README.md`,
+  `math/oeis-a300708.R1.H2/PR-body.md`
+
+Entry 226 is an explicitly **non-progress** subcase of
+H2 (`300 < n` implies `∃ x y z w : ℕ, z ≤ w ∧
+n = x ^ 2 + y ^ 2 + z ^ 2 + w ^ 2 ∧
+(IsSquare x ∨ IsSquare y) ∧ IsSquare ((x : ℤ) - y)`):
+three infinite families (`n = 481 + 2 * t ^ 2`,
+`n = 545 + 2 * t ^ 2`, `n = 2320 + t ^ 2`), plus the
+conclusion for `300 < n ≤ 10000` (9700-entry witness
+table in ten chunks, kernel-checked validity and
+coverage, explicit root certificates). `n > 10000`
+outside the families and the full H2 are untouched.
+Definitions are standard. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
