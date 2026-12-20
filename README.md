@@ -6937,6 +6937,29 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `#print axioms` standard only
 `[propext, Classical.choice, Quot.sound]`.
 
+### oeis-a260928.R1.H2 — finite-range subcase (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a260928.R1.H2
+- Files: `math/oeis-a260928.R1.H2/A260928Subcase.lean`,
+  `math/oeis-a260928.R1.H2/README.md`,
+  `math/oeis-a260928.R1.H2/PR-body.md`
+
+Entry 211 is an explicitly **non-progress** finite-range
+subcase of H2 (prime `p > 1000`, some `s x` with
+`0 < x < s ^ 2 < p` and `x * (s ^ 2 - x) % p = 1`): the
+conclusion for every such prime `p ≤ 20000`, by a
+2094-entry witness table kernel-checked for entry validity
+plus coverage over the range with an own trial-division
+primality test (completeness proved). Full H2 and
+`p > 20000` untouched. Definitions are standard, with no
+custom definitions besides H2 itself. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` [propext, Classical.choice, Quot.sound] for `h2_le_20000`, [propext] for table checks, none for coverage checks.
+
 ## Build and verify
 
 
