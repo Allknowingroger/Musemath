@@ -6865,6 +6865,31 @@ carries no open-PR count; othersWorking 0 at lease).
 Handoff/review bodies were not read or used, and no upstream
 code was read or copied.
 
+### oeis-a103794.R2.H1 — root-of-unity count (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a103794.R2.H1
+- Files: `math/oeis-a103794.R2.H1/A103794H1.lean`,
+  `math/oeis-a103794.R2.H1/README.md`,
+  `math/oeis-a103794.R2.H1/PR-body.md`
+
+Entry 208 is a **full proof** of H1: for primes `p q`,
+`#{x : ZMod q | (x + 1) ^ p = x ^ p}` equals `p - 1` if
+`p ∣ q - 1` and `0` otherwise. Via `t = (x + 1) / x`,
+solutions correspond to `p`-th roots of unity `t ≠ 1`; if
+`p ∤ q - 1` order considerations force `t = 1`, so there are
+no solutions, and if `p ∣ q - 1` cyclicity of `(ZMod q)ˣ`
+plus the degree bound for `X ^ p - 1` shows the roots are
+exactly the powers of an element of order `p`, giving
+solutions `(g ^ i - 1)⁻¹` for `1 ≤ i < p`. Definitions are
+standard, with no custom definitions besides H1 itself.
+Crowding unverified; handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0 (~7s), no `sorry`/`admit`/
+`native_decide`, `#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]`.
+
 ## Build and verify
 
 
