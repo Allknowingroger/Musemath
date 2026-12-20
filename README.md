@@ -7071,6 +7071,31 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 [propext, Quot.sound] for the finite range, [propext] for
 the table check, none for coverage.
 
+### oeis-a387760.R1.H1 — full proof (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a387760.R1.H1
+- Files: `math/oeis-a387760.R1.H1/A387760H1.lean`,
+  `math/oeis-a387760.R1.H1/README.md`,
+  `math/oeis-a387760.R1.H1/PR-body.md`
+
+Entry 216 proves H1 in **full**: for `k ≤ 256`, both
+`64 * 3^k - 1` and `64 * 3^k + 1` are prime if and only
+if `k ∈ {1, 7}` (`191`/`193` and `139967`/`139969` by
+`norm_num`; every other `k ≤ 256` has a proper divisor
+certificate for one of the two numbers, 255-entry
+chunked table, kernel-checked entry validity plus
+coverage of `0 .. 256` excluding `1` and `7`).
+Definitions are standard, with no custom definitions
+besides H1 itself. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0 (~10s), no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+[propext, Classical.choice, Quot.sound] for `h1`, none
+for coverage, [propext] for the table check.
+
 ## Build and verify
 
 
