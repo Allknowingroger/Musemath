@@ -7044,6 +7044,33 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `prime_of_isPrimeBool`, `j_ne_one_two` and `h2_le_50000`,
 none for table/coverage checks.
 
+### oeis-a338686.R1.H2 — subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a338686.R1.H2
+- Files: `math/oeis-a338686.R1.H2/A338686Subcase.lean`,
+  `math/oeis-a338686.R1.H2/README.md`,
+  `math/oeis-a338686.R1.H2/PR-body.md`
+
+Entry 215 is an explicitly **non-progress** subcase of H2
+(`n > 200`, exists `x y z`, `1 ≤ y`, `2 ≤ z`,
+`x^5 + y^2 + z^2 / 7 = n`, natural division): three infinite
+families `n = 1 + 7t^2`, `5 + 7t^2`, `33 + 7t^2` (with
+`z = 7t`, exact division term), plus the conclusion for
+every `200 < n ≤ 20000` by a 19800-entry chunked witness
+table `(n, x, y, z)`, kernel-checked for entry validity
+plus interval coverage. The full H2 and `n > 20000` outside
+the families are untouched. Definitions are standard, with
+no custom definitions besides H2 itself. Crowding
+unverified; handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0 (~3m31s), no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+[propext, Classical.choice, Quot.sound] for the families,
+[propext, Quot.sound] for the finite range, [propext] for
+the table check, none for coverage.
+
 ## Build and verify
 
 
