@@ -7145,6 +7145,32 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `#print axioms` standard only
 `[propext, Classical.choice, Quot.sound]`.
 
+### oeis-a271644.R1.H2.R1.H1 — four-squares finite range (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a271644.R1.H2.R1.H1
+- Files: `math/oeis-a271644.R1.H2.R1.H1/A271644Subcase.lean`,
+  `math/oeis-a271644.R1.H2.R1.H1/README.md`,
+  `math/oeis-a271644.R1.H2.R1.H1/PR-body.md`
+
+Entry 219 is an explicitly **non-progress** subcase of
+H1 (odd `n > 600` neither `2u^2 + v^2` nor `u^2 + 5v^2`
+with `u > 0` implies `n = w^2 + x^2 + y^2 + z^2`,
+`w > 0`, `IsSquare (w*x + 2*x*y + 2*y*z)`): three
+infinite families of odd `n > 600` with the conclusion,
+plus the conclusion for odd `600 < n ≤ 20000`
+satisfying the hypothesis, by a 9700-entry certificate
+table in ten chunks, kernel-checked for entry validity
+plus coverage. Odd `n > 20000` outside the families and
+the full H1 are untouched. Definitions are standard,
+with no custom definitions besides H1 itself. Crowding
+unverified; handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]`.
+
 ## Build and verify
 
 
