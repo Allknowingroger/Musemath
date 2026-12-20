@@ -6752,6 +6752,43 @@ carries no open-PR count; othersWorking 0 at lease).
 Handoff/review bodies were not read or used, and no
 upstream code was read or copied.
 
+### Erdos242.erdos_242.R1.H1 — Erdős–Straus subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/Erdos242.erdos_242.R1.H1
+- Files: `math/Erdos242.erdos_242.R1.H1/Erdos242Subcase.lean`,
+  `math/Erdos242.erdos_242.R1.H1/README.md`,
+  `math/Erdos242.erdos_242.R1.H1/PR-body.md`
+
+Entry 205 is a Lean subcase result, not a settlement and
+explicitly non-progress towards H1: the full step (for prime
+`p` with `p % 24 = 1`, an Erdős–Straus triple
+`1 ≤ x < y < z` with `4 / p = 1 / x + 1 / y + 1 / z`) is
+untouched in its hard residue class. The file proves (1) the
+structural subcase where some `d ∣ p + 1` has `d % 4 = 3` and
+`1 < d`, via `x = (p + d) / 4`, `y = x * s`, `z = p * x * s`
+with `s = (p + 1) / d` — in particular every such prime with
+`p % 168 = 97` — and (2) every prime `p ≤ 10000` with
+`p % 24 = 1`, by a 143-entry kernel-checked certificate table
+(own trial-division primality test, completeness proved, for
+coverage). Primes `p > 10000` with `(p + 1) / 2` having all
+prime factors `≡ 1 [MOD 4]` are not covered. Definitions are
+standard, with no custom definitions besides H1 itself.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only
+`[propext, Classical.choice, Quot.sound]` for the headline
+theorems and no axioms for the table/coverage checks.
+Disclosure: the coverage `decide` needed raised
+`maxRecDepth`/`maxHeartbeats`.
+
+Status: posted here at the owner's direction, not submitted
+upstream; no fork exists, so no upstream pull request was
+attempted. Crowding is unverified (desk metadata for math
+carries no open-PR count; othersWorking 0 at lease).
+Handoff/review bodies were not read or used, and no
+upstream code was read or copied.
+
 ## Build and verify
 
 
