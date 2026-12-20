@@ -6960,6 +6960,34 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` [propext, Classical.choice, Quot.sound] for `h2_le_20000`, [propext] for table checks, none for coverage checks.
 
+### oeis-a317058.R1.H2 — structural criterion and finite-range subcase (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a317058.R1.H2
+- Files: `math/oeis-a317058.R1.H2/A317058Subcase.lean`,
+  `math/oeis-a317058.R1.H2/README.md`,
+  `math/oeis-a317058.R1.H2/PR-body.md`
+
+Entry 212 is an explicitly **non-progress** subcase of H2
+(`n ≥ 2`, `n + 1` composite and squarefree,
+`∑ i ∈ Finset.Icc 1 n, i ^ n` not congruent to `n` modulo
+`n + 1`): the conclusion whenever some prime divisor `p`
+of `n + 1` is good (`p - 1 ∤ n` or `(n + 1) / p % p ≠ 1`),
+and for every `n + 1 ≤ 5000` by a 2372-entry chunked
+witness table of good prime divisors kernel-checked for
+entry validity plus coverage with own trial-division
+primality (soundness proved) and squarefree checks
+(completeness proved). The full H2 is equivalent to there
+being no Carmichael–Giuga number `n + 1`; it and
+`n + 1 > 5000` are untouched. Definitions are standard,
+with no custom definitions besides H2 itself. Crowding
+unverified; handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` [propext, Classical.choice, Quot.sound] for
+`not_congr_of_good` and `h2_le_5000`, none for table/coverage checks.
+
 ## Build and verify
 
 
