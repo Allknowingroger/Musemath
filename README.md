@@ -7535,6 +7535,36 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 axioms` standard only.
 
 
+### oeis-a321610.R1.H1 — prime sum-of-squares matching, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a321610.R1.H1
+- Files: `math/oeis-a321610.R1.H1/A321610Subcases.lean`,
+  `math/oeis-a321610.R1.H1/README.md`,
+  `math/oeis-a321610.R1.H1/PR-body.md`
+
+Entry 234 is an explicitly **non-progress**
+subcase of H1 (`9 ≤ n` implies a permutation
+`f` of `Fin (n / 2)` with
+`(2i+1+2(n%2))^2 + (2(f i)+2)^2` prime for
+every `i`): the conclusion for `9 ≤ n ≤ 200`
+by a 192-entry matching table in ten chunks,
+kernel-checked validity (permutation and
+primality) and coverage, primality by own
+trial division (primes `≤ 283`, soundness
+proved); identity- and reversal-permutation
+criteria; necessary conditions (witness value
+`≡ 1 [MOD 4]`, at least `5`).  `n > 200`
+outside the criteria and the full H1 are
+untouched.  Definitions are standard.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
