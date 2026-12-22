@@ -7422,6 +7422,32 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### Erdos11.erdos_11.variants.not_four_dvd.R1.H1 — squarefree plus power of two, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/Erdos11.erdos_11.variants.not_four_dvd.R1.H1
+- Files: `math/Erdos11.erdos_11.variants.not_four_dvd.R1.H1/Erdos11Subcase.lean`,
+  `math/Erdos11.erdos_11.variants.not_four_dvd.R1.H1/README.md`,
+  `math/Erdos11.erdos_11.variants.not_four_dvd.R1.H1/PR-body.md`
+
+Entry 230 is an explicitly **non-progress** subcase of
+H1 (odd `n`, `1 < n` implies `∃ k l, Squarefree k ∧
+n = k + 2 ^ l`): the conclusion for odd
+`1 < n ≤ 20000` by a 9999-entry witness table in ten
+chunks, kernel-checked validity and coverage
+(`l ≤ 5`; squarefreeness certified by no prime
+square `p * p`, `p ≤ 139`, dividing `k = n - 2^l`);
+criteria `n - 2`/`n - 4`/`n - 8` squarefree; a
+prime-plus-power-of-two family; necessary conditions
+`k < n` and `l = 0` or `k` odd.  Odd `n > 20000`
+outside the criteria/family and the full H1 are
+untouched.  Definitions are standard.  Crowding
+unverified; handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
