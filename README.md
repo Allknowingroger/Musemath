@@ -7397,6 +7397,31 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### oeis-a230121.R1.H1 — triangular partition, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a230121.R1.H1
+- Files: `math/oeis-a230121.R1.H1/A230121Subcase.lean`,
+  `math/oeis-a230121.R1.H1/README.md`,
+  `math/oeis-a230121.R1.H1/PR-body.md`
+
+Entry 229 is an explicitly **non-progress** subcase of
+H1 (`n % 5 = 0`, `5 < n` implies `∃ x y z t, 0 < x ∧
+x ≤ y ∧ y ≤ z ∧ x + y + z = n ∧` triangular numbers of
+`x, y, z` sum to that of `t`): the conclusion for
+`5 < n ≤ 20000` by a 3999-entry witness table in ten
+chunks, kernel-checked validity and coverage
+(`x ≤ 28`); a `t = z + 1` criterion
+`x*(x+3) + y*(y+3) = 2*n + 2`; necessary conditions
+`z < t` and the odd-square identity. `n > 20000`
+outside the criterion and the full H1 are untouched.
+Definitions are standard. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
