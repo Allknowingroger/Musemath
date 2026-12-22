@@ -7347,6 +7347,30 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### oeis-a264904.R1.H2 — sum of two squares prime, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a264904.R1.H2
+- Files: `math/oeis-a264904.R1.H2/A264904Subcase.lean`,
+  `math/oeis-a264904.R1.H2/README.md`,
+  `math/oeis-a264904.R1.H2/PR-body.md`
+
+Entry 227 is an explicitly **non-progress** subcase of
+H2 (odd `m > 1` implies `∃ x, 0 < x ∧ x < m - x ∧
+(x ^ 2 + (m - x) ^ 2).Prime`): the conclusion for odd
+`1 < m ≤ 10000` by a 4999-entry Lucas-certificate table
+in ten chunks, kernel-checked validity and coverage;
+elementary criteria `x = 1`, `x = 2` and the middle
+witness; necessary conditions that the prime value is
+`≡ 1 [MOD 4]` and `Nat.gcd x m = 1`. Odd `m > 10000`
+outside the criteria and the full H2 are untouched.
+Definitions are standard. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
