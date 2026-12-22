@@ -7371,6 +7371,32 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### oeis-a064915.R1.H1.R1.H2 — prime plus four times prime, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a064915.R1.H1.R1.H2
+- Files: `math/oeis-a064915.R1.H1.R1.H2/A064915Subcase.lean`,
+  `math/oeis-a064915.R1.H1.R1.H2/README.md`,
+  `math/oeis-a064915.R1.H1.R1.H2/PR-body.md`
+
+Entry 228 is an explicitly **non-progress** subcase of
+H2 (odd `n > 1410` implies `∃ p q, p.Prime ∧ q.Prime ∧
+n = p + q * 2 ^ 2`): the conclusion for odd
+`1410 < n ≤ 20000` by a 9295-entry witness table in
+ten chunks, kernel-checked validity and coverage
+(own trial-division primality); infinite families
+`p = 3` and `p = 5` for prime `q ≥ 352`; criteria
+`n - 8`, `n - 12`, `n - 20` prime; necessary
+conditions `p` odd, `p ≠ 2`, `4 * q < n`,
+`n % 4 = p % 4`. Odd `n > 20000` outside the
+families/criteria and the full H2 are untouched.
+Definitions are standard. Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
