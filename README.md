@@ -7475,6 +7475,35 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### oeis-a151819.R1.H2 — factorial sum not a square, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a151819.R1.H2
+- Files: `math/oeis-a151819.R1.H2/A151819Subcases.lean`,
+  `math/oeis-a151819.R1.H2/README.md`,
+  `math/oeis-a151819.R1.H2/PR-body.md`
+
+Entry 232 is an explicitly **non-progress**
+subcase of H2 (`7 ≤ x < y` implies
+`Nat.factorial x + Nat.factorial y` is not a
+square): necessary conditions from a prime
+`p` with `x < 2 * p`, `p ≤ x` (`y < 2 * p`,
+product `(x+1) * ... * y ≡ -1 [MOD p]`); a
+witness-prime criterion including the `v₂`
+case; and the conclusion for `7 ≤ x ≤ 1000`,
+all `y > x`, by a 994-entry table (6575
+witness primes) in ten chunks, kernel-checked
+validity and coverage, exceptional pair
+`(10, 12)` modulo `11`.  `x > 1000` outside
+the criteria and the full H2 are untouched.
+Definitions are standard.  Crowding
+unverified; handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
