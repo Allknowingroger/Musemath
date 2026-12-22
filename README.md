@@ -7504,6 +7504,37 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a059965.R1.H2.R1.H2 — ternary Goldbach form, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a059965.R1.H2.R1.H2
+- Files: `math/oeis-a059965.R1.H2.R1.H2/A059965Subcases.lean`,
+  `math/oeis-a059965.R1.H2.R1.H2/README.md`,
+  `math/oeis-a059965.R1.H2.R1.H2/PR-body.md`
+
+Entry 233 is an explicitly **non-progress**
+subcase of H2 (`400 < n` implies `n = p + q + r`
+for primes `p q r`): the conclusion for
+`400 < n ≤ 20000` by a 19600-entry witness
+table (`p ∈ {2, 3}`, `q ≤ 173`) in twenty
+chunks, kernel-checked validity and coverage,
+primality by own trial division (primes
+`≤ 149`, soundness proved); `n - 5`/`n - 7`/
+`n - 10`/`n - 12` prime criteria; families
+`n = r + 5`/`r + 7`/`r + 10`; necessary
+bounds and parity (even `n > 6` forces a
+prime `2`).  `n > 20000` outside the
+criteria/families and the full H2 are
+untouched.  Definitions are standard.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
+
 ## Build and verify
 
 
