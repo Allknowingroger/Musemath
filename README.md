@@ -7448,6 +7448,33 @@ Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
 `lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
 `#print axioms` standard only.
 
+### oeis-a154800.R1.H2.R1.H3 — primes 6a+5, 6b+5, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a154800.R1.H2.R1.H3
+- Files: `math/oeis-a154800.R1.H2.R1.H3/A154800Subcases.lean`,
+  `math/oeis-a154800.R1.H2.R1.H3/README.md`,
+  `math/oeis-a154800.R1.H2.R1.H3/PR-body.md`
+
+Entry 231 is an explicitly **non-progress** subcase of
+H3 (`334 ≤ k`, `6 * k + 1` not prime implies
+`∃ a < b, a + b + 1 = k ∧ (6 * a + 5).Prime ∧
+(6 * b + 5).Prime`): the conclusion for
+`334 ≤ k ≤ 10000` by a 9667-entry witness table in
+twenty chunks, kernel-checked validity and coverage
+(`a ≤ 38`; primality by own trial division, primes
+`≤ 347`); criteria `6 * k - 1`/`6 * k - 7`/`6 * k - 13`
+prime; a family `k = b + 1` with `6 * b + 5` prime;
+necessary conditions `(6 * a + 5) + (6 * b + 5) =
+6 * k + 4` and `2 * a + 1 < k`.  `k > 10000` outside
+the criteria/family and the full H3 are untouched.
+Definitions are standard.  Crowding unverified;
+handoffs/reviews not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1 pinned,
+`lake env lean` exit 0, no `sorry`/`admit`/`native_decide`,
+`#print axioms` standard only.
+
 ## Build and verify
 
 
