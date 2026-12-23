@@ -9864,6 +9864,31 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a047949.R1.H2 — symmetric prime pair, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a047949.R1.H2
+- Files: `math/oeis-a047949.R1.H2/A047949H2Subcases.lean`,
+  `math/oeis-a047949.R1.H2/README.md`,
+  `math/oeis-a047949.R1.H2/PR-body.md`
+
+Entry 330 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches
+a–h; polynomial-cubes, Wilson-type,
+base-3 digit and cusp-form candidates
+analysed/searched, no full proof): the
+stated H2 conclusion for
+`1001 < n ≤ 3001`, by a 2000-entry
+kernel-checked witness table, plus
+criterion and necessary conditions.
+Full H2 untouched. Crowding unverified;
+handoffs/reviews not read or used;
+nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
