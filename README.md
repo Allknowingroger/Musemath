@@ -9428,6 +9428,36 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a191363.R1.H1 — sigma equation, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a191363.R1.H1
+- Files: `math/oeis-a191363.R1.H1/A191363Subcases.lean`,
+  `math/oeis-a191363.R1.H1/README.md`,
+  `math/oeis-a191363.R1.H1/PR-body.md`
+
+Entry 314 is **explicitly non-progress**
+(fallback after a bounded genuine-solve
+attempt under the user's 2026-12-23
+"Try harder to genuinely solve the
+problem" steer; eight scout batches,
+Mersenne trinomial and triangular
+divisor-count candidates analysed, sigma
+search to 500000 empty apart from excluded
+u=3, no elementary full proof found):
+conclusion for `u ≤ 5000` by a 2500-entry
+factorisation-certificate table,
+kernel-checked validity and coverage,
+plus semiprime criterion, necessary
+conditions and sharpness. Full H1
+untouched. Crowding unverified;
+handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
