@@ -10110,6 +10110,30 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a214891.R1.H2.R3.H2 — two squares and two fourth powers, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a214891.R1.H2.R3.H2
+- Files: `math/oeis-a214891.R1.H2.R3.H2/A214891Subcases.lean`,
+  `math/oeis-a214891.R1.H2.R3.H2/README.md`,
+  `math/oeis-a214891.R1.H2.R3.H2/PR-body.md`
+
+Entry 340 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+factorial-square, Pell-type, Fermat-type and
+sigma-xor candidates analysed/searched, no
+full proof): the stated H2 conclusion for
+`10000 < m ≤ 18000` with `m % 4 = 0`,
+`m % 16 ≠ 0`, by a 2000-entry kernel-checked
+witness table, plus criterion and necessary
+bounds. Full H2 untouched. Crowding
+unverified; handoffs/reviews not read or used;
+nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
