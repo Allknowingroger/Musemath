@@ -8779,6 +8779,26 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### OeisA262824.conjecture_4.R1.H2.R1.H2 — square plus cubes/fourth-power representation, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/OeisA262824.conjecture_4.R1.H2.R1.H2
+- Files: `math/OeisA262824.conjecture_4.R1.H2.R1.H2/OeisA262824Subcases.lean`,
+  `math/OeisA262824.conjecture_4.R1.H2.R1.H2/README.md`,
+  `math/OeisA262824.conjecture_4.R1.H2.R1.H2/PR-body.md`
+
+Entry 286 is **explicitly non-progress**:
+conclusion for `5149 < n ≤ 10149` by a 5000-entry
+witness table in chunks of 250, kernel-checked
+validity and coverage, plus family and necessary
+bounds. Full H2 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
