@@ -9812,6 +9812,32 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a230121.R1.H2 — triangular-number splitting, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a230121.R1.H2
+- Files: `math/oeis-a230121.R1.H2/A230121H2.lean`,
+  `math/oeis-a230121.R1.H2/README.md`,
+  `math/oeis-a230121.R1.H2/PR-body.md`
+
+Entry 328 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches
+a–h; digit-valuation, divisor-interval
+and prime-divisor candidates analysed,
+no full proof; no linear family for
+`n ≡ 2 [MOD 5]`, denominators ≤ 100
+searched): the stated H2 conclusion for
+`n = 5*m + 2`, `3 ≤ m ≤ 402` (`n ≤ 2012`),
+by a 400-entry kernel-checked witness
+table, plus criterion and necessary
+bounds. Full H2 untouched. Crowding
+unverified; handoffs/reviews not read or
+used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
