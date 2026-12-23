@@ -9134,6 +9134,30 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a067843.R1.H1 — totient(2q−3)+3 ≠ q for prime q ≡ 3 mod 4, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a067843.R1.H1
+- Files: `math/oeis-a067843.R1.H1/A067843Subcases.lean`,
+  `math/oeis-a067843.R1.H1/README.md`,
+  `math/oeis-a067843.R1.H1/PR-body.md`
+
+Entry 302 is **explicitly non-progress**:
+conclusion for primes `q ≤ 5000`,
+`q % 4 = 3`, by a 5001-entry certificate
+table in twenty-one chunks of at most 250,
+kernel-checked validity and coverage
+(factorisation of `2 * q - 3`, own
+trial-division primality), plus criterion
+and necessary conditions. Full H1 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
