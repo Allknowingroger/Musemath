@@ -9065,6 +9065,29 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a065382.R1.H2.R1.H2 — prime between triangular numbers, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a065382.R1.H2.R1.H2
+- Files: `math/oeis-a065382.R1.H2.R1.H2/A065382SubSubcases.lean`,
+  `math/oeis-a065382.R1.H2.R1.H2/README.md`,
+  `math/oeis-a065382.R1.H2.R1.H2/PR-body.md`
+
+Entry 299 is **explicitly non-progress**:
+prime between `T_n` and `T_{n+1}` for
+`400 < n ≤ 2400`, by a 2000-entry
+Lucas-certificate table in eight chunks of
+250, kernel-checked validity and coverage,
+plus criteria and necessary conditions.
+Full stated step untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
