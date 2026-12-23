@@ -7625,6 +7625,35 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### OeisA7918.conjecture2.R2.H2 — prime-counting lower bound, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/OeisA7918.conjecture2.R2.H2
+- Files: `math/OeisA7918.conjecture2.R2.H2/A7918Subcases.lean`,
+  `math/OeisA7918.conjecture2.R2.H2/README.md`,
+  `math/OeisA7918.conjecture2.R2.H2/PR-body.md`
+
+Entry 237 is an explicitly **non-progress**
+subcase of H2 (`17 ≤ n` implies
+`n / log n ≤ primeCounting n`, Rosser-type):
+the conclusion for `n ≤ 100000` by 66
+checkpoints carrying prime segments (9592
+primes, own trial division primes `≤ 317`,
+soundness proved, kernel-checked in 17
+chunks) plus integer exp-bound checks
+`(512*K)^512 ≤ m*(512*K-M)^512` giving
+`M/K ≤ log m`; a checkpoint criterion;
+necessary conditions (`n ≤ π n * log n`,
+`7 ≤ π n`).  `n > 100000` outside the
+criterion and the full H2 are untouched.
+Definitions are standard.  Crowding
+unverified; handoffs/reviews not read or
+used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
