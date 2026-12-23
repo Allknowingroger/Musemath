@@ -7986,6 +7986,30 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a256855.R1.H2 — pentagonal representation, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a256855.R1.H2
+- Files: `math/oeis-a256855.R1.H2/A256855Subcases.lean`,
+  `math/oeis-a256855.R1.H2/README.md`,
+  `math/oeis-a256855.R1.H2/PR-body.md`
+
+Entry 250 is an explicitly **non-progress**
+subcase of H2 (every `n` is
+`x(3x-1)/2 + y(3y-1) + z(3z+1)/2`), chosen under
+an easy-problem steer: the conclusion for
+`n ≤ 5000` by a 5001-entry certificate table
+(twenty-one chunks, kernel-checked); pentagonal
+criteria; necessary conditions. `n > 5000`
+outside the criteria and the full H2 are
+untouched. Definitions are standard. Crowding
+unverified; handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
