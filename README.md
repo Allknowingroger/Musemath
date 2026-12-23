@@ -8467,6 +8467,25 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### mo-331984.R2.H2 — Goldbach form, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mo-331984.R2.H2
+- Files: `math/mo-331984.R2.H2/Mo331984Subcases.lean`,
+  `math/mo-331984.R2.H2/README.md`,
+  `math/mo-331984.R2.H2/PR-body.md`
+
+Entry 271 is **explicitly non-progress**:
+conclusion for `16384 ≤ idx ≤ 21383` by a
+5000-entry witness table, plus criteria and
+necessary conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
