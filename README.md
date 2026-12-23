@@ -8506,6 +8506,26 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a008621.R1.H2 — primes either side of n², subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a008621.R1.H2
+- Files: `math/oeis-a008621.R1.H2/A008621Subcases.lean`,
+  `math/oeis-a008621.R1.H2/README.md`,
+  `math/oeis-a008621.R1.H2/PR-body.md`
+
+Entry 273 is **explicitly non-progress**:
+primes between `n*(n-1)`, `n^2`, `n*(n+1)` for
+`300 < n ≤ 500` by a 200-entry witness table,
+plus criteria and necessary conditions. Full
+H2 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
