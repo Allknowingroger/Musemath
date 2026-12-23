@@ -8589,6 +8589,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### OeisA109908.conjecture.R1.H3 — pronic prime witness, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/OeisA109908.conjecture.R1.H3
+- Files: `math/OeisA109908.conjecture.R1.H3/A109908Subcases.lean`,
+  `math/OeisA109908.conjecture.R1.H3/README.md`,
+  `math/OeisA109908.conjecture.R1.H3/PR-body.md`
+
+Entry 277 is **explicitly non-progress**:
+witness `u < t`, prime `p` with
+`p + 1 + u * (u + 1) = t * (t + 1)` under the
+stated non-primality hypotheses, for `t ≤ 5000`,
+by a 4999-entry certificate table (Lucas prime
+certificates), plus criteria and necessary
+bounds. Full H3 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
