@@ -8567,6 +8567,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a350088.R1.H3 — fourth-power representation, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a350088.R1.H3
+- Files: `math/oeis-a350088.R1.H3/A350088Subcases.lean`,
+  `math/oeis-a350088.R1.H3/README.md`,
+  `math/oeis-a350088.R1.H3/PR-body.md`
+
+Entry 276 is **explicitly non-progress**:
+representation
+`n = t ^ 2 + w ^ 4 + 2 * x ^ 4 + 4 * y ^ 4 + c * z ^ 4`
+(`c = 7` or `11`, parity condition) for
+`128 < n ≤ 5000`, `n % 16 ≠ 0`, non-square `n`, by
+a 9744-entry witness table, plus families and
+necessary bounds. Full H3 untouched. Crowding
+unverified; handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
