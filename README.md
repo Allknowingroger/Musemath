@@ -8429,6 +8429,25 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### mse-4571438.R1.H2 — odd-prime decomposition, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mse-4571438.R1.H2
+- Files: `math/mse-4571438.R1.H2/Mse4571438Subcases.lean`,
+  `math/mse-4571438.R1.H2/README.md`,
+  `math/mse-4571438.R1.H2/PR-body.md`
+
+Entry 269 is **explicitly non-progress**:
+conclusion for primes `30000 < q ≤ 35000` by a
+5000-entry certificate table, plus criteria and
+necessary conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
