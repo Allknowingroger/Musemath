@@ -8654,6 +8654,26 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a308416.R1.H2 — prime with 2p+m square, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a308416.R1.H2
+- Files: `math/oeis-a308416.R1.H2/A308416Subcases.lean`,
+  `math/oeis-a308416.R1.H2/README.md`,
+  `math/oeis-a308416.R1.H2/PR-body.md`
+
+Entry 280 is **explicitly non-progress**:
+prime `p` with `2p+m` a square for
+`m ≤ 10000`, `m % 4 = 3`, by a 10001-entry
+witness table, plus an infinite family and
+necessary conditions. Full H2 untouched. Crowding
+unverified; handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
