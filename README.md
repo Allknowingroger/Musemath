@@ -10158,6 +10158,30 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a245203.R1.H2.R1.H2 — prime pair 4(n±k)+3, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a245203.R1.H2.R1.H2
+- Files: `math/oeis-a245203.R1.H2.R1.H2/A245203Subcases.lean`,
+  `math/oeis-a245203.R1.H2.R1.H2/README.md`,
+  `math/oeis-a245203.R1.H2.R1.H2/PR-body.md`
+
+Entry 342 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+digit-product, Mersenne-exponent,
+Giuga/Carmichael-type and Beal-step candidates
+analysed/searched, no full proof):
+the stated H2 conclusion for
+`1150 < n ≤ 3150`, by a 2000-entry
+kernel-checked witness table, plus criterion
+and necessary conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
