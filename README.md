@@ -10334,6 +10334,31 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a242442.R1.H2.R1.H2 — ternary quadratic form representation, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a242442.R1.H2.R1.H2
+- Files: `math/oeis-a242442.R1.H2.R1.H2/A242442H2Subcases.lean`,
+  `math/oeis-a242442.R1.H2.R1.H2/README.md`,
+  `math/oeis-a242442.R1.H2.R1.H2/PR-body.md`
+
+Entry 349 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+exponential-sum, cubic/Pell, pronic-product,
+floor-iteration and sigma-equation candidates
+analysed/searched, no full proof):
+the stated H2 conclusion for even
+`2000 < n ≤ 6000`, by a 2000-entry
+kernel-checked witness table, plus criterion
+and necessary bounds. Full H2
+untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
