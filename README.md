@@ -9963,6 +9963,31 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a391563.R2.H1 — prime plus reversed prime, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a391563.R2.H1
+- Files: `math/oeis-a391563.R2.H1/A391563Subcases.lean`,
+  `math/oeis-a391563.R2.H1/README.md`,
+  `math/oeis-a391563.R2.H1/PR-body.md`
+
+Entry 334 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches
+a-h; Fermat-factor, abundancy-doubling,
+Zeckendorf and cubes candidates
+analysed/searched, no full proof): the
+stated H1 conclusion for even
+`12 ≤ n ≤ 4010`, by a 2000-entry
+kernel-checked witness table, plus
+criterion and necessary conditions.
+Full H1 untouched. Crowding unverified;
+handoffs/reviews not read or used;
+nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
