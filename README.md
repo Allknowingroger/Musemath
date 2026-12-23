@@ -8132,6 +8132,31 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### SternPrime.isSternPrime_iff.R1.H1.R2.H2 — prime minus 18b² prime, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/SternPrime.isSternPrime_iff.R1.H1.R2.H2
+- Files: `math/SternPrime.isSternPrime_iff.R1.H1.R2.H2/SternPrimeStepSubcases.lean`,
+  `math/SternPrime.isSternPrime_iff.R1.H1.R2.H2/README.md`,
+  `math/SternPrime.isSternPrime_iff.R1.H1.R2.H2/PR-body.md`
+
+Entry 256 is an explicitly **non-progress**
+subcase of H2 (prime `q > 1493`, `q % 3 = 2`,
+excluded forms, implies `b > 0` with
+`(18*b^2) % 5 ≠ q % 5` and `q - 18*b^2` prime),
+chosen under an easy-problem steer: conclusion
+for `q ≤ 5000` by a 3507-entry certificate table
+in fifteen chunks of at most 250, kernel-checked;
+criteria `b = 1, 2`; necessary conditions.
+`q > 5000` and the full H2 are untouched.
+Definitions are standard. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
