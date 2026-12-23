@@ -8368,6 +8368,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### UntouchableNumber.unique_odd_untouchable_conjecture.R1.H2.R2.H1 — prime pair, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/UntouchableNumber.unique_odd_untouchable_conjecture.R1.H2.R2.H1
+- Files: `math/UntouchableNumber.unique_odd_untouchable_conjecture.R1.H2.R2.H1/UntouchableSubcases.lean`,
+  `math/UntouchableNumber.unique_odd_untouchable_conjecture.R1.H2.R2.H1/README.md`,
+  `math/UntouchableNumber.unique_odd_untouchable_conjecture.R1.H2.R2.H1/PR-body.md`
+
+Entry 266 is **explicitly non-progress**: H1
+conclusion for `129 <= m <= 5128`, `m % 4 = 1`
+by a 5000-entry witness table in twenty chunks
+of 250, kernel-checked validity and coverage,
+plus criteria and necessary conditions.
+Full H1 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
