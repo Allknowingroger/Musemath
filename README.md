@@ -9291,6 +9291,31 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a228430.R1.H2 — prime values x^4/x^3 + triangular, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a228430.R1.H2
+- Files: `math/oeis-a228430.R1.H2/A228430Subcases.lean`,
+  `math/oeis-a228430.R1.H2/README.md`,
+  `math/oeis-a228430.R1.H2/PR-body.md`
+
+Entry 309 is **explicitly non-progress**
+(fallback after a bounded genuine-solve
+attempt under the user's 2026-12-23
+"Try harder to genuinely solve the
+problem" steer): both conjuncts for
+`300 < n ≤ 2300` by a 2000-entry
+certificate table, kernel-checked
+validity and coverage, plus criterion
+and necessary bounds. Full H2 untouched.
+Crowding unverified; handoffs/reviews
+not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
