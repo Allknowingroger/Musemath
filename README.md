@@ -10182,6 +10182,31 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### wpc-four-prime-squares.R1.H1 — four prime squares, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/wpc-four-prime-squares.R1.H1
+- Files: `math/wpc-four-prime-squares.R1.H1/FourPrimeSquaresSubcases.lean`,
+  `math/wpc-four-prime-squares.R1.H1/README.md`,
+  `math/wpc-four-prime-squares.R1.H1/PR-body.md`
+
+Entry 343 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+Wolstenholme-converse, factorial-residue,
+sigma-existential and exact-prime-gap
+candidates analysed/searched, no full proof):
+the stated H1 conclusion for
+`n = 48 * t + 4`, `1 ≤ t ≤ 2000`, by a
+2000-entry kernel-checked witness table, plus
+criterion and necessary conditions. Full H1
+untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
