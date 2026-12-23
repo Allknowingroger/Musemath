@@ -7962,6 +7962,30 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a083382.R1.H2.R1.H2 — prime between multiples, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a083382.R1.H2.R1.H2
+- Files: `math/oeis-a083382.R1.H2.R1.H2/A083382Subcases.lean`,
+  `math/oeis-a083382.R1.H2.R1.H2/README.md`,
+  `math/oeis-a083382.R1.H2.R1.H2/PR-body.md`
+
+Entry 249 is an explicitly **non-progress**
+subcase of H2 (`60 < n`, `2 ≤ row < n` gives a
+prime in `(row * n, (row + 1) * n]`), chosen under
+an easy-problem steer: the conclusion for
+`60 < n ≤ 150`, all rows, by a 90-entry certificate
+table (nine chunks, kernel-checked); endpoint
+criteria; necessary conditions (witness odd).
+`n > 150` outside the criteria and the full H2 are
+untouched. Definitions are standard. Crowding
+unverified; handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
