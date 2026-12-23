@@ -9400,6 +9400,34 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a360821.R1.H2.R1.H1 — prime b²+1 above a, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a360821.R1.H2.R1.H1
+- Files: `math/oeis-a360821.R1.H2.R1.H1/A360821Subcases.lean`,
+  `math/oeis-a360821.R1.H2.R1.H1/README.md`,
+  `math/oeis-a360821.R1.H2.R1.H1/PR-body.md`
+
+Entry 313 is **explicitly non-progress**
+(fallback after a bounded genuine-solve
+attempt under the user's 2026-12-23
+"Try harder to genuinely solve the
+problem" steer; eight scout batches,
+mo-375295 scaling search empty,
+oeis-a110073 structural analysis
+incomplete, no elementary full proof
+found): conclusion for `a ≤ 2000` by a
+2001-entry Lucas-certificate table,
+kernel-checked validity and coverage,
+plus criterion and necessary condition.
+Full H1 untouched. Crowding unverified;
+handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
