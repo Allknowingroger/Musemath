@@ -8674,6 +8674,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a271714.R1.H2 — four squares, square linear form, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a271714.R1.H2
+- Files: `math/oeis-a271714.R1.H2/A271714Subcases.lean`,
+  `math/oeis-a271714.R1.H2/README.md`,
+  `math/oeis-a271714.R1.H2/PR-body.md`
+
+Entry 281 is **explicitly non-progress**:
+four-squares representation with square
+`(10w+5x)^2 + (12y+36z)^2` for
+`300 < n ≤ 10000`, by a 9700-entry witness
+table, plus a criterion, an infinite family
+and necessary bounds. Full H2 untouched.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
