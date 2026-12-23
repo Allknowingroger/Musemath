@@ -8820,6 +8820,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a329931.R2.H1.R1.H2 — prime between n³−n and n³, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a329931.R2.H1.R1.H2
+- Files: `math/oeis-a329931.R2.H1.R1.H2/OeisA329931Subcases.lean`,
+  `math/oeis-a329931.R2.H1.R1.H2/README.md`,
+  `math/oeis-a329931.R2.H1.R1.H2/PR-body.md`
+
+Entry 288 is **explicitly non-progress**:
+conclusion for `15 ≤ n ≤ 50` by a 36-entry
+witness table in chunks of 9, kernel-checked
+validity and coverage, own trial-division
+primality, plus criterion and necessary
+conditions. Full H2 untouched. Crowding
+unverified; handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
