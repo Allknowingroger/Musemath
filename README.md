@@ -8010,6 +8010,30 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### Brocard.brocard_conjecture.R1.H1 — prime between x^2 and x(x+1), subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/Brocard.brocard_conjecture.R1.H1
+- Files: `math/Brocard.brocard_conjecture.R1.H1/BrocardH1Subcases.lean`,
+  `math/Brocard.brocard_conjecture.R1.H1/README.md`,
+  `math/Brocard.brocard_conjecture.R1.H1/PR-body.md`
+
+Entry 251 is an explicitly **non-progress**
+subcase of H1 (prime `p`, `x^2 < p < x*(x+1)` for
+`x ≥ 2`), chosen under an easy-problem steer:
+the conclusion for `2 ≤ x ≤ 500` by a 499-entry
+witness table (two chunks, kernel-checked, own
+trial-division primality); criteria; necessary
+conditions. `x > 500` outside the criteria and
+the full H1 are untouched. Definitions are
+standard. Crowding unverified; handoffs/reviews
+not read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
