@@ -8799,6 +8799,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### OeisA262781.conjecture_2.R2.H2 — three primes with square-plus-totient representation, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/OeisA262781.conjecture_2.R2.H2
+- Files: `math/OeisA262781.conjecture_2.R2.H2/OeisA262781Subcases.lean`,
+  `math/OeisA262781.conjecture_2.R2.H2/README.md`,
+  `math/OeisA262781.conjecture_2.R2.H2/PR-body.md`
+
+Entry 287 is **explicitly non-progress**:
+conclusion for `5948 < n ≤ 10948` by a 5000-entry
+witness table in chunks of 250, kernel-checked
+validity and coverage, own trial-division
+primality, plus criterion and necessary bounds.
+Full H2 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
