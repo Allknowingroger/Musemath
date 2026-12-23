@@ -7934,6 +7934,34 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### OeisA234809.conjecture.R1.H2.R2.H1 — prime-pair representation, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/OeisA234809.conjecture.R1.H2.R2.H1
+- Files: `math/OeisA234809.conjecture.R1.H2.R2.H1/A234809Subcases.lean`,
+  `math/OeisA234809.conjecture.R1.H2.R2.H1/README.md`,
+  `math/OeisA234809.conjecture.R1.H2.R2.H1/PR-body.md`
+
+Entry 248 is an explicitly **non-progress**
+subcase of H1 (even `4000 < n` gives `m > 0`
+with `m ^ 2 / 2 ≤ n`, `n - (2 * m - 1)` prime
+and `4 * m - 1` prime): the conclusion for
+even `n ≤ 20000` by a 16000-entry certificate
+table (thirty-two chunks of 500, kernel-checked);
+families `n = p + 3` / `n = p + 5` for odd
+prime `p`; a criterion; necessary conditions
+`m ^ 2 ≤ 2 * n + 1`, `2 * m - 1 < n`,
+`(4 * m - 1) % 4 = 3`, `n - (2 * m - 1)` odd.
+Even `n > 20000` outside the families/criterion
+and the full H1 are untouched. Definitions are
+standard. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
