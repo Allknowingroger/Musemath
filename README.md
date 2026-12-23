@@ -8059,6 +8059,31 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### mse-1803721.R1.H2 — n² ∤ 3ⁿ+2ⁿ+1 under small-factor hypotheses, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mse-1803721.R1.H2
+- Files: `math/mse-1803721.R1.H2/Mse1803721Subcases.lean`,
+  `math/mse-1803721.R1.H2/README.md`,
+  `math/mse-1803721.R1.H2/PR-body.md`
+
+Entry 253 is an explicitly **non-progress**
+subcase of H2 (`¬ n ^ 2 ∣ 3 ^ n + 2 ^ n + 1` for
+odd `n > 1`, `9 ∤ n`, not a prime power, no prime
+factor in `[5, 128)`), chosen under an
+easy-problem steer: the conclusion for `n ≤ 2000`
+by eight kernel-checked powmod-checker chunks of
+250; prime-divisor criterion; necessary
+conditions. `n > 2000` outside the criterion and
+the full H2 are untouched. Definitions are
+standard. Crowding unverified; handoffs/reviews
+not read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
