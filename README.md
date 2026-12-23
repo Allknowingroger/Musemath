@@ -8863,6 +8863,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a306400.R1.H2 — prime q with p+q²±1 prime, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a306400.R1.H2
+- Files: `math/oeis-a306400.R1.H2/OeisA306400Subcases.lean`,
+  `math/oeis-a306400.R1.H2/README.md`,
+  `math/oeis-a306400.R1.H2/PR-body.md`
+
+Entry 290 is **explicitly non-progress**:
+conclusion for `1000 < p ≤ 1492` by a
+492-entry witness table in chunks of 123,
+kernel-checked validity and coverage, own
+trial-division primality, plus criterion and
+necessary conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
