@@ -9889,6 +9889,31 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a022552.R1.H2 — two squares and a cube, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a022552.R1.H2
+- Files: `math/oeis-a022552.R1.H2/A022552Subcases.lean`,
+  `math/oeis-a022552.R1.H2/README.md`,
+  `math/oeis-a022552.R1.H2/PR-body.md`
+
+Entry 331 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches
+a–h; Giuga-sum, zero-digit, prime-step,
+union-closed, mex-array and Sidon
+candidates analysed/searched, no full
+proof): the stated H2 conclusion for
+`500 < n ≤ 2500`, by a 2000-entry
+kernel-checked witness table, plus
+criterion and necessary bounds.
+Full H2 untouched. Crowding unverified;
+handoffs/reviews not read or used;
+nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
