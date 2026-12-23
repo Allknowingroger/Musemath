@@ -8389,6 +8389,26 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a181715.R1.H1 — Cunningham chain, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a181715.R1.H1
+- Files: `math/oeis-a181715.R1.H1/A181715Subcases.lean`,
+  `math/oeis-a181715.R1.H1/README.md`,
+  `math/oeis-a181715.R1.H1/PR-body.md`
+
+Entry 267 is **explicitly non-progress**:
+conclusion for `L <= 7` with explicit witness
+`p = 16651` (seven chain primes), plus
+necessary conditions and the recurrence.
+Full H1 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
