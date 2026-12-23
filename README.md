@@ -8737,6 +8737,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a387947.R2.H1 — factor/prime witness, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a387947.R2.H1
+- Files: `math/oeis-a387947.R2.H1/A387947Subcases.lean`,
+  `math/oeis-a387947.R2.H1/README.md`,
+  `math/oeis-a387947.R2.H1/PR-body.md`
+
+Entry 284 is **explicitly non-progress**:
+conclusion for `100 < n ≤ 5000` under the
+stated hypotheses by a 5001-entry certificate
+table in chunks of at most 250, kernel-checked
+validity and coverage, plus criterion and
+necessary conditions. Full H1 untouched.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
