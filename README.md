@@ -8526,6 +8526,26 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### Dickson.infinite_cousin_primes.R1.H2 — cousin-prime pairs, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/Dickson.infinite_cousin_primes.R1.H2
+- Files: `math/Dickson.infinite_cousin_primes.R1.H2/DicksonCousinSubcases.lean`,
+  `math/Dickson.infinite_cousin_primes.R1.H2/README.md`,
+  `math/Dickson.infinite_cousin_primes.R1.H2/PR-body.md`
+
+Entry 274 is **explicitly non-progress**:
+cousin-prime pair `6 * k + 1`, `6 * k + 5` with
+`k ≥ N` for `N ≤ 2000` by a 2001-entry witness
+table, plus criteria and necessary conditions.
+Full H2 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
