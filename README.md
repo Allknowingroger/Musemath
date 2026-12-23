@@ -7875,6 +7875,35 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a005843.R2.H2.R2.H1 — minFac cube, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a005843.R2.H2.R2.H1
+- Files: `math/oeis-a005843.R2.H2.R2.H1/A005843Subcases.lean`,
+  `math/oeis-a005843.R2.H2.R2.H1/README.md`,
+  `math/oeis-a005843.R2.H2.R2.H1/PR-body.md`
+
+Entry 246 is an explicitly **non-progress**
+subcase of H1 (`51 < n` gives a prime `p ≤ n`
+with `2 * n < (2 * n - p).minFac ^ 3`): the
+conclusion for `n ≤ 10000` by a 9949-entry
+certificate table (twenty chunks of at most
+500, kernel-checked, witness `p ≤ 173`,
+`2 * n - p` prime); criterion `2 * n - p`
+prime with cube exceeding `2 * n`; necessary
+conditions `1 < 2 * n - p`, every prime
+divisor `q` of `2 * n - p` has `2 * n < q ^ 3`,
+and `p` odd gives `2 * n - p` odd.
+`n > 10000` outside the criterion and the
+full H1 are untouched. Definitions are
+standard. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
