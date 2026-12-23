@@ -9838,6 +9838,32 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### Oppermann.oppermann_conjecture.R1.H2.R1.H2 — Oppermann prime intervals, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/Oppermann.oppermann_conjecture.R1.H2.R1.H2
+- Files: `math/Oppermann.oppermann_conjecture.R1.H2.R1.H2/OppermannSubcases.lean`,
+  `math/Oppermann.oppermann_conjecture.R1.H2.R1.H2/README.md`,
+  `math/Oppermann.oppermann_conjecture.R1.H2.R1.H2/PR-body.md`
+
+Entry 329 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches
+a–h; central-binomial residue,
+Euler-pseudoprime, covering-set, repunit
+and digit-product candidates
+analysed/searched, no full proof): the
+stated H2 conclusion for
+`1000 ≤ m ≤ 1999`, by a 1000-entry
+kernel-checked Lucas-certificate table,
+plus criteria and necessary conditions.
+Full H2 untouched. Crowding unverified;
+handoffs/reviews not read or used;
+nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
