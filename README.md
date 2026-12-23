@@ -8409,6 +8409,26 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a308376.R2.H1 — inverse pair, square sum, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a308376.R2.H1
+- Files: `math/oeis-a308376.R2.H1/A308376Subcases.lean`,
+  `math/oeis-a308376.R2.H1/README.md`,
+  `math/oeis-a308376.R2.H1/PR-body.md`
+
+Entry 268 is **explicitly non-progress**:
+conclusion for primes `p <= 5000` outside
+`{2,5,7,11,43,79}` by a 4999-entry certificate
+table, plus criteria and necessary conditions.
+Full H1 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
