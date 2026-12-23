@@ -7765,6 +7765,33 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a065382.R1.H2 — prime between triangular numbers, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a065382.R1.H2
+- Files: `math/oeis-a065382.R1.H2/A065382Subcases.lean`,
+  `math/oeis-a065382.R1.H2/README.md`,
+  `math/oeis-a065382.R1.H2/PR-body.md`
+
+Entry 242 is an explicitly **non-progress**
+subcase of H2 (`250 < n` implies a prime
+`p` with `T_n < p ≤ T_{n+1}`): the conclusion
+for `250 < n ≤ 10000` by a 9750-entry
+Lucas-certificate table (twenty chunks,
+kernel-checked; witnesses with `p − 1`
+5000-smooth); `T_{n+1}`-prime and
+`T_n + 1`-prime criteria; necessary
+conditions (`p` odd, `p ≤ T_n + n + 1`).
+`n > 10000` outside the criteria and the
+full H2 are untouched. Definitions are
+standard. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
