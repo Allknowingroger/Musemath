@@ -9088,6 +9088,30 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a079853.R1.H2 — factorial congruence forces p ≡ 3 mod 8, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a079853.R1.H2
+- Files: `math/oeis-a079853.R1.H2/A079853Subcases.lean`,
+  `math/oeis-a079853.R1.H2/README.md`,
+  `math/oeis-a079853.R1.H2/PR-body.md`
+
+Entry 300 is **explicitly non-progress**:
+conclusion for primes `p ≤ 2000`, by a
+2001-entry certificate table in nine chunks
+of at most 250, kernel-checked validity and
+coverage (own factorial-modulo checker,
+soundness proved), plus examples
+`p = 3, 11, 107` and necessary conditions.
+Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
