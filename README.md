@@ -9914,6 +9914,31 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a046927.R1.H1.R1.H2 — odd n as p + 2q, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a046927.R1.H1.R1.H2
+- Files: `math/oeis-a046927.R1.H1.R1.H2/A046927Subcases.lean`,
+  `math/oeis-a046927.R1.H1.R1.H2/README.md`,
+  `math/oeis-a046927.R1.H1.R1.H2/PR-body.md`
+
+Entry 332 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches
+a-h; fractional-part, sigma-sigma,
+abundancy and bounded-squares candidates
+analysed/searched, no full proof): the
+stated H2 conclusion for odd
+`5000 < n ≤ 8999`, by a 2000-entry
+kernel-checked witness table, plus
+criterion and necessary conditions.
+Full H2 untouched. Crowding unverified;
+handoffs/reviews not read or used;
+nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
