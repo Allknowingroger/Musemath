@@ -7904,6 +7904,36 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a350021.R2.H1 — fourth-power representation, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a350021.R2.H1
+- Files: `math/oeis-a350021.R2.H1/A350021Subcases.lean`,
+  `math/oeis-a350021.R2.H1/README.md`,
+  `math/oeis-a350021.R2.H1/PR-body.md`
+
+Entry 247 is an explicitly **non-progress**
+subcase of H1 (`0 < n`, `¬ 4 ∣ n` gives
+`w z s k` with `2 ^ k ≤ s` and
+`2 * n = 2 * w ^ 4 + s ^ 2 + (2 ^ k) ^ 2 +
+2 * z ^ 2`): the conclusion for `n ≤ 20000`
+by a 20000-entry certificate table (forty
+chunks of 500, kernel-checked); families
+`n = z ^ 2 + 4` (odd `z`) and `n = z ^ 2 + 5`
+(even `z`); criteria `n = z ^ 2 + 4` /
+`n = z ^ 2 + 5`; necessary conditions
+`w ^ 4 ≤ n`, `z ^ 2 ≤ n`, `s ^ 2 ≤ 2 * n`,
+`(2 ^ k) ^ 2 ≤ 2 * n`, `1 ≤ k → Even s`.
+`n > 20000` outside the families/criteria and
+the full H1 are untouched. Definitions are
+standard. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
