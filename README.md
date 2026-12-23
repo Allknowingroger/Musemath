@@ -9706,6 +9706,33 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a160325.R1.H2.R1.H2 — ternary form representation subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a160325.R1.H2.R1.H2
+- Files: `math/oeis-a160325.R1.H2.R1.H2/A160325H2.lean`,
+  `math/oeis-a160325.R1.H2.R1.H2/README.md`,
+  `math/oeis-a160325.R1.H2.R1.H2/PR-body.md`
+
+Entry 324 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches;
+exponential Diophantine, factorial-sum,
+Mersenne-squarefree and
+`3^(2^k)+2^(2^k)` candidates analysed and
+searched, no elementary full proof):
+conclusion of the stated H2 for
+`350 < n ≤ 2350` by a 2000-entry witness
+table in eight chunks of 250,
+kernel-checked validity and coverage, plus
+exact criterion and necessary bounds. Full
+H2 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
