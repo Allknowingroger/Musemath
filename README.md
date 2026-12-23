@@ -9112,6 +9112,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a087952.R1.H2 — prime p ≡ 1 mod n between n² and 2n², subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a087952.R1.H2
+- Files: `math/oeis-a087952.R1.H2/A087952Subcases.lean`,
+  `math/oeis-a087952.R1.H2/README.md`,
+  `math/oeis-a087952.R1.H2/PR-body.md`
+
+Entry 301 is **explicitly non-progress**:
+conclusion for `250 < n ≤ 750`, by a
+500-entry Lucas-certificate table in two
+chunks of 250, kernel-checked validity and
+coverage, plus criteria and necessary
+conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
