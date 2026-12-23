@@ -8108,6 +8108,30 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a230494.R1.H1 — 2y²−1 = b^k forces y = 78, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a230494.R1.H1
+- Files: `math/oeis-a230494.R1.H1/A230494Subcases.lean`,
+  `math/oeis-a230494.R1.H1/README.md`,
+  `math/oeis-a230494.R1.H1/PR-body.md`
+
+Entry 255 is an explicitly **non-progress**
+subcase of H1 (`1 < y`, `b` prime, `3 ≤ k`,
+`2*y^2-1 = b^k` implies `y = 78`), chosen under
+an easy-problem steer: the conclusion for
+`y ≤ 5000` by a 4999-entry cube-bound/`p^4`
+certificate table in twenty chunks of at most
+250, kernel-checked; instance `y = 78`, `b = 23`,
+`k = 3`; necessary conditions. `y > 5000` and the
+full H1 are untouched. Definitions are standard.
+Crowding unverified; handoffs/reviews not read or
+used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
