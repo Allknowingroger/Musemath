@@ -7654,6 +7654,33 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### mo-461569.R2.H1.R1.H1 — exponential Diophantine, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mo-461569.R2.H1.R1.H1
+- Files: `math/mo-461569.R2.H1.R1.H1/Mo461569Subcases.lean`,
+  `math/mo-461569.R2.H1.R1.H1/README.md`,
+  `math/mo-461569.R2.H1.R1.H1/PR-body.md`
+
+Entry 238 is an explicitly **non-progress**
+subcase of H1 (`125167 < m`, `2 ≤ P, Q`
+implies `(3m)^2 ≠ 10^P + 10^Q + 16`):
+`P = Q` impossible for `m ≥ 2`; necessary
+conditions (`m` even, `P, Q` not both even,
+`m % 1000` in an 8-residue set); the
+conclusion for `m ≤ 150000` by a 200-entry
+candidate table in ten chunks,
+kernel-checked validity and coverage.
+`m > 150000` with `P ≠ Q` and the full H1
+are untouched.  Definitions are standard.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
