@@ -8084,6 +8084,30 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a219026.R1.H1 — prime p with 2n−p and 2n+p−2 prime, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a219026.R1.H1
+- Files: `math/oeis-a219026.R1.H1/A219026Subcases.lean`,
+  `math/oeis-a219026.R1.H1/README.md`,
+  `math/oeis-a219026.R1.H1/PR-body.md`
+
+Entry 254 is an explicitly **non-progress**
+subcase of H1 (odd `n > 150` has a prime `p ≤ n`
+with `2*n - p` and `2*n + p - 2` prime), chosen
+under an easy-problem steer: the conclusion for
+odd `n ≤ 5000` by a 4850-entry certificate table
+in twenty chunks of at most 250, kernel-checked;
+`p = 3`/`p = 5` criteria; necessary conditions.
+`n > 5000` outside the criteria and the full H1
+are untouched. Definitions are standard.
+Crowding unverified; handoffs/reviews not read or
+used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
