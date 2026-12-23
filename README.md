@@ -8633,6 +8633,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a283273.R1.H2.R1.H2 — three squares with linear form, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a283273.R1.H2.R1.H2
+- Files: `math/oeis-a283273.R1.H2.R1.H2/A283273Subcases.lean`,
+  `math/oeis-a283273.R1.H2.R1.H2/README.md`,
+  `math/oeis-a283273.R1.H2.R1.H2/PR-body.md`
+
+Entry 279 is **explicitly non-progress**:
+`n = x^2+y^2+z^2` with `x+2y+3z` a square or
+twice a square, for `300 < n ≤ 10000`,
+`n % 8 = 2 ∨ n % 8 = 6`, by a 9700-entry
+witness table, plus an infinite family and
+necessary bounds. Full H2 untouched. Crowding
+unverified; handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
