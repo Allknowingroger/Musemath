@@ -9248,6 +9248,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a005563.R1.H2 — Brocard n² ≠ k!+1, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a005563.R1.H2
+- Files: `math/oeis-a005563.R1.H2/A005563Subcases.lean`,
+  `math/oeis-a005563.R1.H2/README.md`,
+  `math/oeis-a005563.R1.H2/PR-body.md`
+
+Entry 307 is **explicitly non-progress**:
+conclusion for `8 ≤ k ≤ 500` by a
+493-entry modulus-certificate table,
+kernel-checked validity and coverage,
+plus criterion, necessary conditions and
+sharpness examples. Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
