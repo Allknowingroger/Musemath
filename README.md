@@ -7821,6 +7821,34 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a213523.R1.H2 — three squares with congruence conditions, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a213523.R1.H2
+- Files: `math/oeis-a213523.R1.H2/A213523Subcases.lean`,
+  `math/oeis-a213523.R1.H2/README.md`,
+  `math/oeis-a213523.R1.H2/PR-body.md`
+
+Entry 244 is an explicitly **non-progress**
+subcase of H2 (`n > 273118` gives
+`40n + 27 = x^2 + y^2 + z^2` with
+`x, y, z ≥ -3`, each `≡ 7 [MOD 10]`): the
+conclusion for `273118 < n ≤ 293118` by a
+20000-entry certificate table (forty chunks
+of 500, kernel-checked); families
+`n = 5t^2 - 3t` and `n = 10s^2 - 3s`;
+endpoint criterion and necessary
+conditions. `n > 293118` outside the
+families/criterion and the full H2 are
+untouched. Definitions are standard.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
