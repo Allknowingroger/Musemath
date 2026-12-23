@@ -9541,6 +9541,34 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a083339.R1.H1 — Goldbach m = 0 mod 4, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a083339.R1.H1
+- Files: `math/oeis-a083339.R1.H1/A083339Subcases.lean`,
+  `math/oeis-a083339.R1.H1/README.md`,
+  `math/oeis-a083339.R1.H1/PR-body.md`
+
+Entry 318 is **explicitly non-progress**
+(fallback after a bounded genuine-solve
+attempt under the user's 2026-12-23
+"Try harder to genuinely solve the
+problem" steer; eight scout batches,
+oeis-a387947/oeis-a007366/Erdos324
+analysed and searched, no elementary full
+proof found): conclusion for
+`6 ≤ m ≤ 4004`, `m % 4 = 0` by a
+1000-entry certificate table, kernel-checked
+validity and coverage, plus criterion and
+necessary conditions. Full H1 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
