@@ -10257,6 +10257,32 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a282135.R1.H2.R1.H1 — prime pair summing to 6k, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a282135.R1.H2.R1.H1
+- Files: `math/oeis-a282135.R1.H2.R1.H1/A282135H1.lean`,
+  `math/oeis-a282135.R1.H2.R1.H1/README.md`,
+  `math/oeis-a282135.R1.H2.R1.H1/PR-body.md`
+
+Entry 346 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+radical-bound, Egyptian-fraction, square-
+condition, recurrence, product-equation and
+prime-step candidates analysed/searched, no
+full proof):
+the stated H1 conclusion for
+`2 ≤ k ≤ 2001`, by a 2000-entry
+kernel-checked witness table, plus criterion
+and necessary bounds. Full H1
+untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
