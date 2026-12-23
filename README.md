@@ -8611,6 +8611,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a339817.R1.H2 — totient divisibility, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a339817.R1.H2
+- Files: `math/oeis-a339817.R1.H2/A339817Subcases.lean`,
+  `math/oeis-a339817.R1.H2/README.md`,
+  `math/oeis-a339817.R1.H2/PR-body.md`
+
+Entry 278 is **explicitly non-progress**:
+`y * Nat.totient n ≠ n - 1` for composite
+squarefree `1 < n ≤ 5000`, by a 4999-entry
+certificate table (prime-divisor modulus test,
+five Carmichael exceptions handled directly),
+plus prime case and necessary conditions.
+Full H2 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
