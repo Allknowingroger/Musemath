@@ -7792,6 +7792,35 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a347865.R1.H2 — fourth powers plus restricted remainder, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a347865.R1.H2
+- Files: `math/oeis-a347865.R1.H2/A347865Subcases.lean`,
+  `math/oeis-a347865.R1.H2/README.md`,
+  `math/oeis-a347865.R1.H2/PR-body.md`
+
+Entry 243 is an explicitly **non-progress**
+subcase of H2 (odd `n` as `y^4 + 3z^4 + r`
+with every prime factor `p ≡ 5, 7 [MOD 8]`
+of `r` having even exponent): the conclusion
+for odd `n ≤ 20000` by a 10000-entry
+certificate table (twenty chunks of 500,
+kernel-checked; `r = (prod L) * b^2` with
+`L` allowed primes); a square-remainder
+criterion and families `n = 1 + 4t^2`,
+`n = 3 + 4t^2`; necessary conditions.
+Odd `n > 20000` outside the
+criterion/families and the full H2 are
+untouched. Definitions are standard.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
