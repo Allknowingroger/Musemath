@@ -8975,6 +8975,29 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### mo-144208.R1.H4 — power-sum equality, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mo-144208.R1.H4
+- Files: `math/mo-144208.R1.H4/Mo144208Subcases.lean`,
+  `math/mo-144208.R1.H4/README.md`,
+  `math/mo-144208.R1.H4/PR-body.md`
+
+Entry 295 is **explicitly non-progress**:
+conclusion for `5 ≤ n ≤ 30`, `1 ≤ a ≤ 5`,
+`2 ≤ b ≤ 5` by a 2600-entry
+modulus-certificate table in eleven chunks
+of at most 250, kernel-checked validity and
+coverage, plus identity family and necessary
+bound. Full H4 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
