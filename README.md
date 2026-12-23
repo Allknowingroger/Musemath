@@ -9760,6 +9760,32 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### Erdos307.erdos_307.R2.H1.R1.H1 — algebraic step, FULL proof (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/Erdos307.erdos_307.R2.H1.R1.H1
+- Files: `math/Erdos307.erdos_307.R2.H1.R1.H1/Erdos307H1.lean`,
+  `math/Erdos307.erdos_307.R2.H1.R1.H1/README.md`,
+  `math/Erdos307.erdos_307.R2.H1.R1.H1/PR-body.md`
+
+Entry 326 is a **full proof** of the stated
+H1 (genuine-solve steer, seven scout batches
+a–g, stopped on finding this tractable
+target; sigma-equation and polynomial
+candidates analysed, no claim): coprime
+`a b`, `0 < b ≤ a`, `1 < l`,
+`a² + b² < l(ab)`, `bc + ad = a² + b²` and
+`(l ∣ a ∧ l ∣ d) ∨ (l ∣ b ∧ l ∣ c)` imply
+`c = b`, by coprimality forcing `c = b + at`,
+`d + bt = a`, size giving `t < l`, and
+divisibility giving `l ∣ t`. Crowding
+unverified; handoffs/reviews not read or
+used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
