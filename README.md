@@ -9270,6 +9270,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### OeisA233544.conjecture_3.R1.H2.R1.H2 — sigma/totient prime value, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/OeisA233544.conjecture_3.R1.H2.R1.H2
+- Files: `math/OeisA233544.conjecture_3.R1.H2.R1.H2/A233544Subcases.lean`,
+  `math/OeisA233544.conjecture_3.R1.H2.R1.H2/README.md`,
+  `math/OeisA233544.conjecture_3.R1.H2.R1.H2/PR-body.md`
+
+Entry 308 is **explicitly non-progress**:
+conclusion for odd `401 < n ≤ 5401` by a
+2500-entry certificate table,
+kernel-checked validity and coverage,
+plus criterion and necessary bounds.
+Full H2 untouched. Crowding unverified;
+handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
