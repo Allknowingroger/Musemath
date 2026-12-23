@@ -7595,6 +7595,36 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a401805.R1.H2 — twin pair below a prime, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a401805.R1.H2
+- Files: `math/oeis-a401805.R1.H2/A401805Subcases.lean`,
+  `math/oeis-a401805.R1.H2/README.md`,
+  `math/oeis-a401805.R1.H2/PR-body.md`
+
+Entry 236 is an explicitly **non-progress**
+subcase of H2 (prime `p % 6 = 1`,
+`46807 < p`, implies a twin-prime pair
+`p - (3m+1)(3m+2)`, `+2` for some `m`):
+the conclusion for `p ≤ 200000` by a
+6583-entry witness table `(p, m)`,
+`m ≤ 134`, in twenty chunks, kernel-checked
+validity and coverage (own trial division
+primes `≤ 447`, soundness and completeness
+proved); `m = 0/1` criteria; necessary
+conditions (`9m^2 < p`, pair `≡ 5, 1
+[MOD 6]`, lower member `≥ 5`).
+`p > 200000` outside the criteria and the
+full H2 are untouched.  Definitions are
+standard.  Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
