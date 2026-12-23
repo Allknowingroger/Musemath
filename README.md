@@ -8715,6 +8715,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a074987.R1.H2.R1.H2.R1.H1 — totient witness, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a074987.R1.H2.R1.H2.R1.H1
+- Files: `math/oeis-a074987.R1.H2.R1.H2.R1.H1/A074987Subcases.lean`,
+  `math/oeis-a074987.R1.H2.R1.H2.R1.H1/README.md`,
+  `math/oeis-a074987.R1.H2.R1.H2.R1.H1/PR-body.md`
+
+Entry 283 is **explicitly non-progress**:
+totient witness `m ≠ n`, `m ≤ 2n` under the
+stated divisibility hypotheses plus
+`¬ 2197 ∣ n` and `¬ 157 ∣ n`, by the swap
+`169u ↦ 157u`, plus a criterion, necessary
+conditions and a non-vacuous example.
+Full H1 untouched.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
