@@ -10309,6 +10309,31 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a099019.R1.H1.R1.H2.R1.H2 — prime sum or difference for k divisible by 4, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a099019.R1.H1.R1.H2.R1.H2
+- Files: `math/oeis-a099019.R1.H1.R1.H2.R1.H2/A099019H2Subcases.lean`,
+  `math/oeis-a099019.R1.H1.R1.H2.R1.H2/README.md`,
+  `math/oeis-a099019.R1.H1.R1.H2.R1.H2/PR-body.md`
+
+Entry 348 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+totient-existential, 4-full sum, binomial
+minFac and totient-product candidates
+analysed/searched, no full proof):
+the stated H2 conclusion via sum for
+`303 < k ≤ 8300`, `k % 4 = 0`, by a 2000-entry
+kernel-checked witness table, plus criterion
+and necessary bounds. Full H2
+untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
