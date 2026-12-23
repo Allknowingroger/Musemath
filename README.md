@@ -10013,6 +10013,31 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a004642.R1.H1.R1.H2 — zero base-3 digit of 2^n, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a004642.R1.H1.R1.H2
+- Files: `math/oeis-a004642.R1.H1.R1.H2/A004642Subcases.lean`,
+  `math/oeis-a004642.R1.H1.R1.H2/README.md`,
+  `math/oeis-a004642.R1.H1.R1.H2/PR-body.md`
+
+Entry 336 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches
+a-h; sigma-primality, factorial-cube,
+primitive-root and Sidon candidates
+analysed/searched, no full proof): the
+stated H2 conclusion for `n ≤ 181520`
+with the listed residues mod 1458, by a
+2000-entry kernel-checked digit-position
+certificate table, plus criterion and
+necessary conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
