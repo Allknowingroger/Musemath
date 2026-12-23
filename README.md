@@ -9343,6 +9343,34 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### mo-273976.R1.H1 — Mersenne factorisation exponent ≤ 2, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mo-273976.R1.H1
+- Files: `math/mo-273976.R1.H1/Mo273976Subcases.lean`,
+  `math/mo-273976.R1.H1/README.md`,
+  `math/mo-273976.R1.H1/PR-body.md`
+
+Entry 311 is **explicitly non-progress**
+(fallback after a bounded genuine-solve
+attempt under the user's 2026-12-23
+"Try harder to genuinely solve the
+problem" steer; eight scout batches,
+counterexample search to `q ≤ 5,000,000`
+empty, structural order fact proved, no
+elementary full proof found): conclusion
+for prime `q ≤ 5000`, all primes `p`, by
+a 5001-entry certificate table,
+kernel-checked validity and coverage,
+plus criterion and necessary conditions.
+Full H1 untouched. Crowding unverified;
+handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
