@@ -9204,6 +9204,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### OeisA234642.conjecture.R2.H1 — Goldbach pair p+q=2t, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/OeisA234642.conjecture.R2.H1
+- Files: `math/OeisA234642.conjecture.R2.H1/A234642Subcases.lean`,
+  `math/OeisA234642.conjecture.R2.H1/README.md`,
+  `math/OeisA234642.conjecture.R2.H1/PR-body.md`
+
+Entry 305 is **explicitly non-progress**:
+conclusion for composite `8 ≤ t ≤ 5000`,
+by a 5001-entry witness table in
+twenty-one chunks of at most 250,
+kernel-checked validity and coverage
+(`p ≤ 173`), plus criterion and necessary
+conditions. Full H1 untouched. Crowding
+unverified; handoffs/reviews not read or
+used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
