@@ -7709,6 +7709,34 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a393273.R1.H2 — prime-gap bound, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a393273.R1.H2
+- Files: `math/oeis-a393273.R1.H2/A393273Subcases.lean`,
+  `math/oeis-a393273.R1.H2/README.md`,
+  `math/oeis-a393273.R1.H2/PR-body.md`
+
+Entry 240 is an explicitly **non-progress**
+subcase of H2 (`128 ≤ n`, `j ≤ n` implies
+`(nth prime (j+2) − nth prime (j+1))/2 ≤
+n / sqrt (sqrt n)`): the conclusion for
+`128 ≤ n ≤ 10000` by a certified list of
+the first 10003 primes (segment
+completeness, adjacent gaps `≤ 72`,
+`nth` = list entry by induction); a
+gap-`≤ 84` criterion for `n ≥ 128`;
+necessary conditions. `n > 10000` outside
+the criterion and the full H2 are
+untouched. Definitions are standard.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
