@@ -10038,6 +10038,30 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a227908.R1.H2 — prime pair p+q=2n with (p-1)^2+q^2 prime, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a227908.R1.H2
+- Files: `math/oeis-a227908.R1.H2/A227908Subcases.lean`,
+  `math/oeis-a227908.R1.H2/README.md`,
+  `math/oeis-a227908.R1.H2/PR-body.md`
+
+Entry 337 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches
+a-h; palindrome-AP, Fibonacci-lcm,
+nonsquare-`2^p+1` and repunit candidates
+analysed/searched, no full proof): the
+stated H2 conclusion for `643 < n ≤ 2643`,
+by a 2000-entry kernel-checked Pratt/Lucas
+certificate table, plus criterion and
+necessary conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
