@@ -9733,6 +9733,33 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### OeisA262824.conjecture_3.R1.H2 — quaternary form representation subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/OeisA262824.conjecture_3.R1.H2
+- Files: `math/OeisA262824.conjecture_3.R1.H2/A262824C3H2.lean`,
+  `math/OeisA262824.conjecture_3.R1.H2/README.md`,
+  `math/OeisA262824.conjecture_3.R1.H2/PR-body.md`
+
+Entry 325 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches;
+binomial prime divisor, algebraic step,
+factorial valuations, sigma equations and
+prime-pair divisibility candidates analysed
+and searched, no elementary full proof):
+conclusion of the stated H2 for
+`4999 < n ≤ 6999` by a 2000-entry witness
+table in eight chunks of 250,
+kernel-checked validity and coverage, plus
+square criterion and necessary bounds. Full
+H2 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
