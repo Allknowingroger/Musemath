@@ -9226,6 +9226,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a004642.R1.H1.R1.H3.R1.H3 — zero base-3 digit of 2^n, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a004642.R1.H1.R1.H3.R1.H3
+- Files: `math/oeis-a004642.R1.H1.R1.H3.R1.H3/A004642Subcases.lean`,
+  `math/oeis-a004642.R1.H1.R1.H3.R1.H3/README.md`,
+  `math/oeis-a004642.R1.H1.R1.H3.R1.H3/PR-body.md`
+
+Entry 306 is **explicitly non-progress**:
+conclusion for `15 < n ≤ 39366` with
+`n % 39366` in the stated residue list,
+by a 32-entry table (full first period),
+kernel-checked digit membership, plus
+criterion and necessary conditions.
+Full H3 untouched. Crowding unverified;
+handoffs/reviews not read or used;
+nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
