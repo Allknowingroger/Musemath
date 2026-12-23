@@ -9626,6 +9626,34 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a308028.R1.H2 — odd prime triple, square form, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a308028.R1.H2
+- Files: `math/oeis-a308028.R1.H2/A308028Subcases.lean`,
+  `math/oeis-a308028.R1.H2/README.md`,
+  `math/oeis-a308028.R1.H2/PR-body.md`
+
+Entry 321 is **explicitly non-progress**
+(fallback after a bounded genuine-solve
+attempt under the user's 2026-12-23
+"Try harder to genuinely solve the
+problem" steer; eight scout batches,
+oeis-a246133/mse-3202090 analysed and
+searched, no elementary full proof found):
+conclusion for `1006 < n ≤ 3006` by a
+2000-entry certificate table, kernel-checked
+validity and coverage, plus criterion and
+necessary parity conditions. Full H2
+untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
