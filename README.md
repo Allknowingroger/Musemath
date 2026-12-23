@@ -9680,6 +9680,32 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a343387.R1.H2.R1.H1.R1.H2 — ternary form representation subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a343387.R1.H2.R1.H1.R1.H2
+- Files: `math/oeis-a343387.R1.H2.R1.H1.R1.H2/A343387H2.lean`,
+  `math/oeis-a343387.R1.H2.R1.H1.R1.H2/README.md`,
+  `math/oeis-a343387.R1.H2.R1.H1.R1.H2/PR-body.md`
+
+Entry 323 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches;
+Erdos307, almost-perfect oeis-a215926 and
+consecutive 3-full Erdos366 analysed and
+searched, no elementary full proof):
+conclusion of the stated H2 for
+`500150 < m ≤ 502150` by a 2000-entry
+witness table in eight chunks of 250,
+kernel-checked validity and coverage, plus
+even-witness criterion and necessary
+bounds. Full H2 untouched. Crowding
+unverified; handoffs/reviews not read or
+used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
