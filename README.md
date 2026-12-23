@@ -8230,6 +8230,32 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a343387.R1.H2 — square plus half-square plus eighth-fourth-power, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a343387.R1.H2
+- Files: `math/oeis-a343387.R1.H2/A343387Subcases.lean`,
+  `math/oeis-a343387.R1.H2/README.md`,
+  `math/oeis-a343387.R1.H2/PR-body.md`
+
+Entry 260 is an explicitly **non-progress**
+subcase of H2 (`300 < n` implies
+`x ^ 2 + y ^ 2 / 2 + z ^ 4 / 8 = n` with
+`0 < y`, `0 < z`), chosen under an
+easy-problem steer: conclusion for `n ≤ 10000`
+by a 9700-entry witness table in thirty-nine
+chunks of at most 250, kernel-checked;
+`t ^ 2` and `t ^ 2 + 4` families; necessary
+conditions. `n > 10000` outside the families
+and the full H2 are untouched. Definitions
+are standard. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
