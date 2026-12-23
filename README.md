@@ -8034,6 +8034,31 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a232891.R1.H2 — n·nthPrime(n−1)+1 not an odd prime power, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a232891.R1.H2
+- Files: `math/oeis-a232891.R1.H2/A232891Subcases.lean`,
+  `math/oeis-a232891.R1.H2/README.md`,
+  `math/oeis-a232891.R1.H2/PR-body.md`
+
+Entry 252 is an explicitly **non-progress**
+subcase of H2 (`n * Nat.nth Nat.Prime (n - 1) + 1
+≠ x ^ q` for `n > 0`, prime `q ≠ 2`), chosen
+under an easy-problem steer: the conclusion for
+`1 ≤ n ≤ 200` by a certified first-200-prime list
+and a 200-entry floor-root certificate table (two
+chunks, kernel-checked, own trial-division
+primality); criterion; necessary conditions.
+`n > 200` outside the criterion and the full H2
+are untouched. Definitions are standard.
+Crowding unverified; handoffs/reviews not read or
+used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
