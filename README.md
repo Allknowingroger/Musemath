@@ -9458,6 +9458,33 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a220419.R1.H2 — prime splitting, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a220419.R1.H2
+- Files: `math/oeis-a220419.R1.H2/A220419Subcases.lean`,
+  `math/oeis-a220419.R1.H2/README.md`,
+  `math/oeis-a220419.R1.H2/PR-body.md`
+
+Entry 315 is **explicitly non-progress**
+(fallback after a bounded genuine-solve
+attempt under the user's 2026-12-23
+"Try harder to genuinely solve the
+problem" steer; eight scout batches,
+Sierpinski existential candidate analysed
+and released, no elementary full proof
+found): conclusion for `557 < n ≤ 2557`
+by a 2000-entry Pratt/Lucas-certificate
+table, kernel-checked validity and
+coverage, plus criterion and necessary
+conditions. Full H2 untouched. Crowding
+unverified; handoffs/reviews not read or
+used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
