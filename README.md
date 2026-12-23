@@ -7565,6 +7565,36 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a085068.R2.H4 — floor-dynamics hitting time, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a085068.R2.H4
+- Files: `math/oeis-a085068.R2.H4/A085068Subcases.lean`,
+  `math/oeis-a085068.R2.H4/README.md`,
+  `math/oeis-a085068.R2.H4/PR-body.md`
+
+Entry 235 is an explicitly **non-progress**
+subcase of H4 (`s % 3 ≠ 0` implies some
+iterate of `f x = (4*x+2)/3` from `16*s+15`
+is divisible by 3): the conclusion for
+`s ≤ 20000` by a 13334-entry witness table
+`(s, j)`, `j ≤ 24`, in twenty-one chunks,
+kernel-checked validity and coverage;
+criterion `s % 9 ∈ {1, 2}` gives `j = 1`;
+shifted identity `f x + 2 = (4*(x+2))/3`;
+necessary conditions (`j ≠ 0`, iterates
+strictly increase, witness value at least
+`16*s+15`).  `s > 20000` outside the
+criterion and the full H4 are untouched.
+Definitions are standard.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
