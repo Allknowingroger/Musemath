@@ -9158,6 +9158,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### mo-461569.R1.H2 — n² ≠ 100(10^a+10^b)+16, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mo-461569.R1.H2
+- Files: `math/mo-461569.R1.H2/Mo461569Subcases.lean`,
+  `math/mo-461569.R1.H2/README.md`,
+  `math/mo-461569.R1.H2/PR-body.md`
+
+Entry 303 is **explicitly non-progress**:
+conclusion for `375501 < n ≤ 380501`, all
+`b ≤ a`, by a 5000-entry table in twenty
+chunks of 250, kernel-checked validity and
+coverage (`a ≤ 9` by size), plus criterion
+and necessary conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
