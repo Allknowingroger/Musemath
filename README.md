@@ -8841,6 +8841,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a006521.R1.H1 — Wieferich prime divisor, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a006521.R1.H1
+- Files: `math/oeis-a006521.R1.H1/OeisA006521Subcases.lean`,
+  `math/oeis-a006521.R1.H1/README.md`,
+  `math/oeis-a006521.R1.H1/PR-body.md`
+
+Entry 289 is **explicitly non-progress**:
+conclusion for `10000 < p ≤ 20000` by a
+5000-entry certificate table in chunks of 250,
+kernel-checked validity and coverage, own
+powmod non-Wieferich certificates, plus
+criterion and necessary conditions. Full H1
+untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
