@@ -8326,6 +8326,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a081515.R1.H2.R1.H2 — prime near triangular number, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a081515.R1.H2.R1.H2
+- Files: `math/oeis-a081515.R1.H2.R1.H2/A081515Subcases.lean`,
+  `math/oeis-a081515.R1.H2.R1.H2/README.md`,
+  `math/oeis-a081515.R1.H2.R1.H2/PR-body.md`
+
+Entry 264 is **explicitly non-progress**: H2
+conclusion for `220 < n <= 5000` by a 4780-entry
+Lucas-certificate table in twenty chunks of at
+most 250, kernel-checked validity and coverage,
+plus endpoint criteria and necessary conditions.
+Full H2 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
