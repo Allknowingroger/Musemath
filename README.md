@@ -9786,6 +9786,32 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a228424.R1.H1 — triangular-plus-square representations, FULL proof (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a228424.R1.H1
+- Files: `math/oeis-a228424.R1.H1/A228424H1.lean`,
+  `math/oeis-a228424.R1.H1/README.md`,
+  `math/oeis-a228424.R1.H1/PR-body.md`
+
+Entry 327 is a **full proof** of the stated
+H1 (genuine-solve steer, four scout batches
+a–d, stopped on finding this tractable
+target; construction, perfect-power and
+prime-pair candidates analysed, no claim):
+if `8p + 1 = 9^k * ((12u+1)^2 + 8(3v)^2)`
+then at least `k+1` distinct `x` satisfy
+`p = x(x+1)/2 + y^2`, via
+`π^j π̄^(2k-j) α` in `ℤ[√-2]` for
+`j = 0, …, k`, distinct by exact `π`-adic
+valuation. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
