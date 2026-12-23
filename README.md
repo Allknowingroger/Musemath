@@ -9020,6 +9020,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a262982.R2.H2 — fourth-power/totient representation, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a262982.R2.H2
+- Files: `math/oeis-a262982.R2.H2/A262982Subcases.lean`,
+  `math/oeis-a262982.R2.H2/README.md`,
+  `math/oeis-a262982.R2.H2/PR-body.md`
+
+Entry 297 is **explicitly non-progress**:
+conclusion for `1000000 < n ≤ 1005000` by a
+5000-entry factorisation-certificate table in
+twenty chunks of 250, kernel-checked validity
+and coverage, plus criterion and necessary
+bounds. Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
