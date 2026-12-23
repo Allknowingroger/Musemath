@@ -8256,6 +8256,31 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a219923.R1.H2.R1.H2 — twin-prime centre plus prime value, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a219923.R1.H2.R1.H2
+- Files: `math/oeis-a219923.R1.H2.R1.H2/A219923Subcases.lean`,
+  `math/oeis-a219923.R1.H2.R1.H2/README.md`,
+  `math/oeis-a219923.R1.H2.R1.H2/PR-body.md`
+
+Entry 261 is an explicitly **non-progress**
+subcase of H2 (`1773 < n` implies `n = x + y`
+with `x - 1`, `x + 1` and `2 * x * y + 1`
+prime), chosen under an easy-problem steer:
+conclusion for `n ≤ 5000` by a 3227-entry
+Lucas/trial-division certificate table in
+thirteen chunks of at most 250, kernel-checked;
+`x = 4`/`x = 6` criteria; necessary conditions.
+`n > 5000` outside the criteria and the full H2
+are untouched. Definitions are standard.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
