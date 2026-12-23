@@ -9597,6 +9597,35 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a072868.R1.H2 — aliquot sigma iteration, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a072868.R1.H2
+- Files: `math/oeis-a072868.R1.H2/A072868Subcases.lean`,
+  `math/oeis-a072868.R1.H2/README.md`,
+  `math/oeis-a072868.R1.H2/PR-body.md`
+
+Entry 320 is **explicitly non-progress**
+(fallback after a bounded genuine-solve
+attempt under the user's 2026-12-23
+"Try harder to genuinely solve the
+problem" steer; eight scout batches,
+oeis-a092356/arxiv-2511.19744/Erdos470/
+oeis-a351832/oeis-a064807 analysed and
+searched, no elementary full proof found):
+conclusion for even `k ≤ 4000` not a power of
+two by a 2000-entry certificate table,
+kernel-checked validity and coverage, plus
+abundant criterion and necessary conditions.
+Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
