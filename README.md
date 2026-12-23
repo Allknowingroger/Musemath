@@ -8758,6 +8758,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### Erdos49.erdos_49.variants.primes_maximal.R2.H1 — prime between totient(p²) and p², subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/Erdos49.erdos_49.variants.primes_maximal.R2.H1
+- Files: `math/Erdos49.erdos_49.variants.primes_maximal.R2.H1/Erdos49Subcases.lean`,
+  `math/Erdos49.erdos_49.variants.primes_maximal.R2.H1/README.md`,
+  `math/Erdos49.erdos_49.variants.primes_maximal.R2.H1/PR-body.md`
+
+Entry 285 is **explicitly non-progress**:
+conclusion for prime `p ≤ 1000` by a 1001-entry
+certificate table in chunks of at most 100,
+kernel-checked validity and coverage, plus
+criteria and necessary conditions. Full H1
+untouched. Crowding unverified; handoffs/reviews
+not read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
