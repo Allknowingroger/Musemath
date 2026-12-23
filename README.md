@@ -7737,6 +7737,34 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### mse-2751545.R1.H2 — square plus twice prime, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mse-2751545.R1.H2
+- Files: `math/mse-2751545.R1.H2/Mse2751545Subcases.lean`,
+  `math/mse-2751545.R1.H2/README.md`,
+  `math/mse-2751545.R1.H2/PR-body.md`
+
+Entry 241 is an explicitly **non-progress**
+subcase of H2 (`3000 < n` implies
+`8n + 6 = a² + 2p` with `p` prime): the
+conclusion for `3000 < n ≤ 10000` by a
+7000-entry witness table (`a = 2b`,
+`p = 4n + 3 − 2b²`, fourteen chunks,
+kernel-checked); a `4n + 3 = p + 2b²`
+criterion with `4n + 3`/`4n + 1`/`4n − 5`
+prime corollaries; necessary conditions
+(`a` even, `a² < 8n + 6`, `p` odd).
+`n > 10000` outside the criterion and the
+full H2 are untouched. Definitions are
+standard. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
