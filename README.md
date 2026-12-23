@@ -7849,6 +7849,32 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a078611.R2.H1 — symmetric prime pairs, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a078611.R2.H1
+- Files: `math/oeis-a078611.R2.H1/A078611Subcases.lean`,
+  `math/oeis-a078611.R2.H1/README.md`,
+  `math/oeis-a078611.R2.H1/PR-body.md`
+
+Entry 245 is an explicitly **non-progress**
+subcase of H1 (prime `p > 300`, `p % 4 = 1`,
+gives `0 < k < p` with `p - k` and `p + k`
+both prime): the conclusion for `p ≤ 20000`
+by a 19700-entry certificate table (forty
+chunks of at most 500, kernel-checked,
+witness `k ≤ 486`); criteria `p - 6, p + 6`
+and `p - 12, p + 12` prime; necessary `k`
+even and `k ≤ p - 3`. `p > 20000` outside
+the criteria and the full H1 are untouched.
+Definitions are standard. Crowding
+unverified; handoffs/reviews not read or
+used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
