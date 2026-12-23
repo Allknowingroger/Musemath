@@ -8182,6 +8182,30 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a257230.R1.H1 — primes straddling a square, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a257230.R1.H1
+- Files: `math/oeis-a257230.R1.H1/A257230Subcases.lean`,
+  `math/oeis-a257230.R1.H1/README.md`,
+  `math/oeis-a257230.R1.H1/PR-body.md`
+
+Entry 258 is an explicitly **non-progress**
+subcase of H1 (`12 ≤ k` implies primes
+`p < k^2 < q` with `q - p < k`), chosen under
+an easy-problem steer: conclusion for
+`k ≤ 500` by a 489-entry certificate table in
+two chunks of at most 250, kernel-checked;
+criteria; necessary conditions. `k > 500` and
+the full H1 are untouched. Definitions are
+standard. Crowding unverified; handoffs/reviews
+not read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
