@@ -8695,6 +8695,26 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a230230.R1.H2 — prime quadruple p+q=2n, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a230230.R1.H2
+- Files: `math/oeis-a230230.R1.H2/A230230Subcases.lean`,
+  `math/oeis-a230230.R1.H2/README.md`,
+  `math/oeis-a230230.R1.H2/PR-body.md`
+
+Entry 282 is **explicitly non-progress**:
+primes `p q` with `p + q = 2n`, `3p - 10` and
+`3q + 10` prime for `1003 < n ≤ 3000`, by a
+1997-entry witness table, plus a criterion and
+necessary conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
