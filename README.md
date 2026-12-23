@@ -8157,6 +8157,31 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a352627.R1.H2.R1.H2.R1.H2 — quartic-form representation, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a352627.R1.H2.R1.H2.R1.H2
+- Files: `math/oeis-a352627.R1.H2.R1.H2.R1.H2/A352627Subcases.lean`,
+  `math/oeis-a352627.R1.H2.R1.H2.R1.H2/README.md`,
+  `math/oeis-a352627.R1.H2.R1.H2.R1.H2/PR-body.md`
+
+Entry 257 is an explicitly **non-progress**
+subcase of H2 (`2150 < n`, `n % 4 = 2` implies
+`a^2 + 2*b^2 + c^4 + 4*d^4 + c^2*d^2 = n`),
+chosen under an easy-problem steer: conclusion
+for `n ≤ 10000` by a 7850-entry certificate table
+in thirty-two chunks of at most 250,
+kernel-checked; infinite family `n = 4*t^2 + 6`;
+criteria; necessary conditions. `n > 10000` and
+the full H2 are untouched. Definitions are
+standard. Crowding unverified; handoffs/reviews
+not read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
