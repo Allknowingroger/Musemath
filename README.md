@@ -9371,6 +9371,35 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a053001.R2.H1 — Legendre prime between squares, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a053001.R2.H1
+- Files: `math/oeis-a053001.R2.H1/A053001Subcases.lean`,
+  `math/oeis-a053001.R2.H1/README.md`,
+  `math/oeis-a053001.R2.H1/PR-body.md`
+
+Entry 312 is **explicitly non-progress**
+(fallback after a bounded genuine-solve
+attempt under the user's 2026-12-23
+"Try harder to genuinely solve the
+problem" steer; eight scout batches,
+Sierpinski covering sets incomplete,
+Wolstenholme search empty, binomial-AP
+families analysed, no elementary full
+proof found): conclusion for
+`1 ≤ N ≤ 2000` by a 2000-entry
+Lucas-certificate table, kernel-checked
+validity and coverage, plus criteria and
+necessary conditions. Full H1 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
