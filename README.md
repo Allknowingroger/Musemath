@@ -8885,6 +8885,29 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a100351.R1.H1.R2.H2 — bases with prime shifts, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a100351.R1.H1.R2.H2
+- Files: `math/oeis-a100351.R1.H1.R2.H2/OeisA100351Subcases.lean`,
+  `math/oeis-a100351.R1.H1.R2.H2/README.md`,
+  `math/oeis-a100351.R1.H1.R2.H2/PR-body.md`
+
+Entry 291 is **explicitly non-progress**:
+members of the stated set up to `5000` lie in
+`{0, 1, 2, 4, 7, 15, 21, 45, 75, 105}` by a
+5001-entry certificate table in chunks of at
+most 250, kernel-checked validity and coverage,
+plus criterion and necessary conditions.
+Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
