@@ -9654,6 +9654,32 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### Erdos430.erdos_430.R1.H1.R1.H1.R1.H2 — square-root inequalities, FULL proof (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/Erdos430.erdos_430.R1.H1.R1.H1.R1.H2
+- Files: `math/Erdos430.erdos_430.R1.H1.R1.H1.R1.H2/Erdos430H2.lean`,
+  `math/Erdos430.erdos_430.R1.H1.R1.H1.R1.H2/README.md`,
+  `math/Erdos430.erdos_430.R1.H1.R1.H1.R1.H2/PR-body.md`
+
+Entry 322 is a **FULL proof** of the stated
+H2 (genuine-solve steer, eight scout
+batches; oeis-a057368/Erdos287 analysed and
+searched, no elementary proof there):
+eventually in `c`, for `D ≤ 2c`,
+`√D + 2 + √c / 32 ≤ 2√c` and
+`√D < d ≤ √D + 2 + 2(√c / 32)` gives
+`5d ≤ c`, `2d² < 2D + c`, proved
+elementarily for `c ≥ 10000` via
+`2√D ≤ 3√c` and `8d ≤ 8√D + √c`.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
