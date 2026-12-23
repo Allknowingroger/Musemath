@@ -8908,6 +8908,28 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a273278.R1.H2 — four squares, square side condition, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a273278.R1.H2
+- Files: `math/oeis-a273278.R1.H2/OeisA273278Subcases.lean`,
+  `math/oeis-a273278.R1.H2/README.md`,
+  `math/oeis-a273278.R1.H2/PR-body.md`
+
+Entry 292 is **explicitly non-progress**:
+conclusion for `m ≤ 9999`, `m % 8 = 7` by a
+1250-entry witness table in five chunks of
+250, kernel-checked validity and coverage,
+plus scaling criterion and necessary bounds.
+Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream
+(no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
