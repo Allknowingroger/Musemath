@@ -8305,6 +8305,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### Erdos931.erdos_931.R1.H1.R1.H2 — prime factors of interval products, full proof (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/Erdos931.erdos_931.R1.H1.R1.H2
+- Files: `math/Erdos931.erdos_931.R1.H1.R1.H2/Erdos931Full.lean`,
+  `math/Erdos931.erdos_931.R1.H1.R1.H2/README.md`,
+  `math/Erdos931.erdos_931.R1.H1.R1.H2/PR-body.md`
+
+Entry 263 is a **full proof** of exact H2
+(genuine progress), chosen under an easy-problem
+steer: hypotheses force `(n₂, k₂) = (7, 3)` and
+seven `(n₁, k₁)` pairs; interval cases plus
+kernel computation give equal prime-factor sets
+`{2, 3, 5}`. Definitions are standard.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
