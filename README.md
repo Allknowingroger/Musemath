@@ -8546,6 +8546,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a350857.R1.H2 — fourth-power representation, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a350857.R1.H2
+- Files: `math/oeis-a350857.R1.H2/A350857Subcases.lean`,
+  `math/oeis-a350857.R1.H2/README.md`,
+  `math/oeis-a350857.R1.H2/PR-body.md`
+
+Entry 275 is **explicitly non-progress**:
+representation `n = 2 * w ^ 4 + x ^ 4 + y ^ 2 + z ^ 2`
+with `IsSquare w ∨ IsSquare x` for odd
+`n ≤ 10000`, `n ≠ 95, 255`, by a 10000-entry
+witness table, plus a family and necessary
+bounds. Full H2 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
