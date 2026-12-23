@@ -8486,6 +8486,26 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a338103.R1.H2 — four squares, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a338103.R1.H2
+- Files: `math/oeis-a338103.R1.H2/A338103Subcases.lean`,
+  `math/oeis-a338103.R1.H2/README.md`,
+  `math/oeis-a338103.R1.H2/PR-body.md`
+
+Entry 272 is **explicitly non-progress**:
+representations for `4628 ≤ n ≤ 10000` with
+`n % 8 ≠ 0, 2` by a 5373-entry witness table,
+plus a family and necessary conditions. Full
+H2 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
