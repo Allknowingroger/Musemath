@@ -9316,6 +9316,33 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a159802.R1.H2 — prime in [4m²+1, (2m+1)²−2m), subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a159802.R1.H2
+- Files: `math/oeis-a159802.R1.H2/A159802Subcases.lean`,
+  `math/oeis-a159802.R1.H2/README.md`,
+  `math/oeis-a159802.R1.H2/PR-body.md`
+
+Entry 310 is **explicitly non-progress**
+(fallback after a bounded genuine-solve
+attempt under the user's 2026-12-23
+"Try harder to genuinely solve the
+problem" steer; eight scout batches,
+structural candidates analysed, no
+elementary full proof found): conclusion
+for `500 < m ≤ 1500` by a 1000-entry
+Lucas certificate table, kernel-checked
+validity and coverage, plus criteria and
+necessary conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews
+not read or used; nothing submitted
+upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
