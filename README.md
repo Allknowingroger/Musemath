@@ -8206,6 +8206,30 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### mo-80690.R1.H2 — Erdős–Straus form, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mo-80690.R1.H2
+- Files: `math/mo-80690.R1.H2/Mo80690Subcases.lean`,
+  `math/mo-80690.R1.H2/README.md`,
+  `math/mo-80690.R1.H2/PR-body.md`
+
+Entry 259 is an explicitly **non-progress**
+subcase of H2 (`10000 < n` implies positive
+`x y z` with `4 / n = 1 / x + 1 / y + 1 / z`),
+chosen under an easy-problem steer: conclusion
+for `n ≤ 15000` by a 5000-entry witness table in
+twenty chunks of 250, kernel-checked; even and
+`3t+2` families; necessary conditions.
+`n > 15000` outside the families and the full H2
+are untouched. Definitions are standard.
+Crowding unverified; handoffs/reviews not read or
+used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
