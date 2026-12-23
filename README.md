@@ -8281,6 +8281,30 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a059998.R2.H2.R1.H2 — ternary Goldbach form, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a059998.R2.H2.R1.H2
+- Files: `math/oeis-a059998.R2.H2.R1.H2/A059998Subcases.lean`,
+  `math/oeis-a059998.R2.H2.R1.H2/README.md`,
+  `math/oeis-a059998.R2.H2.R1.H2/PR-body.md`
+
+Entry 262 is an explicitly **non-progress**
+subcase of H2 (`18155 < n` implies `n` is a sum
+of three primes), chosen under an easy-problem
+steer: conclusion for `n ≤ 25000` by a
+6845-entry witness table in twenty-eight chunks
+of at most 250, kernel-checked; criteria,
+families and necessary conditions. `n > 25000`
+outside the criteria/families and the full H2
+are untouched. Definitions are standard.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
