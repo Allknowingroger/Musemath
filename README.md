@@ -10232,6 +10232,31 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a306790.R1.H2 — pentagonal/triangular representation, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a306790.R1.H2
+- Files: `math/oeis-a306790.R1.H2/A306790H2.lean`,
+  `math/oeis-a306790.R1.H2/README.md`,
+  `math/oeis-a306790.R1.H2/PR-body.md`
+
+Entry 345 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+Hardy–Littlewood, Cerny-potential,
+divisor-count and zero-digit candidates
+analysed/searched, no full proof):
+the stated H2 conclusion for
+`300 < n ≤ 2300`, by a 2000-entry
+kernel-checked witness table, plus criterion
+and necessary bounds. Full H2
+untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
