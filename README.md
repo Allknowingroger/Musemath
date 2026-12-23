@@ -8347,6 +8347,27 @@ v4.33.1 pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print
 axioms` standard only.
 
+### oeis-a047949.R3.H3 — symmetric prime pair, subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a047949.R3.H3
+- Files: `math/oeis-a047949.R3.H3/A047949Subcases.lean`,
+  `math/oeis-a047949.R3.H3/README.md`,
+  `math/oeis-a047949.R3.H3/PR-body.md`
+
+Entry 265 is **explicitly non-progress**: H3
+conclusion for odd `20000 < n <= 25000` by a
+5000-entry witness table in twenty chunks of
+250, kernel-checked validity and coverage,
+plus criteria and necessary conditions.
+Full H3 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream (no fork).
+
+Checked locally: Lean v4.33.1 / Mathlib
+v4.33.1 pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print
+axioms` standard only.
+
 ## Build and verify
 
 
