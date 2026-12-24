@@ -10943,6 +10943,8 @@ standard only.
 
 - Entry 415: `srs-aaa-babb` subcases (CS, Lean) — b-count invariant, length changes −3/+1, no infinite rewrite sequence from a word with at most two b's, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/srs-aaa-babb/README.md)
 
+- Entry 416: `shannon-capacity-computable` subcases (CS, Lean) — strong-product independence, supermultiplicativity along squares, complete/edgeless cases, C5 square 5-set, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/shannon-capacity-computable/README.md)
+
 ## Build and verify
 
 
