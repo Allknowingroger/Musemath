@@ -10909,6 +10909,8 @@ standard only.
 
 - Entry 398: `oeis-a127356.R2.H2` subcases (math, Lean) — `k^2+p` prime for prime `35000 < p ≤ 37000`, explicitly non-progress; crowding unverified. [evidence](math/oeis-a127356.R2.H2/README.md)
 
+- Entry 399: `mo-302465.R1.H2.R1.H1` subcases (math, Lean) — `128b+97 = w²+32y²+32z²` for `1 ≤ b ≤ 2000`, `b ≠ 40`, explicitly non-progress; crowding unverified. [evidence](math/mo-302465.R1.H2.R1.H1/README.md)
+
 ## Build and verify
 
 
