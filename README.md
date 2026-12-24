@@ -10875,6 +10875,8 @@ standard only.
 
 - Entry 381: `mse-5099977.R1.H2.R1.H2` non-progress subcases (math, Lean) — `k ≤ n` with `n + k` and `n * k + 1` prime for `1150 < n ≤ 3150`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/mse-5099977.R1.H2.R1.H2/README.md)
 
+- Entry 382: `oeis-a185091.R2.H2.R1.H2` non-progress subcases (math, Lean) — odd multiple of 3, `10151 < N ≤ 22149`, `N = p + 2 * q` with `p q` prime, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a185091.R2.H2.R1.H2/README.md)
+
 ## Build and verify
 
 
