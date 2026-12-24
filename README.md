@@ -10606,6 +10606,33 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### mo-514613.R3.H1 — prime-distance matrix determinant nonzero, FULL proof (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/mo-514613.R3.H1
+- Files: `math/mo-514613.R3.H1/Mo514613H1.lean`,
+  `math/mo-514613.R3.H1/README.md`,
+  `math/mo-514613.R3.H1/PR-body.md`
+
+Entry 360 is a **FULL proof** (genuine-solve
+steer, eight scout batches a-h; prime-counting
+ceilRoot, `5^k` digit-zero, palindrome-base,
+odd-perfect and equal-prime-order candidates
+analysed/searched first): for `4 ≤ n ≤ 100`,
+the determinant over `ZMod 65521` of the matrix
+with entries `1` if `|i - j|` is prime, else
+`0`, is nonzero. Certificate inverse matrices
+for each n, rows encoded as single Nats in base
+8388608, kernel-checked digitwise mod 65521
+against the identity, with a proved soundness
+lemma giving `A * B = 1`. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
