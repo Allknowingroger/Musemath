@@ -10557,6 +10557,31 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a100570.R1.H1 — square plus product of two primes, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a100570.R1.H1
+- Files: `math/oeis-a100570.R1.H1/A100570H1Subcases.lean`,
+  `math/oeis-a100570.R1.H1/README.md`,
+  `math/oeis-a100570.R1.H1/PR-body.md`
+
+Entry 358 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+union-closed min-size-3, factorial-modulus,
+sigma-of-square, coprime-orders and
+triperfect candidates analysed/searched, no
+full proof): `n = k^2 + p*q` with `p q` prime
+for even `1024 ≤ n ≤ 5022`, by a 2,000-entry
+witness table kernel-checked in eight chunks
+of 250, plus a criterion and necessary
+bounds. Full H1 untouched.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
