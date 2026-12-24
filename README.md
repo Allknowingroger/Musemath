@@ -10957,6 +10957,8 @@ standard only.
 
 - Entry 422: `greedy-superstring-ratio` subcases (CS, Lean) — merge length formula, two-string and fold-merge bounds, explicit ratio-3/2 family, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/greedy-superstring-ratio/README.md)
 
+- Entry 423: `decision-tree-vs-degree` subcases (CS, Lean) — query-tree path invariance, sensitivity at most depth, constant/dictator depths, affine two-variable dependence, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/decision-tree-vs-degree/README.md)
+
 ## Build and verify
 
 
