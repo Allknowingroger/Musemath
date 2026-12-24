@@ -10959,6 +10959,8 @@ standard only.
 
 - Entry 423: `decision-tree-vs-degree` subcases (CS, Lean) — query-tree path invariance, sensitivity at most depth, constant/dictator depths, affine two-variable dependence, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/decision-tree-vs-degree/README.md)
 
+- Entry 424: `apn-distance-one` subcases (CS, Lean) — APN equivalent to Sidon graph, one-point neighbour derivative-image avoidance, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/apn-distance-one/README.md)
+
 ## Build and verify
 
 
