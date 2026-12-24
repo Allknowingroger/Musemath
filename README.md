@@ -10971,6 +10971,8 @@ standard only.
 
 - Entry 429: `legendre-pair-115` subcases (CS, Lean) — PAF invariances, row-sum ±1 necessity, odd autocorrelation for odd length, explicit pairs of lengths 3–13, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/legendre-pair-115/README.md)
 
+- Entry 430: `apn-degree-n` subcases (CS, Lean) — top ANF coefficient equals xor of every derivative image, EA invariance, bijective top coefficient zero, dimension-two full-degree example, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/apn-degree-n/README.md)
+
 ## Build and verify
 
 
