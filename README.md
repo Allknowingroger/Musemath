@@ -10507,6 +10507,31 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a047160.R1.H2.R1.H2 — symmetric prime pair around n, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a047160.R1.H2.R1.H2
+- Files: `math/oeis-a047160.R1.H2.R1.H2/A047160H2Subcases.lean`,
+  `math/oeis-a047160.R1.H2.R1.H2/README.md`,
+  `math/oeis-a047160.R1.H2.R1.H2/PR-body.md`
+
+Entry 356 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+`2^n ± n` both prime, finite residue
+classification and `2^4002 + 3` prime
+certificate candidates analysed/searched, no
+full proof): symmetric primes `n - m`, `n + m`
+for `3000 < n ≤ 5000` by a 2000-entry
+kernel-checked witness table, plus criterion
+and necessary conditions. Full target
+untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
