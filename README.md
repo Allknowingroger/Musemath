@@ -10897,6 +10897,8 @@ standard only.
 
 - Entry 392: `Erdos366.erdos_366.R3.H1.R1.H2` assumed-definition structural result (math, Lean) — `Full 2 (B^2*Y) → Full 3 (B^3*Y^2)` under the standard k-full definition, explicitly non-progress for the posed target (`Nat.Full` definition unverified); crowding unverified. [evidence](math/Erdos366.erdos_366.R3.H1.R1.H2/README.md)
 
+- Entry 393: `oeis-a100570.R1.H2` subcases (math, Lean) — `n = k^2 + p*q` with `p q` prime for odd `1025 ≤ n ≤ 5023`, explicitly non-progress; crowding unverified. [evidence](math/oeis-a100570.R1.H2/README.md)
+
 ## Build and verify
 
 
