@@ -10865,6 +10865,8 @@ standard only.
 
 - Entry 376: `oeis-a401145.R1.H2` non-progress subcases (math, Lean) — partition of even `n` with `n + product` prime for `4 ≤ n ≤ 2002`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a401145.R1.H2/README.md)
 
+- Entry 377: `oeis-a282318.R1.H2` non-progress subcases (math, Lean) — prime plus squarefree non-prime summand for `300 < n ≤ 2300`, by kernel-checked semiprime witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a282318.R1.H2/README.md)
+
 ## Build and verify
 
 
