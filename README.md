@@ -10975,6 +10975,8 @@ standard only.
 
 - Entry 431: `crooked-nonquadratic` subcases (CS, Lean) — derivative periodicity, translation invariance, injective coset c=1, affine not crooked, dimension-two example, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/crooked-nonquadratic/README.md)
 
+- Entry 432: `boolean-identity-implies-not-16` subcases (CS, Lean) — valid term contains x, single axiom contains both not and implies, ¬¬x valid but not a single axiom, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/boolean-identity-implies-not-16/README.md)
+
 ## Build and verify
 
 
