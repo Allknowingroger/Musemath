@@ -10917,6 +10917,8 @@ standard only.
 
 - Entry 402: `shear-relation-all-rationals` subcases (CS, Lean) — words in the two shears are injective for `l ≥ 1`, so any coincidence forces `l < 1`; explicit coincidences at `l = 1/2, 1/3, 2/3, 1/4`, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/shear-relation-all-rationals/README.md)
 
+- Entry 403: `max-minimal-dominating-sets` subcases (CS, Lean) — the octahedron `K_{2,2,2}` has exactly 15 minimal dominating sets (exactly the 2-subsets), fibres characterise minimal dominating sets in disjoint copies, and `k` disjoint octahedra on `6k` vertices have exactly `15^k`, formalising the known lower bound, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/max-minimal-dominating-sets/README.md)
+
 ## Build and verify
 
 
