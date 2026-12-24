@@ -10877,6 +10877,8 @@ standard only.
 
 - Entry 382: `oeis-a185091.R2.H2.R1.H2` non-progress subcases (math, Lean) — odd multiple of 3, `10151 < N ≤ 22149`, `N = p + 2 * q` with `p q` prime, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a185091.R2.H2.R1.H2/README.md)
 
+- Entry 383: `oeis-a190273.R1.H2` non-progress subcases (math, Lean) — prime `300 < p ≤ 2300`, `p * p1 = p1 + p2 + 1` with `p1 < p2` prime, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a190273.R1.H2/README.md)
+
 ## Build and verify
 
 
