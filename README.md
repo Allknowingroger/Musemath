@@ -10431,6 +10431,31 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a070931.R1.H1.R2.H1 — quintic square exclusion, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a070931.R1.H1.R2.H1
+- Files: `math/oeis-a070931.R1.H1.R2.H1/A070931Subcases.lean`,
+  `math/oeis-a070931.R1.H1.R2.H1/README.md`,
+  `math/oeis-a070931.R1.H1.R2.H1/PR-body.md`
+
+Entry 353 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+prime-counting, factorial, functional-equation,
+eighth-power, ternary-form and Gaussian-descent
+candidates analysed/searched, no full proof):
+necessary conditions (`u % 4 = 0`, `u % 3 ≠ 2`,
+`z` odd, coprimality, sum-of-two-squares
+identity) and the stated H1 conclusion for even
+`6 ≤ u ≤ 2000`, by a 998-entry kernel-checked
+square-bracket table. Full H1 untouched.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
