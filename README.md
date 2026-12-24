@@ -10853,6 +10853,8 @@ standard only.
 
 - Entry 370: `mse-214319.R1.H1` non-progress subcases (math, Lean) — `2^n ≤ 7^n % 4^n` for even `4 ≤ n ≤ 4002` by kernel-checked 2000-entry powmod table, criterion and necessary conditions; full H1 untouched, crowding unverified. [evidence](math/mse-214319.R1.H1/README.md)
 
+- Entry 371: `OeisA215926.conjecture_2.R1.H1.R1.H1.R2.H1` FULL proof (math, Lean) — hypotheses contradictory modulo `r` via sigma multiplicativity, conclusion vacuous; crowding unverified. [evidence](math/OeisA215926.conjecture_2.R1.H1.R1.H1.R2.H1/README.md)
+
 ## Build and verify
 
 
