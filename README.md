@@ -10855,6 +10855,8 @@ standard only.
 
 - Entry 371: `OeisA215926.conjecture_2.R1.H1.R1.H1.R2.H1` FULL proof (math, Lean) — hypotheses contradictory modulo `r` via sigma multiplicativity, conclusion vacuous; crowding unverified. [evidence](math/OeisA215926.conjecture_2.R1.H1.R1.H1.R2.H1/README.md)
 
+- Entry 372: `OeisA234642.conjecture.R2.H2.R1.H2` non-progress subcases (math, Lean) — prime split `p`, `2t-p` for `2000 < t ≤ 4000` by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/OeisA234642.conjecture.R2.H2.R1.H2/README.md)
+
 ## Build and verify
 
 
