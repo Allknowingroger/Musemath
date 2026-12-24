@@ -10967,6 +10967,8 @@ standard only.
 
 - Entry 427: `fractran-23-no323` subcases (CS, Lean) — 3/2 walk y+t=y0+3·evens, odd/even run scaling identities and 2^n divisibility, y≥0 first 10000 steps, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/fractran-23-no323/README.md)
 
+- Entry 428: `pcp-three-pairs` subcases (CS, Lean) — length-sign no-solution, one-pair iff, first-pair comparability, unary mixed-sign solution, explicit length-49 solution, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/pcp-three-pairs/README.md)
+
 ## Build and verify
 
 
