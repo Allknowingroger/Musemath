@@ -10929,6 +10929,8 @@ standard only.
 
 - Entry 408: `sync-aperiodic-strong-n-1` subcases (CS, Lean) — in an aperiodic automaton any word acting bijectively acts as the identity, and the full n − 1 reset bound holds for n = 1 and n = 2 for every alphabet size, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/sync-aperiodic-strong-n-1/README.md)
 
+- Entry 409: `primitive-words-not-cf` subcases (CS, Lean) — non-constant words of prime length are primitive, as are singletons and reversals of primitive words; constant words of length at least two and `w ++ w` are not, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/primitive-words-not-cf/README.md)
+
 ## Build and verify
 
 
