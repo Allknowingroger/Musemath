@@ -10921,6 +10921,8 @@ standard only.
 
 - Entry 404: `one-rule-srs-nonlooping` subcases (CS, Lean) — length-decreasing one-rule systems have no infinite rewrite sequence, equal-length systems over a finite alphabet loop whenever they run forever (a word repeats), and `l` a factor of `r` loops in one step, so a counterexample needs `|l| < |r|` with `l` not a factor of `r`, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/one-rule-srs-nonlooping/README.md)
 
+- Entry 405: `similar-2x2-implies-sse` subcases (CS, Lean) — strong-shift-equivalence chain over `ℕ` is symmetric and trace-preserving, similarity with nonnegative conjugator `P` and nonnegative `A * P⁻¹` is a single step, permutation conjugation is a single step, and the unresolved-region pair `!![0,1;3,1]` / `!![1,1;3,0]` (`det = -3 < -2 tr`, `|det|` prime) is joined in one step, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/similar-2x2-implies-sse/README.md)
+
 ## Build and verify
 
 
