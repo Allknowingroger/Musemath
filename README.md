@@ -10947,6 +10947,8 @@ standard only.
 
 - Entry 417: `e-queue-number-planar` subcases (CS, Lean) — n/2-queue layout for any n-vertex graph, nested matching lower bound, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/e-queue-number-planar/README.md)
 
+- Entry 418: `e-track-number-planar` subcases (CS, Lean) — singleton-track n-layout, clique lower bound (complete graph exactly n), subgraph restriction, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/e-track-number-planar/README.md)
+
 ## Build and verify
 
 
