@@ -10969,6 +10969,8 @@ standard only.
 
 - Entry 428: `pcp-three-pairs` subcases (CS, Lean) — length-sign no-solution, one-pair iff, first-pair comparability, unary mixed-sign solution, explicit length-49 solution, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/pcp-three-pairs/README.md)
 
+- Entry 429: `legendre-pair-115` subcases (CS, Lean) — PAF invariances, row-sum ±1 necessity, odd autocorrelation for odd length, explicit pairs of lengths 3–13, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/legendre-pair-115/README.md)
+
 ## Build and verify
 
 
