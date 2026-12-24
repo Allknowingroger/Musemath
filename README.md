@@ -10873,6 +10873,8 @@ standard only.
 
 - Entry 380: `oeis-a157996.R1.H1.R1.H2` non-progress subcases (math, Lean) — primes `p₁ + 2 < p₂` with `q = 1 + p₁ + p₂` for prime `400 < q ≤ 2400`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a157996.R1.H1.R1.H2/README.md)
 
+- Entry 381: `mse-5099977.R1.H2.R1.H2` non-progress subcases (math, Lean) — `k ≤ n` with `n + k` and `n * k + 1` prime for `1150 < n ≤ 3150`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/mse-5099977.R1.H2.R1.H2/README.md)
+
 ## Build and verify
 
 
