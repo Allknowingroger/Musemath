@@ -10955,6 +10955,8 @@ standard only.
 
 - Entry 421: `g-thomasse-charbit` subcases (CS, Lean) — degree-sum identity, min in-degree bounds, tournament s=2 case, alpha-majority arcs oriented, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/g-thomasse-charbit/README.md)
 
+- Entry 422: `greedy-superstring-ratio` subcases (CS, Lean) — merge length formula, two-string and fold-merge bounds, explicit ratio-3/2 family, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/greedy-superstring-ratio/README.md)
+
 ## Build and verify
 
 
