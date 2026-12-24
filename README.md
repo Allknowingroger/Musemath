@@ -10973,6 +10973,8 @@ standard only.
 
 - Entry 430: `apn-degree-n` subcases (CS, Lean) — top ANF coefficient equals xor of every derivative image, EA invariance, bijective top coefficient zero, dimension-two full-degree example, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/apn-degree-n/README.md)
 
+- Entry 431: `crooked-nonquadratic` subcases (CS, Lean) — derivative periodicity, translation invariance, injective coset c=1, affine not crooked, dimension-two example, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/crooked-nonquadratic/README.md)
+
 ## Build and verify
 
 
