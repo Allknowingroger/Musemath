@@ -10981,6 +10981,8 @@ standard only.
 
 - Entry 434: `chvatal-sankoff-binary` subcases (CS, Lean) — common-subsequence characterisation of LCS length, pointwise append superadditivity, length bounds, monotonicity, reversal invariance, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/chvatal-sankoff-binary/README.md)
 
+- Entry 435: `shuffle-squares-4-avoidable` subcases (CS, Lean) — shuffle-square parity necessities, distinct-letter words free, binary words of length ≥4 contain a shuffle-square factor, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/shuffle-squares-4-avoidable/README.md)
+
 ## Build and verify
 
 
