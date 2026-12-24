@@ -10915,6 +10915,8 @@ standard only.
 
 - Entry 401: `sync-avoiding-word-2n-2` subcases (CS, Lean) — avoiding word ≤ reset length + 1 in general, full `2n-2` bound for `n = 2` every alphabet, own explicit automaton definitions, explicitly non-progress; crowding unverified. [evidence](cs/sync-avoiding-word-2n-2/README.md)
 
+- Entry 402: `shear-relation-all-rationals` subcases (CS, Lean) — words in the two shears are injective for `l ≥ 1`, so any coincidence forces `l < 1`; explicit coincidences at `l = 1/2, 1/3, 2/3, 1/4`, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/shear-relation-all-rationals/README.md)
+
 ## Build and verify
 
 
