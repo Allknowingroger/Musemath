@@ -10822,6 +10822,33 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a349661.R1.H2.R1.H2.R1.H1 — fourth-power representation subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a349661.R1.H2.R1.H2.R1.H1
+- Files: `math/oeis-a349661.R1.H2.R1.H2.R1.H1/A349661H1Subcases.lean`,
+  `math/oeis-a349661.R1.H2.R1.H2.R1.H1/README.md`,
+  `math/oeis-a349661.R1.H2.R1.H2.R1.H1/PR-body.md`
+
+Entry 368 is **explicitly non-progress**
+(genuine-solve steer; eight scout batches;
+Erdos931 variant, arxiv-1809.08324,
+oeis-a191363, oeis-a302174, mse-4756846 and
+oeis-a343973 candidates analysed first):
+for every `1000000000 < n ≤ 1000002000`,
+`n % 4 ≠ 0`, a representation
+`n = x^4 + y^2 + 2*r*(r+1) + 1` (first
+disjunct), by a 2000-entry witness table,
+kernel-checked, plus an `n = y^2 + 1`
+criterion and necessary witness bounds.
+Full H1 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
