@@ -10907,6 +10907,8 @@ standard only.
 
 - Entry 397: `oeis-a265652.R2.H2` subcases (math, Lean) — `4p+13q=r` for `r%26=1`, `4083 < r ≤ 56083`, explicitly non-progress; crowding unverified. [evidence](math/oeis-a265652.R2.H2/README.md)
 
+- Entry 398: `oeis-a127356.R2.H2` subcases (math, Lean) — `k^2+p` prime for prime `35000 < p ≤ 37000`, explicitly non-progress; crowding unverified. [evidence](math/oeis-a127356.R2.H2/README.md)
+
 ## Build and verify
 
 
