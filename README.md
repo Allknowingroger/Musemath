@@ -10927,6 +10927,8 @@ standard only.
 
 - Entry 407: `firing-squad-five-states` subcases (CS, Lean) — cell i is quiescent at every time t < i, length-n and length-m evolutions agree at cell i while i + t + 2 < 2n, hence any rule synchronising every length n ≥ 2 for the first time does so at time at least 2n − 2, and at least three states are necessary, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/firing-squad-five-states/README.md)
 
+- Entry 408: `sync-aperiodic-strong-n-1` subcases (CS, Lean) — in an aperiodic automaton any word acting bijectively acts as the identity, and the full n − 1 reset bound holds for n = 1 and n = 2 for every alphabet size, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/sync-aperiodic-strong-n-1/README.md)
+
 ## Build and verify
 
 
