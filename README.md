@@ -10867,6 +10867,8 @@ standard only.
 
 - Entry 377: `oeis-a282318.R1.H2` non-progress subcases (math, Lean) — prime plus squarefree non-prime summand for `300 < n ≤ 2300`, by kernel-checked semiprime witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a282318.R1.H2/README.md)
 
+- Entry 378: `mse-4571438.R1.H2.R1.H2` non-progress subcases (math, Lean) — odd primes `p₁ p₂` with `q = 3(p₁-1)+p₂` for prime `30150 < q ≤ 32149`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/mse-4571438.R1.H2.R1.H2/README.md)
+
 ## Build and verify
 
 
