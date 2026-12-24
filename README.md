@@ -10869,6 +10869,8 @@ standard only.
 
 - Entry 378: `mse-4571438.R1.H2.R1.H2` non-progress subcases (math, Lean) — odd primes `p₁ p₂` with `q = 3(p₁-1)+p₂` for prime `30150 < q ≤ 32149`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/mse-4571438.R1.H2.R1.H2/README.md)
 
+- Entry 379: `OeisA236998.conjecture_2.R1.H2` non-progress subcases (math, Lean) — `IsSquare (φ(k)·φ(n−k)+1)` with `0 < k`, `2k < n` for `5000 < n ≤ 7000`, by kernel-checked witness/factorisation-certificate table; full H2 untouched; crowding unverified. [evidence](math/OeisA236998.conjecture_2.R1.H2/README.md)
+
 ## Build and verify
 
 
