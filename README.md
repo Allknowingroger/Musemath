@@ -10933,6 +10933,8 @@ standard only.
 
 - Entry 410: `universal-gluing-smooth-words` subcases (CS, Lean) — derivative of a smooth word is smooth, empty-side gluing, and an explicit hard pair joined by a length-10 word, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/universal-gluing-smooth-words/README.md)
 
+- Entry 411: `shuffle-square-two-cuts` subcases (CS, Lean) — at most four runs and one letter occurring exactly twice need at most two cuts, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/shuffle-square-two-cuts/README.md)
+
 ## Build and verify
 
 
