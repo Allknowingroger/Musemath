@@ -10953,6 +10953,8 @@ standard only.
 
 - Entry 420: `sylver-coinage-16` subcases (CS, Lean) — legal replies after 16, finiteness below 240 once 17 named, exact solver odd replies 3–15 lose, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/sylver-coinage-16/README.md)
 
+- Entry 421: `g-thomasse-charbit` subcases (CS, Lean) — degree-sum identity, min in-degree bounds, tournament s=2 case, alpha-majority arcs oriented, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/g-thomasse-charbit/README.md)
+
 ## Build and verify
 
 
