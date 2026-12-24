@@ -10919,6 +10919,8 @@ standard only.
 
 - Entry 403: `max-minimal-dominating-sets` subcases (CS, Lean) — the octahedron `K_{2,2,2}` has exactly 15 minimal dominating sets (exactly the 2-subsets), fibres characterise minimal dominating sets in disjoint copies, and `k` disjoint octahedra on `6k` vertices have exactly `15^k`, formalising the known lower bound, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/max-minimal-dominating-sets/README.md)
 
+- Entry 404: `one-rule-srs-nonlooping` subcases (CS, Lean) — length-decreasing one-rule systems have no infinite rewrite sequence, equal-length systems over a finite alphabet loop whenever they run forever (a word repeats), and `l` a factor of `r` loops in one step, so a counterexample needs `|l| < |r|` with `l` not a factor of `r`, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/one-rule-srs-nonlooping/README.md)
+
 ## Build and verify
 
 
