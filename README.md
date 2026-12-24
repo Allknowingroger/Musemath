@@ -10879,6 +10879,8 @@ standard only.
 
 - Entry 383: `oeis-a190273.R1.H2` non-progress subcases (math, Lean) — prime `300 < p ≤ 2300`, `p * p1 = p1 + p2 + 1` with `p1 < p2` prime, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a190273.R1.H2/README.md)
 
+- Entry 384: `oeis-a124867.R1.H2` non-progress subcases (math, Lean) — distinct primes `p < q < r`, `p + q + r = n` for `1017 < n ≤ 3017`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a124867.R1.H2/README.md)
+
 ## Build and verify
 
 
