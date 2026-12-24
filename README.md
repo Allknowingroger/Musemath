@@ -10456,6 +10456,30 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a303389.R1.H2 — triangular numbers plus powers of five, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a303389.R1.H2
+- Files: `math/oeis-a303389.R1.H2/A303389Subcases.lean`,
+  `math/oeis-a303389.R1.H2/README.md`,
+  `math/oeis-a303389.R1.H2/PR-body.md`
+
+Entry 354 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+base-5 digit, Mersenne p-th power, totient
+duplicate, Giuga-type sum, cube-sum set and
+prime-counting candidates analysed/searched,
+no full proof): the stated H2 conclusion for
+`200 < n <= 2200`, by a 2,000-entry
+kernel-checked witness table, plus a criterion
+and necessary bounds. Full H2 untouched.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
