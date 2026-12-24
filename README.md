@@ -10963,6 +10963,8 @@ standard only.
 
 - Entry 425: `sync-rank-conjecture` subcases (CS, Lean) — rank monotonicity, (n-r)^2 bound for r ≥ n-1 unless all letters bijective, sharp 4-state example, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/sync-rank-conjecture/README.md)
 
+- Entry 426: `apn-permutation-dim8` subcases (CS, Lean) — APN derivative fibres exactly two, image half the group, injective derivative misses 0, no APN permutation in dimension 2, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/apn-permutation-dim8/README.md)
+
 ## Build and verify
 
 
