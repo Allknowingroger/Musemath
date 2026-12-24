@@ -10895,6 +10895,8 @@ standard only.
 
 - Entry 391: `oeis-a190786.R1.H2` non-progress subcases (math, Lean) — `sigma_1(2m-1) ≠ 3m` for odd `m ≤ 1999`, by kernel-checked factorisation-certificate table; full H2 untouched; crowding unverified. [evidence](math/oeis-a190786.R1.H2/README.md)
 
+- Entry 392: `Erdos366.erdos_366.R3.H1.R1.H2` assumed-definition structural result (math, Lean) — `Full 2 (B^2*Y) → Full 3 (B^3*Y^2)` under the standard k-full definition, explicitly non-progress for the posed target (`Nat.Full` definition unverified); crowding unverified. [evidence](math/Erdos366.erdos_366.R3.H1.R1.H2/README.md)
+
 ## Build and verify
 
 
