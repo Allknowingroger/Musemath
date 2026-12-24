@@ -10951,6 +10951,8 @@ standard only.
 
 - Entry 419: `online-makespan-four-machines` subcases (CS, Lean) — quarter-load bound, list-scheduling 7/4 criterion, explicit 3/2 adversary, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/online-makespan-four-machines/README.md)
 
+- Entry 420: `sylver-coinage-16` subcases (CS, Lean) — legal replies after 16, finiteness below 240 once 17 named, exact solver odd replies 3–15 lose, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/sylver-coinage-16/README.md)
+
 ## Build and verify
 
 
