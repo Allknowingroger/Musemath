@@ -10931,6 +10931,8 @@ standard only.
 
 - Entry 409: `primitive-words-not-cf` subcases (CS, Lean) — non-constant words of prime length are primitive, as are singletons and reversals of primitive words; constant words of length at least two and `w ++ w` are not, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/primitive-words-not-cf/README.md)
 
+- Entry 410: `universal-gluing-smooth-words` subcases (CS, Lean) — derivative of a smooth word is smooth, empty-side gluing, and an explicit hard pair joined by a length-10 word, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/universal-gluing-smooth-words/README.md)
+
 ## Build and verify
 
 
