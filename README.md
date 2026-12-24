@@ -10889,6 +10889,8 @@ standard only.
 
 - Entry 388: `oeis-a245305.R1.H2` non-progress subcases (math, Lean) — prime triple `4k+1, 4k+3, 6k+5`, `k > M`, for `1000 ≤ M ≤ 2999`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a245305.R1.H2/README.md)
 
+- Entry 389: `oeis-a033631.R1.H2` non-progress subcases (math, Lean) — Sophie Germain prime `p > M` for `1000 ≤ M ≤ 2999`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a033631.R1.H2/README.md)
+
 ## Build and verify
 
 
