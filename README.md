@@ -10406,6 +10406,31 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a218797.R1.H2.R1.H2 — prime triple with prime sum of squares, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a218797.R1.H2.R1.H2
+- Files: `math/oeis-a218797.R1.H2.R1.H2/A218797Subcases.lean`,
+  `math/oeis-a218797.R1.H2.R1.H2/README.md`,
+  `math/oeis-a218797.R1.H2.R1.H2/PR-body.md`
+
+Entry 352 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+prime constellation, prime-closure, sigma
+equation, Mersenne, Fibonacci-binary and
+quaternary-form candidates analysed/searched,
+no full proof): the stated H2 conclusion for
+`1978 < n ≤ 3978`, by a 2000-entry
+kernel-checked Pratt/Lucas certificate table,
+plus criterion and necessary conditions. Full
+H2 untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
