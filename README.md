@@ -10795,6 +10795,33 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### OeisA303656.conjecture.R1.H2.R1.H3 — prime-factor parity subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/OeisA303656.conjecture.R1.H2.R1.H3
+- Files: `math/OeisA303656.conjecture.R1.H2.R1.H3/A303656H3Subcases.lean`,
+  `math/OeisA303656.conjecture.R1.H2.R1.H3/README.md`,
+  `math/OeisA303656.conjecture.R1.H2.R1.H3/PR-body.md`
+
+Entry 367 is **explicitly non-progress**
+(genuine-solve steer; eight scout batches;
+Erdos366, arxiv-2602.08286, mo-503833 and
+oeis-a032446 candidates analysed first):
+for every `500 < n ≤ 4500`, `n % 4 = 3`,
+witnesses `c, d` with `9^c + 5^d ≤ n` and
+every prime factor `q ≡ 3 [MOD 4]` of the
+remainder to an even power, by a
+1000-entry factorisation-certificate table,
+kernel-checked, plus a remainder-1
+criterion and necessary conditions.
+Full H3 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
