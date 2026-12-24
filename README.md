@@ -10582,6 +10582,30 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a020483.R1.H2.R1.H4 — prime p with p + 2n prime, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a020483.R1.H2.R1.H4
+- Files: `math/oeis-a020483.R1.H2.R1.H4/A020483H4Subcases.lean`,
+  `math/oeis-a020483.R1.H2.R1.H4/README.md`,
+  `math/oeis-a020483.R1.H2.R1.H4/PR-body.md`
+
+Entry 359 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+Giuga-type, evil-binomial, exponential
+Diophantine and sigma candidates
+analysed/searched, no full proof): prime `p`
+with `p + 2 * n` prime for `5500 < n ≤ 7500`,
+by a 2,000-entry witness table kernel-checked
+in eight chunks of 250, plus a criterion and
+necessary conditions. Full H4 untouched.
+Crowding unverified; handoffs/reviews not read
+or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
