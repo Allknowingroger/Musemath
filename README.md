@@ -10977,6 +10977,8 @@ standard only.
 
 - Entry 432: `boolean-identity-implies-not-16` subcases (CS, Lean) — valid term contains x, single axiom contains both not and implies, ¬¬x valid but not a single axiom, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/boolean-identity-implies-not-16/README.md)
 
+- Entry 433: `surjective-ca-dense-periodic` subcases (CS, Lean) — periodic points dense for identity, shift iterates and finite-iterate-identity maps, spatially periodic window extension, finite-ring surjectivity forces periodicity, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/surjective-ca-dense-periodic/README.md)
+
 ## Build and verify
 
 
