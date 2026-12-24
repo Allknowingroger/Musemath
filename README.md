@@ -10905,6 +10905,8 @@ standard only.
 
 - Entry 396: `oeis-a377224.R1.H2.R1.H2` subcases (math, Lean) — `25k²+y²+z²=20n+2` for `n%3=1`, `3000 < n ≤ 8998`, explicitly non-progress; crowding unverified. [evidence](math/oeis-a377224.R1.H2.R1.H2/README.md)
 
+- Entry 397: `oeis-a265652.R2.H2` subcases (math, Lean) — `4p+13q=r` for `r%26=1`, `4083 < r ≤ 56083`, explicitly non-progress; crowding unverified. [evidence](math/oeis-a265652.R2.H2/README.md)
+
 ## Build and verify
 
 
