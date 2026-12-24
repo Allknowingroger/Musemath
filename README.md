@@ -10983,6 +10983,8 @@ standard only.
 
 - Entry 435: `shuffle-squares-4-avoidable` subcases (CS, Lean) — shuffle-square parity necessities, distinct-letter words free, binary words of length ≥4 contain a shuffle-square factor, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/shuffle-squares-4-avoidable/README.md)
 
+- Entry 436: `median-comparisons` subcases (CS, Lean) — median certification/uniqueness, win/loss counting bounds, explicit optimal strategies for 3 and 5 values, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/median-comparisons/README.md)
+
 ## Build and verify
 
 
