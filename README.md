@@ -10881,6 +10881,8 @@ standard only.
 
 - Entry 384: `oeis-a124867.R1.H2` non-progress subcases (math, Lean) — distinct primes `p < q < r`, `p + q + r = n` for `1017 < n ≤ 3017`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a124867.R1.H2/README.md)
 
+- Entry 385: `mo-135608.R1.H2` non-progress subcases (math, Lean) — `8n+3=(2k-1)^2+2p`, `k>0`, `p` prime for `200 < n ≤ 2200`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/mo-135608.R1.H2/README.md)
+
 ## Build and verify
 
 
