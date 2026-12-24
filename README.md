@@ -10913,6 +10913,8 @@ standard only.
 
 - Entry 400: `oeis-a283929.R1.H2` subcases (math, Lean) — `t + p·q = n` with `t` prime, `t±2` prime, `p < q` prime for `300 < n ≤ 2300`, explicitly non-progress; crowding unverified. [evidence](math/oeis-a283929.R1.H2/README.md)
 
+- Entry 401: `sync-avoiding-word-2n-2` subcases (CS, Lean) — avoiding word ≤ reset length + 1 in general, full `2n-2` bound for `n = 2` every alphabet, own explicit automaton definitions, explicitly non-progress; crowding unverified. [evidence](cs/sync-avoiding-word-2n-2/README.md)
+
 ## Build and verify
 
 
