@@ -10985,6 +10985,8 @@ standard only.
 
 - Entry 436: `median-comparisons` subcases (CS, Lean) — median certification/uniqueness, win/loss counting bounds, explicit optimal strategies for 3 and 5 values, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/median-comparisons/README.md)
 
+- Entry 437: `little-shift-equivalence-full-2-shift` subcases (CS, Lean) — shift-equivalence factorisation criterion, trace necessity at large powers, full 1×1 and 2×2 cases, irreducible 3×3 lag-2 example, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/little-shift-equivalence-full-2-shift/README.md)
+
 ## Build and verify
 
 
