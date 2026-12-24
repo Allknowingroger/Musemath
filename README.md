@@ -10899,6 +10899,8 @@ standard only.
 
 - Entry 393: `oeis-a100570.R1.H2` subcases (math, Lean) — `n = k^2 + p*q` with `p q` prime for odd `1025 ≤ n ≤ 5023`, explicitly non-progress; crowding unverified. [evidence](math/oeis-a100570.R1.H2/README.md)
 
+- Entry 394: `oeis-a263977.R1.H2` subcases (math, Lean) — prime `p` with `k^2 + p^2` prime for even `302 ≤ k ≤ 1300`, explicitly non-progress; crowding unverified. [evidence](math/oeis-a263977.R1.H2/README.md)
+
 ## Build and verify
 
 
