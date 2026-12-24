@@ -10480,6 +10480,33 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a085758.R1.H2 — totient duplicate for 1764 dividing x, non-progress subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a085758.R1.H2
+- Files: `math/oeis-a085758.R1.H2/A085758Subcases.lean`,
+  `math/oeis-a085758.R1.H2/README.md`,
+  `math/oeis-a085758.R1.H2/PR-body.md`
+
+Entry 355 is explicitly **non-progress**
+(genuine-solve steer, eight scout batches a-h;
+sigma mod n, Erdos 699, `10^(2^k)+1`, Rule 30
+and `3 * totient k = k + 1` candidates
+analysed/searched, no full proof): the stated
+H2 conclusion whenever `¬ 43^2 ∣ x`, via the
+totient-preserving `43`/`42` transformation,
+and under `27 ∣ x` whenever `¬ 127^2 ∣ x` via
+the `127`/`126` transformation, plus necessary
+witness conditions. The case `43^2 ∣ x`
+without extra hypotheses and the full H2 are
+untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
