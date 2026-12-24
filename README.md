@@ -10923,6 +10923,8 @@ standard only.
 
 - Entry 405: `similar-2x2-implies-sse` subcases (CS, Lean) — strong-shift-equivalence chain over `ℕ` is symmetric and trace-preserving, similarity with nonnegative conjugator `P` and nonnegative `A * P⁻¹` is a single step, permutation conjugation is a single step, and the unresolved-region pair `!![0,1;3,1]` / `!![1,1;3,0]` (`det = -3 < -2 tr`, `|det|` prime) is joined in one step, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/similar-2x2-implies-sse/README.md)
 
+- Entry 406: `extremal-square-free-four-letters` subcases (CS, Lean) — inserting an absent letter anywhere preserves square-freeness (any alphabet), so a word missing a letter admits a square-free insertion, a counterexample must use every letter, four-letter words of length at most one admit an insertion, and an explicit length-20 word is square-free with exactly 18 valid insertions, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/extremal-square-free-four-letters/README.md)
+
 ## Build and verify
 
 
