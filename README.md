@@ -10863,6 +10863,8 @@ standard only.
 
 - Entry 375: `Erdos287.erdos_287.R2.H1` non-progress subcases (math, Lean) — prime `p` in `[N,2N]` with `(p+1)/2` prime for `79 ≤ N ≤ 2078`, by kernel-checked witness table; threshold `N₀ ≥ 79`; full H1 untouched; crowding unverified. [evidence](math/Erdos287.erdos_287.R2.H1/README.md)
 
+- Entry 376: `oeis-a401145.R1.H2` non-progress subcases (math, Lean) — partition of even `n` with `n + product` prime for `4 ≤ n ≤ 2002`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a401145.R1.H2/README.md)
+
 ## Build and verify
 
 
