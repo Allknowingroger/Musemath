@@ -10720,6 +10720,31 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a219026.R1.H1.R1.H2.R1.H2 — prime triple subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a219026.R1.H1.R1.H2.R1.H2
+- Files: `math/oeis-a219026.R1.H1.R1.H2.R1.H2/A219026H2Subcases.lean`,
+  `math/oeis-a219026.R1.H1.R1.H2.R1.H2/README.md`,
+  `math/oeis-a219026.R1.H1.R1.H2.R1.H2/PR-body.md`
+
+Entry 364 is **explicitly non-progress**
+(genuine-solve steer; eight scout batches,
+desk recovered after the iterations 173-175
+outage; UnionClosed tight, ternary-form,
+`2^n(√3 ± √2)` and totient-product candidates
+analysed first): for odd `1150 < n ≤ 3149` a
+prime `p ≤ n` with `2n - p` and `2n + p - 2`
+both prime, by a 1000-entry witness table,
+kernel-checked, plus a `p = 3` criterion and
+necessary conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
