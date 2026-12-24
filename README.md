@@ -10857,6 +10857,8 @@ standard only.
 
 - Entry 372: `OeisA234642.conjecture.R2.H2.R1.H2` non-progress subcases (math, Lean) — prime split `p`, `2t-p` for `2000 < t ≤ 4000` by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/OeisA234642.conjecture.R2.H2.R1.H2/README.md)
 
+- Entry 373: `mo-65487.R3.H2` non-progress subcases (math, Lean) — sigma equation `sigma(2z-1)=3z` forces `z` even under odd-exponent criterion and for `z ≤ 2001` by kernel-checked factorisation table; full H2 untouched; crowding unverified. [evidence](math/mo-65487.R3.H2/README.md)
+
 ## Build and verify
 
 
