@@ -10770,6 +10770,31 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### OeisA227923.conjecture_4.R1.H2.R1.H2 — prime quadruple split subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/OeisA227923.conjecture_4.R1.H2.R1.H2
+- Files: `math/OeisA227923.conjecture_4.R1.H2.R1.H2/A227923H2Subcases.lean`,
+  `math/OeisA227923.conjecture_4.R1.H2.R1.H2/README.md`,
+  `math/OeisA227923.conjecture_4.R1.H2.R1.H2/PR-body.md`
+
+Entry 366 is **explicitly non-progress**
+(genuine-solve steer; eight scout batches;
+mo-243771, mse-5097283, oeis-a227282 and
+oeis-a230261 candidates analysed first):
+for every `1151 < n ≤ 2151` a split
+`x + y = n` with `6x-1`, `12x-1`, `6y-1`,
+`6y+5` all prime, by a 1000-entry witness
+table, kernel-checked, plus an `x = 1`
+criterion and necessary conditions
+(`x < n`, `y < n`). Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
