@@ -10941,6 +10941,8 @@ standard only.
 
 - Entry 414: `nonchalant-words-three-letters` subcases (CS, Lean) — absent-letter insertion preserves square-freeness, missing-letter Fin 3 word extendable, binary square-free length at most 3, eighth greedy word square-free, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/nonchalant-words-three-letters/README.md)
 
+- Entry 415: `srs-aaa-babb` subcases (CS, Lean) — b-count invariant, length changes −3/+1, no infinite rewrite sequence from a word with at most two b's, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/srs-aaa-babb/README.md)
+
 ## Build and verify
 
 
