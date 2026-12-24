@@ -10859,6 +10859,8 @@ standard only.
 
 - Entry 373: `mo-65487.R3.H2` non-progress subcases (math, Lean) — sigma equation `sigma(2z-1)=3z` forces `z` even under odd-exponent criterion and for `z ≤ 2001` by kernel-checked factorisation table; full H2 untouched; crowding unverified. [evidence](math/mo-65487.R3.H2/README.md)
 
+- Entry 374: `oeis-a306240.R1.H3` non-progress subcases (math, Lean) — every `n < 2000` is `x^6+y^3+z(z+1)+w(w+1)`, `x ≤ 2`, by kernel-checked witness table; full H3 untouched; crowding unverified. [evidence](math/oeis-a306240.R1.H3/README.md)
+
 ## Build and verify
 
 
