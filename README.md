@@ -10935,6 +10935,8 @@ standard only.
 
 - Entry 411: `shuffle-square-two-cuts` subcases (CS, Lean) — at most four runs and one letter occurring exactly twice need at most two cuts, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/shuffle-square-two-cuts/README.md)
 
+- Entry 412: `e-lions-grid` subcases (CS, Lean) — row sweep with n lions clears the n × n grid in n − 1 rounds, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/e-lions-grid/README.md)
+
 ## Build and verify
 
 
