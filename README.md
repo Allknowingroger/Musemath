@@ -10925,6 +10925,8 @@ standard only.
 
 - Entry 406: `extremal-square-free-four-letters` subcases (CS, Lean) — inserting an absent letter anywhere preserves square-freeness (any alphabet), so a word missing a letter admits a square-free insertion, a counterexample must use every letter, four-letter words of length at most one admit an insertion, and an explicit length-20 word is square-free with exactly 18 valid insertions, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/extremal-square-free-four-letters/README.md)
 
+- Entry 407: `firing-squad-five-states` subcases (CS, Lean) — cell i is quiescent at every time t < i, length-n and length-m evolutions agree at cell i while i + t + 2 < 2n, hence any rule synchronising every length n ≥ 2 for the first time does so at time at least 2n − 2, and at least three states are necessary, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/firing-squad-five-states/README.md)
+
 ## Build and verify
 
 
