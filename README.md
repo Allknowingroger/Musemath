@@ -10893,6 +10893,8 @@ standard only.
 
 - Entry 390: `OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.R1.H2` non-progress subcases (math, Lean) — `sigma_1(m^2)` does not divide `m^2*sigma_0(m^2)` for odd `15 ≤ m ≤ 2013`, by kernel-checked factorisation-certificate table; full H2 untouched; crowding unverified. [evidence](math/OeisA1599.eq_one_of_odd_of_a.R1.H2.R1.H1.R1.H2/README.md)
 
+- Entry 391: `oeis-a190786.R1.H2` non-progress subcases (math, Lean) — `sigma_1(2m-1) ≠ 3m` for odd `m ≤ 1999`, by kernel-checked factorisation-certificate table; full H2 untouched; crowding unverified. [evidence](math/oeis-a190786.R1.H2/README.md)
+
 ## Build and verify
 
 
