@@ -10979,6 +10979,8 @@ standard only.
 
 - Entry 433: `surjective-ca-dense-periodic` subcases (CS, Lean) — periodic points dense for identity, shift iterates and finite-iterate-identity maps, spatially periodic window extension, finite-ring surjectivity forces periodicity, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/surjective-ca-dense-periodic/README.md)
 
+- Entry 434: `chvatal-sankoff-binary` subcases (CS, Lean) — common-subsequence characterisation of LCS length, pointwise append superadditivity, length bounds, monotonicity, reversal invariance, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/chvatal-sankoff-binary/README.md)
+
 ## Build and verify
 
 
