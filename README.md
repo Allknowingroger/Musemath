@@ -10939,6 +10939,8 @@ standard only.
 
 - Entry 413: `rich-words-threshold-five` subcases (CS, Lean) — at most n + 1 distinct palindromic factors, reversal invariance, one new factor per rich extension, explicit rich square-free word length 21 over five letters, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/rich-words-threshold-five/README.md)
 
+- Entry 414: `nonchalant-words-three-letters` subcases (CS, Lean) — absent-letter insertion preserves square-freeness, missing-letter Fin 3 word extendable, binary square-free length at most 3, eighth greedy word square-free, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/nonchalant-words-three-letters/README.md)
+
 ## Build and verify
 
 
