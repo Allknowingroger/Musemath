@@ -10937,6 +10937,8 @@ standard only.
 
 - Entry 412: `e-lions-grid` subcases (CS, Lean) — row sweep with n lions clears the n × n grid in n − 1 rounds, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/e-lions-grid/README.md)
 
+- Entry 413: `rich-words-threshold-five` subcases (CS, Lean) — at most n + 1 distinct palindromic factors, reversal invariance, one new factor per rich extension, explicit rich square-free word length 21 over five letters, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/rich-words-threshold-five/README.md)
+
 ## Build and verify
 
 
