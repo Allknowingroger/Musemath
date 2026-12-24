@@ -10871,6 +10871,8 @@ standard only.
 
 - Entry 379: `OeisA236998.conjecture_2.R1.H2` non-progress subcases (math, Lean) — `IsSquare (φ(k)·φ(n−k)+1)` with `0 < k`, `2k < n` for `5000 < n ≤ 7000`, by kernel-checked witness/factorisation-certificate table; full H2 untouched; crowding unverified. [evidence](math/OeisA236998.conjecture_2.R1.H2/README.md)
 
+- Entry 380: `oeis-a157996.R1.H1.R1.H2` non-progress subcases (math, Lean) — primes `p₁ + 2 < p₂` with `q = 1 + p₁ + p₂` for prime `400 < q ≤ 2400`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a157996.R1.H1.R1.H2/README.md)
+
 ## Build and verify
 
 
