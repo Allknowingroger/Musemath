@@ -10961,6 +10961,8 @@ standard only.
 
 - Entry 424: `apn-distance-one` subcases (CS, Lean) — APN equivalent to Sidon graph, one-point neighbour derivative-image avoidance, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/apn-distance-one/README.md)
 
+- Entry 425: `sync-rank-conjecture` subcases (CS, Lean) — rank monotonicity, (n-r)^2 bound for r ≥ n-1 unless all letters bijective, sharp 4-state example, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/sync-rank-conjecture/README.md)
+
 ## Build and verify
 
 
