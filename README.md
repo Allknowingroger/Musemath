@@ -10745,6 +10745,31 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### oeis-a072296.R1.H2 — distinct symmetric prime pair subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/oeis-a072296.R1.H2
+- Files: `math/oeis-a072296.R1.H2/A072296H2Subcases.lean`,
+  `math/oeis-a072296.R1.H2/README.md`,
+  `math/oeis-a072296.R1.H2/PR-body.md`
+
+Entry 365 is **explicitly non-progress**
+(genuine-solve steer; eight scout batches;
+mse-3897185, oeis-a056851, oeis-a267824,
+oeis-a060318 and oeis-a085758.R2 candidates
+analysed first): for every `5 ≤ q ≤ 2004`
+distinct primes `r, s` with `r + s = 2q`, by a
+2000-entry witness table, kernel-checked,
+plus an `r = 3` criterion and necessary
+conditions (both witnesses odd). Full H2
+untouched. Crowding unverified;
+handoffs/reviews not read or used; nothing
+submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
