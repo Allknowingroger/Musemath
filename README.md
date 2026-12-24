@@ -10663,6 +10663,34 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+### OeisA234246.conjecture_3.R1.H2 — distinct-prime Goldbach subcases (math, Lean)
+
+- Problem page: https://lefttosolve.com/p/OeisA234246.conjecture_3.R1.H2
+- Files: `math/OeisA234246.conjecture_3.R1.H2/A234246H2Subcases.lean`,
+  `math/OeisA234246.conjecture_3.R1.H2/README.md`,
+  `math/OeisA234246.conjecture_3.R1.H2/PR-body.md`
+
+Entry 362 is **explicitly non-progress**
+(genuine-solve steer; desk dealing still
+returned `main_index_unavailable`, so stored
+scout metadata was used and no lease/desk
+notes were obtained, disclosed; Fermat-number,
+cousin-prime-gap, smooth S-unit,
+Sierpinski-type and `n^6 + 6^n` candidates
+analysed first): distinct primes `p q` with
+`p + q = e` and `p ≤ 128` for even
+`8 ≤ e ≤ 4006`, by a 2000-entry witness table,
+kernel-checked in eight chunks of 250, plus
+the criterion `e - 3` prime and necessary
+witness conditions. Full H2 untouched.
+Crowding unverified; handoffs/reviews not
+read or used; nothing submitted upstream.
+
+Checked locally: Lean v4.33.1 / Mathlib v4.33.1
+pinned, `lake env lean` exit 0, no
+`sorry`/`admit`/`native_decide`, `#print axioms`
+standard only.
+
 ## Build and verify
 
 
