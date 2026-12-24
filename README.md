@@ -10945,6 +10945,8 @@ standard only.
 
 - Entry 416: `shannon-capacity-computable` subcases (CS, Lean) — strong-product independence, supermultiplicativity along squares, complete/edgeless cases, C5 square 5-set, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/shannon-capacity-computable/README.md)
 
+- Entry 417: `e-queue-number-planar` subcases (CS, Lean) — n/2-queue layout for any n-vertex graph, nested matching lower bound, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/e-queue-number-planar/README.md)
+
 ## Build and verify
 
 
