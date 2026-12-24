@@ -10885,6 +10885,8 @@ standard only.
 
 - Entry 386: `oeis-a155114.R1.H2` non-progress subcases (math, Lean) — `n=p+fib i+2 fib j`, odd prime `p`, `i,j ≥ 1` for `300 < n ≤ 2300`, by kernel-checked witness table; full H2 untouched; crowding unverified. [evidence](math/oeis-a155114.R1.H2/README.md)
 
+- Entry 387: `oeis-a336701.R1.H1.R1.H2` non-progress subcases (math, Lean) — `sigma 1 k ≠ 4k+2` for even `2 ≤ k ≤ 2000`, by kernel-checked factorisation-certificate table; full H2 untouched; crowding unverified. [evidence](math/oeis-a336701.R1.H1.R1.H2/README.md)
+
 ## Build and verify
 
 
