@@ -10965,6 +10965,8 @@ standard only.
 
 - Entry 426: `apn-permutation-dim8` subcases (CS, Lean) — APN derivative fibres exactly two, image half the group, injective derivative misses 0, no APN permutation in dimension 2, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/apn-permutation-dim8/README.md)
 
+- Entry 427: `fractran-23-no323` subcases (CS, Lean) — 3/2 walk y+t=y0+3·evens, odd/even run scaling identities and 2^n divisibility, y≥0 first 10000 steps, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/fractran-23-no323/README.md)
+
 ## Build and verify
 
 
