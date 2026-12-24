@@ -10949,6 +10949,8 @@ standard only.
 
 - Entry 418: `e-track-number-planar` subcases (CS, Lean) — singleton-track n-layout, clique lower bound (complete graph exactly n), subgraph restriction, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/e-track-number-planar/README.md)
 
+- Entry 419: `online-makespan-four-machines` subcases (CS, Lean) — quarter-load bound, list-scheduling 7/4 criterion, explicit 3/2 adversary, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/online-makespan-four-machines/README.md)
+
 ## Build and verify
 
 
