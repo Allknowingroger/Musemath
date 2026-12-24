@@ -10849,6 +10849,8 @@ pinned, `lake env lean` exit 0, no
 `sorry`/`admit`/`native_decide`, `#print axioms`
 standard only.
 
+- Entry 369: `oeis-a014091.R1.H2` non-progress subcases (math, Lean) — Goldbach conclusion for even `1002 < n ≤ 5002` by kernel-checked 2000-entry witness table, criterion and necessary bounds; full H2 untouched, crowding unverified. [evidence](math/oeis-a014091.R1.H2/README.md)
+
 ## Build and verify
 
 
