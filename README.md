@@ -11003,6 +11003,8 @@ standard only.
 
 - Entry 445: `binary-q-fano-plane` subcases (CS, Lean) — counting bound 381, exact-cover equality case, point degree 21, pair-counting bound, classical Fano plane, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/binary-q-fano-plane/README.md)
 
+- Entry 446: `path-query-determinacy-union-views` subcases (CS, Lean) — composition `q_{a+b} = q_a ∘ q_b`, singleton view determines multiples, residue-complete and long-view obstructions, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/path-query-determinacy-union-views/README.md)
+
 ## Build and verify
 
 
