@@ -10987,6 +10987,8 @@ standard only.
 
 - Entry 437: `little-shift-equivalence-full-2-shift` subcases (CS, Lean) — shift-equivalence factorisation criterion, trace necessity at large powers, full 1×1 and 2×2 cases, irreducible 3×3 lag-2 example, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/little-shift-equivalence-full-2-shift/README.md)
 
+- Entry 438: `pure-dejean-words-all` subcases (CS, Lean) — repetition-exponent monotonicity and factor heredity, periods add/multiply, below exponent 2 no equal adjacents, binary 7/4 maximum length 3, explicit ternary/quaternary threshold examples, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/pure-dejean-words-all/README.md)
+
 ## Build and verify
 
 
