@@ -11025,6 +11025,8 @@ standard only.
 
 - Entry 456: `two-connected-polyominoes-translations` subcases (CS, Lean) — translate cardinality/disjointness, connectedness preserved, tiling counting and colouring invariants, bounded tiling decidable, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos, code mirrors only, non-duplicate not crowded. [evidence](cs/two-connected-polyominoes-translations/README.md)
 
+- Entry 457: `eppa-finite-tournaments` subcases (CS, Lean) — singleton partial automorphisms, outdegree preserved, EPPA witness vertex-transitive on image, EPPA for ≤2 vertices via directed 3-cycle, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos, code mirrors only, non-duplicate not crowded. [evidence](cs/eppa-finite-tournaments/README.md)
+
 ## Build and verify
 
 
