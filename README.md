@@ -11011,6 +11011,8 @@ standard only.
 
 - Entry 449: `kolakoski-complement` subcases (CS, Lean) — complement keeps run lengths, finite self-describing words only `[]`/`[1]`, complement of a Kolakoski prefix is not a swapped-start prefix, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/kolakoski-complement/README.md)
 
+- Entry 450: `ufa-complement-exponential` subcases (CS, Lean) — subset-construction complement DFA with `2^n` states is unambiguous, fooling-set state lower bound, deterministic complement by flipping acceptance, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/ufa-complement-exponential/README.md)
+
 ## Build and verify
 
 
