@@ -11009,6 +11009,8 @@ standard only.
 
 - Entry 448: `e-lis-stream` subcases (CS, Lean) — LIS bounds, deterministic streaming state must distinguish factor-2-separated prefixes, injective on `range (3^k)`, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/e-lis-stream/README.md)
 
+- Entry 449: `kolakoski-complement` subcases (CS, Lean) — complement keeps run lengths, finite self-describing words only `[]`/`[1]`, complement of a Kolakoski prefix is not a swapped-start prefix, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/kolakoski-complement/README.md)
+
 ## Build and verify
 
 
