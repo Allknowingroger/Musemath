@@ -11029,6 +11029,8 @@ standard only.
 
 - Entry 458: `atsp-subtour-factor-two` subcases (CS, Lean) — tour indicator subtour-feasible, feasible-cost lower bound, n=3 convex-combination ratio 1, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos, upstream variant proof path, crowded at variant level. [evidence](cs/atsp-subtour-factor-two/README.md)
 
+- Entry 459: `restricted-chase-termination-guarded-multihead` subcases (CS, Lean) — satisfaction/step monotonicity, satisfied trigger never re-applicable, bounded-instance termination, guarded triggers finite, chain rule always applicable, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos/title, code mirrors only, non-duplicate not crowded. [evidence](cs/restricted-chase-termination-guarded-multihead/README.md)
+
 ## Build and verify
 
 
