@@ -11031,6 +11031,8 @@ standard only.
 
 - Entry 459: `restricted-chase-termination-guarded-multihead` subcases (CS, Lean) — satisfaction/step monotonicity, satisfied trigger never re-applicable, bounded-instance termination, guarded triggers finite, chain rule always applicable, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos/title, code mirrors only, non-duplicate not crowded. [evidence](cs/restricted-chase-termination-guarded-multihead/README.md)
 
+- Entry 460: `word-equations-in-np` subcases (CS, Lean) — evaluation/substitution, satisfiability backwards under substitution, Xa=aX forces X=aⁿ, bounded-certificate checking and length bound, length obstruction, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos/title, code statements/mirrors only, non-duplicate not crowded. [evidence](cs/word-equations-in-np/README.md)
+
 ## Build and verify
 
 
