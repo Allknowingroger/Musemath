@@ -11023,6 +11023,8 @@ standard only.
 
 - Entry 455: `vass5-elementary` subcases (CS, Lean) — translation invariance, transition/coverability monotonicity, sign-definite and empty cases, dimension-one semigroup characterisation with gcd obstruction, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos, code mirrors only, non-duplicate not crowded. [evidence](cs/vass5-elementary/README.md)
 
+- Entry 456: `two-connected-polyominoes-translations` subcases (CS, Lean) — translate cardinality/disjointness, connectedness preserved, tiling counting and colouring invariants, bounded tiling decidable, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos, code mirrors only, non-duplicate not crowded. [evidence](cs/two-connected-polyominoes-translations/README.md)
+
 ## Build and verify
 
 
