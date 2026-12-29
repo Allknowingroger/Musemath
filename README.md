@@ -11027,6 +11027,8 @@ standard only.
 
 - Entry 457: `eppa-finite-tournaments` subcases (CS, Lean) — singleton partial automorphisms, outdegree preserved, EPPA witness vertex-transitive on image, EPPA for ≤2 vertices via directed 3-cycle, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos, code mirrors only, non-duplicate not crowded. [evidence](cs/eppa-finite-tournaments/README.md)
 
+- Entry 458: `atsp-subtour-factor-two` subcases (CS, Lean) — tour indicator subtour-feasible, feasible-cost lower bound, n=3 convex-combination ratio 1, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos, upstream variant proof path, crowded at variant level. [evidence](cs/atsp-subtour-factor-two/README.md)
+
 ## Build and verify
 
 
