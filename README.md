@@ -10995,6 +10995,8 @@ standard only.
 
 - Entry 441: `anti-recurrence-bounded` subcases (CS, Lean) — A-gap at least kτ, discrepancy drops at most 1 per step, linear lower bound, B-gap upper bound, exact rank identity for the discrepancy, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/anti-recurrence-bounded/README.md)
 
+- Entry 442: `single-axiom-implication-negation-21` subcases (CS, Lean) — candidate axiom is a tautology, derivability (substitution + modus ponens) is sound, weakening `CpCqp` derivable by explicit condensed-detachment derivation, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/single-axiom-implication-negation-21/README.md)
+
 ## Build and verify
 
 
