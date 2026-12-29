@@ -11021,6 +11021,8 @@ standard only.
 
 - Entry 454: `positivity-order-6` subcases (CS, Lean) — nonneg/positive coefficients give positivity, closure under sum/scalar/shift, order-one geometric criterion, eventually-periodic finite check, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos, code mirrors only, non-duplicate not crowded. [evidence](cs/positivity-order-6/README.md)
 
+- Entry 455: `vass5-elementary` subcases (CS, Lean) — translation invariance, transition/coverability monotonicity, sign-definite and empty cases, dimension-one semigroup characterisation with gcd obstruction, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos, code mirrors only, non-duplicate not crowded. [evidence](cs/vass5-elementary/README.md)
+
 ## Build and verify
 
 
