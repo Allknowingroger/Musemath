@@ -11017,6 +11017,8 @@ standard only.
 
 - Entry 452: `e-topp46-3d-orth-2bend` subcases (CS, Lean) — two bends always join two grid points, one bend iff shared coordinate, six directions force degree at most 6, own explicit definitions, explicitly non-progress; GitHub exact-ID/title search: non-duplicate, no proof on main by path metadata. [evidence](cs/e-topp46-3d-orth-2bend/README.md)
 
+- Entry 453: `positional-nash-reachability-games` subcases (CS, Lean) — deviation-reachability characterisation, no profitable deviation for deterministic games or a player owning no vertex, equilibria in deterministic/start-in-all-targets cases, own explicit definitions, explicitly non-progress; GitHub exact-ID/title search: no exact-ID PR, upstream variant proof path, crowded at variant level. [evidence](cs/positional-nash-reachability-games/README.md)
+
 ## Build and verify
 
 
