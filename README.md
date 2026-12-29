@@ -11001,6 +11001,8 @@ standard only.
 
 - Entry 444: `efx-existence-additive` subcases (CS, Lean) — envy-free ⇒ EFX ⇒ EF1, bundles of at most one good, existence when m ≤ n, disjoint supports and one agent, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/efx-existence-additive/README.md)
 
+- Entry 445: `binary-q-fano-plane` subcases (CS, Lean) — counting bound 381, exact-cover equality case, point degree 21, pair-counting bound, classical Fano plane, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/binary-q-fano-plane/README.md)
+
 ## Build and verify
 
 
