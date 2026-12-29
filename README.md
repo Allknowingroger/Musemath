@@ -10993,6 +10993,8 @@ standard only.
 
 - Entry 440: `de-bruijn-minimum-discrepancy` subcases (CS, Lean) — discrepancy-bound monotonicity and length bound, run lower bound, explicit de Bruijn examples of discrepancy 3 for (3,2)/(4,2), 2 for (5,2), 3 for (3,3), own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/de-bruijn-minimum-discrepancy/README.md)
 
+- Entry 441: `anti-recurrence-bounded` subcases (CS, Lean) — A-gap at least kτ, discrepancy drops at most 1 per step, linear lower bound, B-gap upper bound, exact rank identity for the discrepancy, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/anti-recurrence-bounded/README.md)
+
 ## Build and verify
 
 
