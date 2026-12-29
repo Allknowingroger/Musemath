@@ -10991,6 +10991,8 @@ standard only.
 
 - Entry 439: `s-combinator-word-problem` subcases (CS, Lean) — leaf-count monotonicity, normal-form classification, parallel-reduction diamond and confluence, uniqueness of normal forms, convertibility of normalising terms decided by normal forms, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/s-combinator-word-problem/README.md)
 
+- Entry 440: `de-bruijn-minimum-discrepancy` subcases (CS, Lean) — discrepancy-bound monotonicity and length bound, run lower bound, explicit de Bruijn examples of discrepancy 3 for (3,2)/(4,2), 2 for (5,2), 3 for (3,3), own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/de-bruijn-minimum-discrepancy/README.md)
+
 ## Build and verify
 
 
