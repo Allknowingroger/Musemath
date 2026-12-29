@@ -10999,6 +10999,8 @@ standard only.
 
 - Entry 443: `two-rule-termination` subcases (CS, Lean) — decreasing-measure / length-reducing / letter-weight termination criteria, length-preserving repeat over a finite alphabet, explicit growing and looping nonterminating systems, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/two-rule-termination/README.md)
 
+- Entry 444: `efx-existence-additive` subcases (CS, Lean) — envy-free ⇒ EFX ⇒ EF1, bundles of at most one good, existence when m ≤ n, disjoint supports and one agent, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/efx-existence-additive/README.md)
+
 ## Build and verify
 
 
