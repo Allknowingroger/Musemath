@@ -11019,6 +11019,8 @@ standard only.
 
 - Entry 453: `positional-nash-reachability-games` subcases (CS, Lean) — deviation-reachability characterisation, no profitable deviation for deterministic games or a player owning no vertex, equilibria in deterministic/start-in-all-targets cases, own explicit definitions, explicitly non-progress; GitHub exact-ID/title search: no exact-ID PR, upstream variant proof path, crowded at variant level. [evidence](cs/positional-nash-reachability-games/README.md)
 
+- Entry 454: `positivity-order-6` subcases (CS, Lean) — nonneg/positive coefficients give positivity, closure under sum/scalar/shift, order-one geometric criterion, eventually-periodic finite check, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos, code mirrors only, non-duplicate not crowded. [evidence](cs/positivity-order-6/README.md)
+
 ## Build and verify
 
 
