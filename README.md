@@ -11005,6 +11005,8 @@ standard only.
 
 - Entry 446: `path-query-determinacy-union-views` subcases (CS, Lean) — composition `q_{a+b} = q_a ∘ q_b`, singleton view determines multiples, residue-complete and long-view obstructions, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/path-query-determinacy-union-views/README.md)
 
+- Entry 447: `conjunctive-complement-closure` subcases (CS, Lean) — derivation monotonicity, closure under union and intersection, finite/empty/full languages conjunctive, complement closure for finite complement, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/conjunctive-complement-closure/README.md)
+
 ## Build and verify
 
 
