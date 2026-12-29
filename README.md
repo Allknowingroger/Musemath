@@ -10989,6 +10989,8 @@ standard only.
 
 - Entry 438: `pure-dejean-words-all` subcases (CS, Lean) — repetition-exponent monotonicity and factor heredity, periods add/multiply, below exponent 2 no equal adjacents, binary 7/4 maximum length 3, explicit ternary/quaternary threshold examples, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/pure-dejean-words-all/README.md)
 
+- Entry 439: `s-combinator-word-problem` subcases (CS, Lean) — leaf-count monotonicity, normal-form classification, parallel-reduction diamond and confluence, uniqueness of normal forms, convertibility of normalising terms decided by normal forms, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/s-combinator-word-problem/README.md)
+
 ## Build and verify
 
 
