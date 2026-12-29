@@ -10997,6 +10997,8 @@ standard only.
 
 - Entry 442: `single-axiom-implication-negation-21` subcases (CS, Lean) — candidate axiom is a tautology, derivability (substitution + modus ponens) is sound, weakening `CpCqp` derivable by explicit condensed-detachment derivation, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/single-axiom-implication-negation-21/README.md)
 
+- Entry 443: `two-rule-termination` subcases (CS, Lean) — decreasing-measure / length-reducing / letter-weight termination criteria, length-preserving repeat over a finite alphabet, explicit growing and looping nonterminating systems, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/two-rule-termination/README.md)
+
 ## Build and verify
 
 
