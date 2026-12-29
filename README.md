@@ -11013,6 +11013,8 @@ standard only.
 
 - Entry 450: `ufa-complement-exponential` subcases (CS, Lean) — subset-construction complement DFA with `2^n` states is unambiguous, fooling-set state lower bound, deterministic complement by flipping acceptance, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/ufa-complement-exponential/README.md)
 
+- Entry 451: `sort-23-elements` subcases (CS, Lean) — counting bound formalised: correct sorting decision tree has depth at least 75 for 23 elements, Ford–Johnson count 76, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/sort-23-elements/README.md)
+
 ## Build and verify
 
 
