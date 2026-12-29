@@ -11007,6 +11007,8 @@ standard only.
 
 - Entry 447: `conjunctive-complement-closure` subcases (CS, Lean) — derivation monotonicity, closure under union and intersection, finite/empty/full languages conjunctive, complement closure for finite complement, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/conjunctive-complement-closure/README.md)
 
+- Entry 448: `e-lis-stream` subcases (CS, Lean) — LIS bounds, deterministic streaming state must distinguish factor-2-separated prefixes, injective on `range (3^k)`, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/e-lis-stream/README.md)
+
 ## Build and verify
 
 
