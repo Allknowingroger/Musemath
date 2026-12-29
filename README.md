@@ -11015,6 +11015,8 @@ standard only.
 
 - Entry 451: `sort-23-elements` subcases (CS, Lean) — counting bound formalised: correct sorting decision tree has depth at least 75 for 23 elements, Ford–Johnson count 76, own explicit definitions, explicitly non-progress; crowding unverified. [evidence](cs/sort-23-elements/README.md)
 
+- Entry 452: `e-topp46-3d-orth-2bend` subcases (CS, Lean) — two bends always join two grid points, one bend iff shared coordinate, six directions force degree at most 6, own explicit definitions, explicitly non-progress; GitHub exact-ID/title search: non-duplicate, no proof on main by path metadata. [evidence](cs/e-topp46-3d-orth-2bend/README.md)
+
 ## Build and verify
 
 
