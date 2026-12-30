@@ -11085,6 +11085,8 @@ standard only.
 
 - Entry 486: `g-smallest-grammar-constant` subcases (CS, Lean) — trivial grammar size linear, pair-rule size twice rule count, straight-line step length at most 2^idx, doubling program generates a^(2^k) in k+1 steps, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 12 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/g-smallest-grammar-constant/README.md)
 
+- Entry 487: `e-lll-loglog` subcases (CS, Lean) — counting union bound and averaging for bad events, symmetric LLL criterion forces p*(d+1) ≤ 1/2, log-log round scale, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 1 open upstream review issue exact ID in title (title seen, nothing used), all-GitHub exact-ID 0, exact-title 0, repositories 0, code 14 hits path/repo, no proofs/ path, crowded at variant/review level upstream; desk outage, no lease/notes. [evidence](cs/e-lll-loglog/README.md)
+
 ## Build and verify
 
 
