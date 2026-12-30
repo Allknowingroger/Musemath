@@ -11097,6 +11097,8 @@ standard only.
 
 - Entry 492: `mansour-conjecture` subcases (CS, Lean) — Fourier characters/coefficients, flip-invariance coefficient vanishing, depending only on U kills coefficients outside U, term width bounds exact Fourier degree, tail mass antitone and zero beyond |U|/n, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 20 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/mansour-conjecture/README.md)
 
+- Entry 493: `e-det-exact-matching` subcases (CS, Lean) — bipartite/permutation red-count bound, red+blue = m, colour-swap complement, extremal counts force all matched edges red/blue, monotonicity, relabelling invariance, min/max existence, achievable-count gap example at m=2, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 13 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-det-exact-matching/README.md)
+
 ## Build and verify
 
 
