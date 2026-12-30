@@ -11049,6 +11049,8 @@ standard only.
 
 - Entry 468: `bounded-cfl-inherent-ambiguity-decidable` subcases (CS, Lean) — polynomial growth (n+1)^k for k-block bounded languages, subset closure, unrestricted parse types make inherent ambiguity impossible while finite parse types make it exactly infinitude, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 9 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/bounded-cfl-inherent-ambiguity-decidable/README.md)
 
+- Entry 469: `e-topp64-polycube-unfold` subcases (CS, Lean) — face-count formula faces + directed internal adjacencies = 6·cubes, directed internal count even, at least six surface faces, injective net square-count/grid bound, Euler consequence, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 10 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/e-topp64-polycube-unfold/README.md)
+
 ## Build and verify
 
 
