@@ -11107,6 +11107,8 @@ standard only.
 
 - Entry 497: `reversible-3-states-fewer-600` subcases (CS, Lean) — backward determinism of a partial reversible step lifts to every number of steps (distinct configurations never merge), periodic orbits, injective binary block encoding forces `s ≤ 2^b` so counts above 512 need 10-bit blocks and 3 states do not fit in 1 bit, exactly `3*s` state–symbol keys, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 1 open upstream review title with exact ID seen (no body read, nothing used), all-GitHub exact-ID/title/repositories 0, code 10 hits path/repo, no proofs/ path, crowded at review level upstream. [evidence](cs/reversible-3-states-fewer-600/README.md)
 
+- Entry 498: `e-worst-case-triangulation-dilation` subcases (CS, Lean) — every polygonal path costs at least the direct distance so dilation is at least 1, direct edge ratio exactly 1, adding edges preserves paths, translation/reflection/scaling invariance, finite minimum exists, uniform bound bounds the supremum, square forces dilation √2, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 13 hits path/repo including variant proof paths .R1.H1/.R1.H2 upstream, crowded/duplicate at variant level. [evidence](cs/e-worst-case-triangulation-dilation/README.md)
+
 ## Build and verify
 
 
