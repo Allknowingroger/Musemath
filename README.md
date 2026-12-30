@@ -11087,6 +11087,8 @@ standard only.
 
 - Entry 487: `e-lll-loglog` subcases (CS, Lean) — counting union bound and averaging for bad events, symmetric LLL criterion forces p*(d+1) ≤ 1/2, log-log round scale, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 1 open upstream review issue exact ID in title (title seen, nothing used), all-GitHub exact-ID 0, exact-title 0, repositories 0, code 14 hits path/repo, no proofs/ path, crowded at variant/review level upstream; desk outage, no lease/notes. [evidence](cs/e-lll-loglog/README.md)
 
+- Entry 488: `dnf-deterministic-relative-counting` subcases (CS, Lean) — union bound, single-term lower bound, exact two-term inclusion–exclusion, disjoint exactness, Karp–Luby coverage identity, term count 2^(n-|s|), relative-approximation zero obstruction, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo, no proofs/ path, non-duplicate not crowded; desk outage, no lease/notes. [evidence](cs/dnf-deterministic-relative-counting/README.md)
+
 ## Build and verify
 
 
