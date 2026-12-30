@@ -11061,6 +11061,8 @@ standard only.
 
 - Entry 474: `e-coloring-sqrt-delta` subcases (CS, Lean) — colour avoidance/list version, greedy step, properness under edge removal and injective relabelling, clique colour lower bound, K_{Δ+1} proper colouring bijective, LOCAL view locality, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 8 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/e-coloring-sqrt-delta/README.md)
 
+- Entry 475: `e-mdt-complexity` subcases (CS, Lean) — walk cost at least direct distance, dilation at least 1 forced, concatenation, edge-addition monotonicity, complete graph dilation 1, scaling, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/e-mdt-complexity/README.md)
+
 ## Build and verify
 
 
