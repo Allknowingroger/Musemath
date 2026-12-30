@@ -11063,6 +11063,8 @@ standard only.
 
 - Entry 475: `e-mdt-complexity` subcases (CS, Lean) — walk cost at least direct distance, dilation at least 1 forced, concatenation, edge-addition monotonicity, complete graph dilation 1, scaling, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/e-mdt-complexity/README.md)
 
+- Entry 476: `g-flip-maxcut-smoothed-poly` subcases (CS, Lean) — flip-gain identity, local optimum at least half total ordered weight, existence, ε-gain run bound, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 8 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/g-flip-maxcut-smoothed-poly/README.md)
+
 ## Build and verify
 
 
