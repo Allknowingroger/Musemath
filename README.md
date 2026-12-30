@@ -11143,6 +11143,8 @@ standard only.
 
 - Entry 515: `e-det-dyn-conn` subcases (CS, Lean) — insertion never destroys and deletion never creates reachability, one inserted edge merges at most its two endpoint components (exact characterisation; already-connected pair changes nothing), bounded-step reachability composes and doubles, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-det-dyn-conn/README.md)
 
+- Entry 516: `e-volume-randomized-gap` subcases (CS, Lean) — tower/log* scale, √log–log gap scale nonempty, ball-volume growth, parity query adversary, decreasing priority chains, error amplification, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 9 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-volume-randomized-gap/README.md)
+
 ## Build and verify
 
 
