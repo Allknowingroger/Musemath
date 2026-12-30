@@ -11037,6 +11037,8 @@ standard only.
 
 - Entry 462: `shellsort-worst-case-pratt` subcases (CS, Lean) — h-sortedness implies k*h-sortedness, 1-sortedness is pairwise sortedness, run ending in gap 1 ends sorted, Pratt gap examples/coprimality/exponent bound, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos/title, code mirrors/data only, non-duplicate not crowded. [evidence](cs/shellsort-worst-case-pratt/README.md)
 
+- Entry 463: `cfg-multiplicity-equivalence` subcases (CS, Lean) — multiplicity equivalence is an equivalence relation, implies equal languages, unambiguous grammars equivalent iff same language, Catalan-count vs count-one grammars share a+ but differ on aaa, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code variant proof path upstream, crowded at variant level. [evidence](cs/cfg-multiplicity-equivalence/README.md)
+
 ## Build and verify
 
 
