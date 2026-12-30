@@ -11083,6 +11083,8 @@ standard only.
 
 - Entry 485: `g-learn-juntas-uniform` subcases (CS, Lean) — dependence monotone, empty dependence iff constant, dictator/AND/parity juntas, flipping irrelevant coordinates, restriction determination, at most 2^(2^|S|) functions depending only on S, 0-juntas exactly constants, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/g-learn-juntas-uniform/README.md)
 
+- Entry 486: `g-smallest-grammar-constant` subcases (CS, Lean) — trivial grammar size linear, pair-rule size twice rule count, straight-line step length at most 2^idx, doubling program generates a^(2^k) in k+1 steps, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 12 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/g-smallest-grammar-constant/README.md)
+
 ## Build and verify
 
 
