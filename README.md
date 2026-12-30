@@ -11119,6 +11119,8 @@ standard only.
 
 - Entry 503: `e-dfs-nc` subcases (CS, Lean) — DFS tree as parent function with depth labelling: parent iteration drops depth by step count, root reached in exactly depth steps, no cycles, ancestor relation reflexive/transitive/antisymmetric, root ancestor of all, reachability along parent edges, interval nesting, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 11 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-dfs-nc/README.md)
 
+- Entry 504: `e-pm-nc` subcases (CS, Lean) — perfect matching as fixed-point-free involutive partner function: partner map bijective, matched pairs have exactly two vertices, vertex count even so odd-order graphs have none, uniqueness under degree-one adjacency, composition of two matchings fixes exactly shared-edge vertices, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 11 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-pm-nc/README.md)
+
 ## Build and verify
 
 
