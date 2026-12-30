@@ -11047,6 +11047,8 @@ standard only.
 
 - Entry 467: `sync-test-subquadratic` subcases (CS, Lean) — synchronizing iff every pair merges, reset word length ≤ n·B from pair-merging bound B, unmergeable-pair/bijective obstructions, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 10 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/sync-test-subquadratic/README.md)
 
+- Entry 468: `bounded-cfl-inherent-ambiguity-decidable` subcases (CS, Lean) — polynomial growth (n+1)^k for k-block bounded languages, subset closure, unrestricted parse types make inherent ambiguity impossible while finite parse types make it exactly infinitude, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 9 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/bounded-cfl-inherent-ambiguity-decidable/README.md)
+
 ## Build and verify
 
 
