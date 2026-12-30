@@ -11137,6 +11137,8 @@ standard only.
 
 - Entry 512: `co-context-free-period-growth` subcases (CS, Lean) — order invariant under inverse/conjugation, `orderOf (x^n) ∣ orderOf x`, exactly `orderOf x` distinct powers, commuting periods combine by lcm and multiply when coprime, uniform period bound `B` gives exponent `B !`, finite-group `orderOf x ∣ |G|`, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/co-context-free-period-growth/README.md)
 
+- Entry 513: `g-edit-distance-constant-polylog` subcases (CS, Lean) — exact DP Levenshtein distance: nil cases, head delete/insert at most one, free equal-head match, `ed a a = 0`, length-difference lower bound, `ed a b = 0 ↔ a = b`, symmetry, `ed a b ≤ max` length, block inequality `ed (a++c) (b++d) ≤ ed a b + ed c d`, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/g-edit-distance-constant-polylog/README.md)
+
 ## Build and verify
 
 
