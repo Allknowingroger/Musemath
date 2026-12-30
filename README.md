@@ -11065,6 +11065,8 @@ standard only.
 
 - Entry 476: `g-flip-maxcut-smoothed-poly` subcases (CS, Lean) — flip-gain identity, local optimum at least half total ordered weight, existence, ε-gain run bound, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 8 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/g-flip-maxcut-smoothed-poly/README.md)
 
+- Entry 477: `g-msa-sum-of-pairs-below-two` subcases (CS, Lean) — ordered sum-of-pairs/centre bounds, some centre k·S_c ≤ SP, triangle SP ≤ 2k·S_c, column mismatch criteria, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/g-msa-sum-of-pairs-below-two/README.md)
+
 ## Build and verify
 
 
