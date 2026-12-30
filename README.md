@@ -11073,6 +11073,8 @@ standard only.
 
 - Entry 480: `e-local-subquadratic-colouring` subcases (CS, Lean) — proper/injective colourings, independent colour classes, clique bound, greedy Δ+1 step, palette arithmetic Δ+1 ≤ Δ² < Δ³, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 9 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-local-subquadratic-colouring/README.md)
 
+- Entry 481: `e-topp29-ham-tetra` subcases (CS, Lean) — Hamiltonian path length/reversal, independent-set bound 2|S| ≤ T + 1, dual edges ≤ 2T, face-count I = 2T − m + 2 and cyclomatic T − m + 3, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-topp29-ham-tetra/README.md)
+
 ## Build and verify
 
 
