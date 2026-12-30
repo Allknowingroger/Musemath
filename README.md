@@ -11039,6 +11039,8 @@ standard only.
 
 - Entry 463: `cfg-multiplicity-equivalence` subcases (CS, Lean) — multiplicity equivalence is an equivalence relation, implies equal languages, unambiguous grammars equivalent iff same language, Catalan-count vs count-one grammars share a+ but differ on aaa, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code variant proof path upstream, crowded at variant level. [evidence](cs/cfg-multiplicity-equivalence/README.md)
 
+- Entry 464: `unambiguous-cfg-equivalence` subcases (CS, Lean) — language equivalence is an equivalence relation, under the unambiguity promise it coincides with count equivalence, bounded agreement does not imply equivalence, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 9 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/unambiguous-cfg-equivalence/README.md)
+
 ## Build and verify
 
 
