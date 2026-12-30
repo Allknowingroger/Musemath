@@ -11117,6 +11117,8 @@ standard only.
 
 - Entry 502: `g-tree-edit-distance-quadratic` subcases (CS, Lean) — preorder-encoding edit distance: empty/self values, upper bound sum of sizes, length- and label-count-difference lower bounds, common head/suffix monotonicity, root relabel at most one, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 8 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/g-tree-edit-distance-quadratic/README.md)
 
+- Entry 503: `e-dfs-nc` subcases (CS, Lean) — DFS tree as parent function with depth labelling: parent iteration drops depth by step count, root reached in exactly depth steps, no cycles, ancestor relation reflexive/transitive/antisymmetric, root ancestor of all, reachability along parent edges, interval nesting, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 11 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-dfs-nc/README.md)
+
 ## Build and verify
 
 
