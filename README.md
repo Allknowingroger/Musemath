@@ -11077,6 +11077,8 @@ standard only.
 
 - Entry 482: `e-one-vs-two-cycles` subcases (CS, Lean) — degree two and equal vertex counts in both instances, two-cycle component invariant with no cross walk, one-cycle full reachability, interval injectivity and ball card 2r + 1, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 8 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-one-vs-two-cycles/README.md)
 
+- Entry 483: `g-price-of-stability-undirected-constant` subcases (CS, Lean) — exact potential identity for fair cost sharing, potential minimiser is Nash, pure Nash existence, player costs sum to social cost, harmonic `H n` price-of-stability bound, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 11 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/g-price-of-stability-undirected-constant/README.md)
+
 ## Build and verify
 
 
