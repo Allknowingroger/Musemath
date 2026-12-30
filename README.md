@@ -11035,6 +11035,8 @@ standard only.
 
 - Entry 461: `one-relation-monoid-word-problem` subcases (CS, Lean) — replacement equality is an equivalence/congruence, length and letter-count invariants, directed length monotonicity, degenerate relation, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos/title, code mirrors/data only, non-duplicate not crowded. [evidence](cs/one-relation-monoid-word-problem/README.md)
 
+- Entry 462: `shellsort-worst-case-pratt` subcases (CS, Lean) — h-sortedness implies k*h-sortedness, 1-sortedness is pairwise sortedness, run ending in gap 1 ends sorted, Pratt gap examples/coprimality/exponent bound, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 PRs/issues/repos/title, code mirrors/data only, non-duplicate not crowded. [evidence](cs/shellsort-worst-case-pratt/README.md)
+
 ## Build and verify
 
 
