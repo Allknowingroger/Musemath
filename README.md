@@ -11125,6 +11125,8 @@ standard only.
 
 - Entry 506: `b2-tcs-6728` subcases (CS, Lean) — colour classes of a proper colouring are independent, a clique forces that many colours, independent sets of size at most a force n ≤ |C|·a, exactly 2^n vertex subsets, at most k^n colourings, edgeless/complete extremes, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 9 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/b2-tcs-6728/README.md)
 
+- Entry 507: `smooth-words-complexity` subcases (CS, Lean) — trimming run lengths changes length/sum by at most two and is reversible up to optional leading/trailing 1s, run lengths sum to word length, derivative length between (n-2)/2 and n with entry sum between n-2 and n, derivative of smooth is smooth, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/smooth-words-complexity/README.md)
+
 ## Build and verify
 
 
