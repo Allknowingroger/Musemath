@@ -11141,6 +11141,8 @@ standard only.
 
 - Entry 514: `g-planted-clique` subcases (CS, Lean) — planting a clique on `P` makes `P` a clique and only adds edges, degrees never decrease and reach at least `|P| - 1` inside `P`, clique degree sum at least `|S|(|S| - 1)`, clique/independent intersection at most one, strict degree separation identifies `P`, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/g-planted-clique/README.md)
 
+- Entry 515: `e-det-dyn-conn` subcases (CS, Lean) — insertion never destroys and deletion never creates reachability, one inserted edge merges at most its two endpoint components (exact characterisation; already-connected pair changes nothing), bounded-step reachability composes and doubles, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-det-dyn-conn/README.md)
+
 ## Build and verify
 
 
