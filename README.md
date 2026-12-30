@@ -11069,6 +11069,8 @@ standard only.
 
 - Entry 478: `g-ip-proximity-delta-minus-1` subcases (CS, Lean) — proximity monotonicity/invariance/perturbation, rounding within < 1, one-dimensional optimum within a − 1, tight Δ = 2 shape, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 19 hits path/repo with upstream variant proofs/ paths, crowded at variant level. [evidence](cs/g-ip-proximity-delta-minus-1/README.md)
 
+- Entry 479: `type-ii-code-72` subcases (CS, Lean) — xor weight formula, even weight from self-orthogonality, doubly-even preservation, extremal length-72 weights zero/all-ones/doubly-even 16–56, [8,4,4] rows, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 15 hits path/repo with upstream variant proof path, crowded at variant level. [evidence](cs/type-ii-code-72/README.md)
+
 ## Build and verify
 
 
