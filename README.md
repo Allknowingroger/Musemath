@@ -11071,6 +11071,8 @@ standard only.
 
 - Entry 479: `type-ii-code-72` subcases (CS, Lean) — xor weight formula, even weight from self-orthogonality, doubly-even preservation, extremal length-72 weights zero/all-ones/doubly-even 16–56, [8,4,4] rows, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 15 hits path/repo with upstream variant proof path, crowded at variant level. [evidence](cs/type-ii-code-72/README.md)
 
+- Entry 480: `e-local-subquadratic-colouring` subcases (CS, Lean) — proper/injective colourings, independent colour classes, clique bound, greedy Δ+1 step, palette arithmetic Δ+1 ≤ Δ² < Δ³, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 9 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-local-subquadratic-colouring/README.md)
+
 ## Build and verify
 
 
