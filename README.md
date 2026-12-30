@@ -11135,6 +11135,8 @@ standard only.
 
 - Entry 511: `e-planar-3ec` subcases (CS, Lean) — proper 3-edge-colouring forces degree ≤ 3, colour classes are matchings with 2·|class| ≤ |V| hence 2·|E| ≤ 3·|V|, at-most-two-neighbours extension step, restriction/relabelling, explicit K₄ colouring, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-planar-3ec/README.md)
 
+- Entry 512: `co-context-free-period-growth` subcases (CS, Lean) — order invariant under inverse/conjugation, `orderOf (x^n) ∣ orderOf x`, exactly `orderOf x` distinct powers, commuting periods combine by lcm and multiply when coprime, uniform period bound `B` gives exponent `B !`, finite-group `orderOf x ∣ |G|`, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/co-context-free-period-growth/README.md)
+
 ## Build and verify
 
 
