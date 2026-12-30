@@ -11139,6 +11139,8 @@ standard only.
 
 - Entry 513: `g-edit-distance-constant-polylog` subcases (CS, Lean) — exact DP Levenshtein distance: nil cases, head delete/insert at most one, free equal-head match, `ed a a = 0`, length-difference lower bound, `ed a b = 0 ↔ a = b`, symmetry, `ed a b ≤ max` length, block inequality `ed (a++c) (b++d) ≤ ed a b + ed c d`, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/g-edit-distance-constant-polylog/README.md)
 
+- Entry 514: `g-planted-clique` subcases (CS, Lean) — planting a clique on `P` makes `P` a clique and only adds edges, degrees never decrease and reach at least `|P| - 1` inside `P`, clique degree sum at least `|S|(|S| - 1)`, clique/independent intersection at most one, strict degree separation identifies `P`, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/g-planted-clique/README.md)
+
 ## Build and verify
 
 
