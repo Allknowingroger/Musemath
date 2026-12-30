@@ -11115,6 +11115,8 @@ standard only.
 
 - Entry 501: `two-head-two-way-nondeterminism` subcases (CS, Lean) — head movement at most one cell per step and at most k cells in k steps, deterministic runs exactly iterates and unique, head-swap symmetry, stationary second head, configuration count at most |Q|(n+2)², shortest accepting run, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 13 hits path/repo including variant proof paths .R1.H1/.R2.H1 upstream, crowded/duplicate at variant level. [evidence](cs/two-head-two-way-nondeterminism/README.md)
 
+- Entry 502: `g-tree-edit-distance-quadratic` subcases (CS, Lean) — preorder-encoding edit distance: empty/self values, upper bound sum of sizes, length- and label-count-difference lower bounds, common head/suffix monotonicity, root relabel at most one, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 8 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/g-tree-edit-distance-quadratic/README.md)
+
 ## Build and verify
 
 
