@@ -11103,6 +11103,8 @@ standard only.
 
 - Entry 495: `g-pac-learn-dfa-uniform` subcases (CS, Lean) — DFA run splits over concatenation, state equivalence preserved by transitions with distinguishing continuations, pairwise distinguished strings at most n (Myhill–Nerode shadow), exact DFA class count n·n^(n|σ|)·2^n with labelling bound and unrealisable labelling, shortest distinguishing word, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 8 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/g-pac-learn-dfa-uniform/README.md)
 
+- Entry 496: `e-det-mis-log` subcases (CS, Lean) — independent-set insertion/union characterisations, maximal iff independent and dominating, every independent set extends to a maximal one, strict local minima of an identifier labelling form an independent set with a global minimum always joining (one parallel greedy round), clique bound at most one, edgeless maximal set is everything, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-det-mis-log/README.md)
+
 ## Build and verify
 
 
