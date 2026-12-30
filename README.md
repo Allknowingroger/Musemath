@@ -11105,6 +11105,8 @@ standard only.
 
 - Entry 496: `e-det-mis-log` subcases (CS, Lean) — independent-set insertion/union characterisations, maximal iff independent and dominating, every independent set extends to a maximal one, strict local minima of an identifier labelling form an independent set with a global minimum always joining (one parallel greedy round), clique bound at most one, edgeless maximal set is everything, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-det-mis-log/README.md)
 
+- Entry 497: `reversible-3-states-fewer-600` subcases (CS, Lean) — backward determinism of a partial reversible step lifts to every number of steps (distinct configurations never merge), periodic orbits, injective binary block encoding forces `s ≤ 2^b` so counts above 512 need 10-bit blocks and 3 states do not fit in 1 bit, exactly `3*s` state–symbol keys, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 1 open upstream review title with exact ID seen (no body read, nothing used), all-GitHub exact-ID/title/repositories 0, code 10 hits path/repo, no proofs/ path, crowded at review level upstream. [evidence](cs/reversible-3-states-fewer-600/README.md)
+
 ## Build and verify
 
 
