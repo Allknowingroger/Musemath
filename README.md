@@ -11059,6 +11059,8 @@ standard only.
 
 - Entry 473: `hypergraph-dualization` subcases (CS, Lean) — transversals upward closed, edge-union transversal iff no empty edge, every transversal contains a minimal one, private-edge characterisation, minimal transversal size at most number of edges, singleton forcing, union criterion, antichain, blocker duality for (minimal) edges, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title, code 16 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/hypergraph-dualization/README.md)
 
+- Entry 474: `e-coloring-sqrt-delta` subcases (CS, Lean) — colour avoidance/list version, greedy step, properness under edge removal and injective relabelling, clique colour lower bound, K_{Δ+1} proper colouring bijective, LOCAL view locality, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 8 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/e-coloring-sqrt-delta/README.md)
+
 ## Build and verify
 
 
