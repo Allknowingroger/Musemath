@@ -11041,6 +11041,8 @@ standard only.
 
 - Entry 464: `unambiguous-cfg-equivalence` subcases (CS, Lean) — language equivalence is an equivalence relation, under the unambiguity promise it coincides with count equivalence, bounded agreement does not imply equivalence, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 9 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/unambiguous-cfg-equivalence/README.md)
 
+- Entry 465: `cqa-primary-key-dichotomy` subcases (CS, Lean) — repairs exist and contain any given fact, consistent instance is its unique repair so certainty collapses there, fact certain iff key group singleton, unequal self-join never possible, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 9 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/cqa-primary-key-dichotomy/README.md)
+
 ## Build and verify
 
 
