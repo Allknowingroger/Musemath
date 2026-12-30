@@ -11055,6 +11055,8 @@ standard only.
 
 - Entry 471: `transitive-ca-mixing` subcases (CS, Lean) — mixing implies transitivity for sets and cylinders, discrete mixing impossible with two distinct points, cyclic successor transitive, shift and complement-shift cylinder-mixing, identity and pointwise complement not cylinder-transitive, radius-1 CA locality, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 11 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/transitive-ca-mixing/README.md)
 
+- Entry 472: `e-ccv-nc` subcases (CS, Lean) — comparator gates are identity-or-swap so circuits permute input values and preserve true-wire count, evaluation monotone, monotone thresholds commute with evaluation, 0–1 principle with 3-wire sorting network sorting any linear order, output after L gates depends on at most 2L+1 input wires, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 9 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/e-ccv-nc/README.md)
+
 ## Build and verify
 
 
