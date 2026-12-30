@@ -11051,6 +11051,8 @@ standard only.
 
 - Entry 469: `e-topp64-polycube-unfold` subcases (CS, Lean) — face-count formula faces + directed internal adjacencies = 6·cubes, directed internal count even, at least six surface faces, injective net square-count/grid bound, Euler consequence, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 10 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/e-topp64-polycube-unfold/README.md)
 
+- Entry 470: `tcs500-4968-do-nonlinear-binary-codes-have-a-strictl` subcases (CS, Lean) — Hamming bound for distance ≥3, Singleton subset bound, linear size a power of two, linear length-9 distance-4 codes ≤16 words versus explicit nonlinear 20-word code, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 10 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/tcs500-4968-do-nonlinear-binary-codes-have-a-strictl/README.md)
+
 ## Build and verify
 
 
