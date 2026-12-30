@@ -11057,6 +11057,8 @@ standard only.
 
 - Entry 472: `e-ccv-nc` subcases (CS, Lean) — comparator gates are identity-or-swap so circuits permute input values and preserve true-wire count, evaluation monotone, monotone thresholds commute with evaluation, 0–1 principle with 3-wire sorting network sorting any linear order, output after L gates depends on at most 2L+1 input wires, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 9 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/e-ccv-nc/README.md)
 
+- Entry 473: `hypergraph-dualization` subcases (CS, Lean) — transversals upward closed, edge-union transversal iff no empty edge, every transversal contains a minimal one, private-edge characterisation, minimal transversal size at most number of edges, singleton forcing, union criterion, antichain, blocker duality for (minimal) edges, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title, code 16 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/hypergraph-dualization/README.md)
+
 ## Build and verify
 
 
