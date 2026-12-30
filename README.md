@@ -11145,6 +11145,8 @@ standard only.
 
 - Entry 516: `e-volume-randomized-gap` subcases (CS, Lean) — tower/log* scale, √log–log gap scale nonempty, ball-volume growth, parity query adversary, decreasing priority chains, error amplification, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 9 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-volume-randomized-gap/README.md)
 
+- Entry 517: `identity-problem-sl3z` subcases (CS, Lean) — identity words, finite order/singleton characterisation, homomorphism obstruction, bounded search, inverse pairs/conjugation, determinant obstruction, unipotent powers, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 9 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/identity-problem-sl3z/README.md)
+
 ## Build and verify
 
 
