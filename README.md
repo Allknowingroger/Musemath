@@ -11079,6 +11079,8 @@ standard only.
 
 - Entry 483: `g-price-of-stability-undirected-constant` subcases (CS, Lean) — exact potential identity for fair cost sharing, potential minimiser is Nash, pure Nash existence, player costs sum to social cost, harmonic `H n` price-of-stability bound, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 11 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/g-price-of-stability-undirected-constant/README.md)
 
+- Entry 484: `tcs500-7265-deterministic-polynomial-time-constructi` subcases (CS, Lean) — prime of every bit length n ≥ 2 exists (Bertrand), none of bit length 1, bit length unique, search interval exactly 2^(n-1) candidates, least prime of each bit length, Euclid prime, factorial composite runs, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 9 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/tcs500-7265-deterministic-polynomial-time-constructi/README.md)
+
 ## Build and verify
 
 
