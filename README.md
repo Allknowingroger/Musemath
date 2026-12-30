@@ -11129,6 +11129,8 @@ standard only.
 
 - Entry 508: `e-set-agreement-registers` subcases (CS, Lean) — decision-value counting/collision bounds, constant and solo extremes, first-write register pigeonhole, bound arithmetic at k=1/n-1/n, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 8 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-set-agreement-registers/README.md)
 
+- Entry 509: `e-telephone-broadcast-approx` subcases (CS, Lean) — per-round doubling of informed set, `n ≤ 2^t` lower-bound shadow, shared-caller pigeonhole, walk-distance bound, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-telephone-broadcast-approx/README.md)
+
 ## Build and verify
 
 
