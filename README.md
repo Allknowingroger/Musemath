@@ -11095,6 +11095,8 @@ standard only.
 
 - Entry 491: `e-misr-ptas` subcases (CS, Lean) — rectangle overlap basics, overlap iff common interior point, Helly common point for pairwise-overlapping families, independent/pairwise families meet in at most one, maximal independent subfamilies, interval-case x-separation, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 13 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-misr-ptas/README.md)
 
+- Entry 492: `mansour-conjecture` subcases (CS, Lean) — Fourier characters/coefficients, flip-invariance coefficient vanishing, depending only on U kills coefficients outside U, term width bounds exact Fourier degree, tail mass antitone and zero beyond |U|/n, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 20 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/mansour-conjecture/README.md)
+
 ## Build and verify
 
 
