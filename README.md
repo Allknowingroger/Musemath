@@ -11101,6 +11101,8 @@ standard only.
 
 - Entry 494: `e-stream-reach` subcases (CS, Lean) — reachability as reflexive-transitive closure, monotonicity in the edge set, reversed-graph reachability, bounded-step reachability with monotone/adding budgets, two-layer reachability iff a coordinate is selected by both halves, one-pass indexing lower bound (recoverable summary at least 2^k values, b-bit state forces k ≤ b), own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 31 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-stream-reach/README.md)
 
+- Entry 495: `g-pac-learn-dfa-uniform` subcases (CS, Lean) — DFA run splits over concatenation, state equivalence preserved by transitions with distinguishing continuations, pairwise distinguished strings at most n (Myhill–Nerode shadow), exact DFA class count n·n^(n|σ|)·2^n with labelling bound and unrealisable labelling, shortest distinguishing word, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 8 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/g-pac-learn-dfa-uniform/README.md)
+
 ## Build and verify
 
 
