@@ -11109,6 +11109,8 @@ standard only.
 
 - Entry 498: `e-worst-case-triangulation-dilation` subcases (CS, Lean) — every polygonal path costs at least the direct distance so dilation is at least 1, direct edge ratio exactly 1, adding edges preserves paths, translation/reflection/scaling invariance, finite minimum exists, uniform bound bounds the supremum, square forces dilation √2, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 13 hits path/repo including variant proof paths .R1.H1/.R1.H2 upstream, crowded/duplicate at variant level. [evidence](cs/e-worst-case-triangulation-dilation/README.md)
 
+- Entry 499: `subgroup-membership-sl3z` subcases (CS, Lean) — determinant-one matrices closed under identity, multiplication and adjugate inverse, elementary and Heisenberg matrices in SL(3, ℤ) with product law, simple-root commutator is the long-root elementary matrix, level-m congruence condition closed and decidable, generated subgroup monotone, stays in SL(3, ℤ), contains generator powers, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 9 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/subgroup-membership-sl3z/README.md)
+
 ## Build and verify
 
 
