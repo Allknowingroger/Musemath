@@ -11131,6 +11131,8 @@ standard only.
 
 - Entry 509: `e-telephone-broadcast-approx` subcases (CS, Lean) — per-round doubling of informed set, `n ≤ 2^t` lower-bound shadow, shared-caller pigeonhole, walk-distance bound, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 10 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-telephone-broadcast-approx/README.md)
 
+- Entry 510: `b2-tcs-6586` subcases (CS, Lean) — collision-free slot bound and forced collision, table lookup correctness/no false positives, encoding and binary-probe counting bounds, displacement preserving collisions, abstract key–slot bijection, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 9 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/b2-tcs-6586/README.md)
+
 ## Build and verify
 
 
