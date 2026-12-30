@@ -11111,6 +11111,8 @@ standard only.
 
 - Entry 499: `subgroup-membership-sl3z` subcases (CS, Lean) — determinant-one matrices closed under identity, multiplication and adjugate inverse, elementary and Heisenberg matrices in SL(3, ℤ) with product law, simple-root commutator is the long-root elementary matrix, level-m congruence condition closed and decidable, generated subgroup monotone, stays in SL(3, ℤ), contains generator powers, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 9 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/subgroup-membership-sl3z/README.md)
 
+- Entry 500: `reset-word-in-nc` subcases (CS, Lean) — reset words persist under appending/prepending, constant letter resets in one step, no reset word under bijective letters, merging shrinks image, quantitative pair-merging criterion giving reset length at most (n−1)L, shortest reset word exists, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: upstream 1 open review issue title with exact ID and sketch fragment seen (no body read, nothing used), all-GitHub 0 exact, code 10 hits path/repo, no proofs/ path, crowded at review level. [evidence](cs/reset-word-in-nc/README.md)
+
 ## Build and verify
 
 
