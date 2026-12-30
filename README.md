@@ -11081,6 +11081,8 @@ standard only.
 
 - Entry 484: `tcs500-7265-deterministic-polynomial-time-constructi` subcases (CS, Lean) — prime of every bit length n ≥ 2 exists (Bertrand), none of bit length 1, bit length unique, search interval exactly 2^(n-1) candidates, least prime of each bit length, Euclid prime, factorial composite runs, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 9 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/tcs500-7265-deterministic-polynomial-time-constructi/README.md)
 
+- Entry 485: `g-learn-juntas-uniform` subcases (CS, Lean) — dependence monotone, empty dependence iff constant, dictator/AND/parity juntas, flipping irrelevant coordinates, restriction determination, at most 2^(2^|S|) functions depending only on S, 0-juntas exactly constants, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/g-learn-juntas-uniform/README.md)
+
 ## Build and verify
 
 
