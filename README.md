@@ -11089,6 +11089,8 @@ standard only.
 
 - Entry 488: `dnf-deterministic-relative-counting` subcases (CS, Lean) — union bound, single-term lower bound, exact two-term inclusion–exclusion, disjoint exactness, Karp–Luby coverage identity, term count 2^(n-|s|), relative-approximation zero obstruction, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo, no proofs/ path, non-duplicate not crowded; desk outage, no lease/notes. [evidence](cs/dnf-deterministic-relative-counting/README.md)
 
+- Entry 489: `sync-cardoso-subset-bound` subcases (CS, Lean) — word action on finsets, image monotonicity, pair-merge criterion, merging strictly shrinks image, reduction-step bound (|S|−1)·L, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 12 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/sync-cardoso-subset-bound/README.md)
+
 ## Build and verify
 
 
