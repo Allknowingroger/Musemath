@@ -11045,6 +11045,8 @@ standard only.
 
 - Entry 466: `one-rule-srs-termination-decidable` subcases (CS, Lean) — letter-weight certificate (in particular |r| < |l|) proves termination, l a factor of r proves non-termination, certificates mutually exclusive, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 11 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/one-rule-srs-termination-decidable/README.md)
 
+- Entry 467: `sync-test-subquadratic` subcases (CS, Lean) — synchronizing iff every pair merges, reset word length ≤ n·B from pair-merging bound B, unmergeable-pair/bijective obstructions, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 10 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/sync-test-subquadratic/README.md)
+
 ## Build and verify
 
 
