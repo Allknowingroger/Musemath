@@ -11067,6 +11067,8 @@ standard only.
 
 - Entry 477: `g-msa-sum-of-pairs-below-two` subcases (CS, Lean) — ordered sum-of-pairs/centre bounds, some centre k·S_c ≤ SP, triangle SP ≤ 2k·S_c, column mismatch criteria, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/g-msa-sum-of-pairs-below-two/README.md)
 
+- Entry 478: `g-ip-proximity-delta-minus-1` subcases (CS, Lean) — proximity monotonicity/invariance/perturbation, rounding within < 1, one-dimensional optimum within a − 1, tight Δ = 2 shape, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 19 hits path/repo with upstream variant proofs/ paths, crowded at variant level. [evidence](cs/g-ip-proximity-delta-minus-1/README.md)
+
 ## Build and verify
 
 
