@@ -11075,6 +11075,8 @@ standard only.
 
 - Entry 481: `e-topp29-ham-tetra` subcases (CS, Lean) — Hamiltonian path length/reversal, independent-set bound 2|S| ≤ T + 1, dual edges ≤ 2T, face-count I = 2T − m + 2 and cyclomatic T − m + 3, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-topp29-ham-tetra/README.md)
 
+- Entry 482: `e-one-vs-two-cycles` subcases (CS, Lean) — degree two and equal vertex counts in both instances, two-cycle component invariant with no cross walk, one-cycle full reachability, interval injectivity and ball card 2r + 1, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 8 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-one-vs-two-cycles/README.md)
+
 ## Build and verify
 
 
