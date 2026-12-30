@@ -11113,6 +11113,8 @@ standard only.
 
 - Entry 500: `reset-word-in-nc` subcases (CS, Lean) — reset words persist under appending/prepending, constant letter resets in one step, no reset word under bijective letters, merging shrinks image, quantitative pair-merging criterion giving reset length at most (n−1)L, shortest reset word exists, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: upstream 1 open review issue title with exact ID and sketch fragment seen (no body read, nothing used), all-GitHub 0 exact, code 10 hits path/repo, no proofs/ path, crowded at review level. [evidence](cs/reset-word-in-nc/README.md)
 
+- Entry 501: `two-head-two-way-nondeterminism` subcases (CS, Lean) — head movement at most one cell per step and at most k cells in k steps, deterministic runs exactly iterates and unique, head-swap symmetry, stationary second head, configuration count at most |Q|(n+2)², shortest accepting run, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 13 hits path/repo including variant proof paths .R1.H1/.R2.H1 upstream, crowded/duplicate at variant level. [evidence](cs/two-head-two-way-nondeterminism/README.md)
+
 ## Build and verify
 
 
