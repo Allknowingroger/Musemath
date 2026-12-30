@@ -11099,6 +11099,8 @@ standard only.
 
 - Entry 493: `e-det-exact-matching` subcases (CS, Lean) — bipartite/permutation red-count bound, red+blue = m, colour-swap complement, extremal counts force all matched edges red/blue, monotonicity, relabelling invariance, min/max existence, achievable-count gap example at m=2, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 13 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-det-exact-matching/README.md)
 
+- Entry 494: `e-stream-reach` subcases (CS, Lean) — reachability as reflexive-transitive closure, monotonicity in the edge set, reversed-graph reachability, bounded-step reachability with monotone/adding budgets, two-layer reachability iff a coordinate is selected by both halves, one-pass indexing lower bound (recoverable summary at least 2^k values, b-bit state forces k ≤ b), own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 31 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-stream-reach/README.md)
+
 ## Build and verify
 
 
