@@ -11093,6 +11093,8 @@ standard only.
 
 - Entry 490: `g-lz77-linear-pattern-matching` subcases (CS, Lean) — occurrence definition, copy transfer for secondary occurrences, source-chain termination, phrase count z≤n, at most m−1 starts crossing any boundary, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 10 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/g-lz77-linear-pattern-matching/README.md)
 
+- Entry 491: `e-misr-ptas` subcases (CS, Lean) — rectangle overlap basics, overlap iff common interior point, Helly common point for pairwise-overlapping families, independent/pairwise families meet in at most one, maximal independent subfamilies, interval-case x-separation, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/title/repositories, code 13 hits path/repo, no proofs/ path, non-duplicate not crowded. [evidence](cs/e-misr-ptas/README.md)
+
 ## Build and verify
 
 
