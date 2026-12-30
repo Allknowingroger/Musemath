@@ -11053,6 +11053,8 @@ standard only.
 
 - Entry 470: `tcs500-4968-do-nonlinear-binary-codes-have-a-strictl` subcases (CS, Lean) — Hamming bound for distance ≥3, Singleton subset bound, linear size a power of two, linear length-9 distance-4 codes ≤16 words versus explicit nonlinear 20-word code, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 10 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/tcs500-4968-do-nonlinear-binary-codes-have-a-strictl/README.md)
 
+- Entry 471: `transitive-ca-mixing` subcases (CS, Lean) — mixing implies transitivity for sets and cylinders, discrete mixing impossible with two distinct points, cyclic successor transitive, shift and complement-shift cylinder-mixing, identity and pointwise complement not cylinder-transitive, radius-1 CA locality, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 11 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/transitive-ca-mixing/README.md)
+
 ## Build and verify
 
 
