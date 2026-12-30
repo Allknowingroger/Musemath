@@ -11121,6 +11121,8 @@ standard only.
 
 - Entry 504: `e-pm-nc` subcases (CS, Lean) — perfect matching as fixed-point-free involutive partner function: partner map bijective, matched pairs have exactly two vertices, vertex count even so odd-order graphs have none, uniqueness under degree-one adjacency, composition of two matchings fixes exactly shared-edge vertices, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 11 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-pm-nc/README.md)
 
+- Entry 505: `e-congest-sssp` subcases (CS, Lean) — Bellman labellings lower-bound every walk cost from the source, flooding reachability within R rounds is a walk of at most R hops (monotone, zero rounds iff source equals target), path vertex n needs exactly n rounds so the diameter term is unavoidable, injective b-bit encodings distinguish at most 2^b values, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 8 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-congest-sssp/README.md)
+
 ## Build and verify
 
 
