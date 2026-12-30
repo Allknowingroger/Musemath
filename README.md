@@ -11123,6 +11123,8 @@ standard only.
 
 - Entry 505: `e-congest-sssp` subcases (CS, Lean) — Bellman labellings lower-bound every walk cost from the source, flooding reachability within R rounds is a walk of at most R hops (monotone, zero rounds iff source equals target), path vertex n needs exactly n rounds so the diameter term is unavoidable, injective b-bit encodings distinguish at most 2^b values, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 8 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/e-congest-sssp/README.md)
 
+- Entry 506: `b2-tcs-6728` subcases (CS, Lean) — colour classes of a proper colouring are independent, a clique forces that many colours, independent sets of size at most a force n ≤ |C|·a, exactly 2^n vertex subsets, at most k^n colourings, edgeless/complete extremes, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact, code 9 hits path/repo, no proofs/ path, non-duplicate, not crowded. [evidence](cs/b2-tcs-6728/README.md)
+
 ## Build and verify
 
 
