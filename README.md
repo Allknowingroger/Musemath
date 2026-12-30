@@ -11043,6 +11043,8 @@ standard only.
 
 - Entry 465: `cqa-primary-key-dichotomy` subcases (CS, Lean) — repairs exist and contain any given fact, consistent instance is its unique repair so certainty collapses there, fact certain iff key group singleton, unequal self-join never possible, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 9 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/cqa-primary-key-dichotomy/README.md)
 
+- Entry 466: `one-rule-srs-termination-decidable` subcases (CS, Lean) — letter-weight certificate (in particular |r| < |l|) proves termination, l a factor of r proves non-termination, certificates mutually exclusive, own explicit definitions, explicitly non-progress; GitHub all-search exact ID/title: 0 exact PRs/issues/repos/title, code 11 hits path/repo no proofs/ path, non-duplicate not crowded. [evidence](cs/one-rule-srs-termination-decidable/README.md)
+
 ## Build and verify
 
 
